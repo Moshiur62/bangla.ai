@@ -1,0 +1,911 @@
+{
+  "job_id": "job07",
+  "assigned_agent": "kilo",
+  "topic_ids": [
+    "T31",
+    "T32",
+    "T33",
+    "T34",
+    "T35"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-2eba1b38ac28",
+      "original_topic_id": "T31",
+      "text": "বাংলা একাডেমি সাহিত্য পুরস্কার বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য প্রদান করা হয়। ১৯৭০ থেকে ১৯৭৯ সাল পর্যন্ত এই পুরস্কার প্রাপ্তরা হলেন:\n\n\n১৯৭০ খ্রিষ্টাব্দ\nআতাউর রহমান (কবিতা)\nসত্যেন সেন (উপন্যাস)\nহাসান আজিজুল হক (ছোটগল্প)\nআনিসুজ্জামান (প্রবন্ধ-গবেষণা)\nইব্রাহীম খলিল (নাটক)\nআতোয়ার রহমান (শিশুসাহিত্য)\nআবুল কালাম শামসুদ্দীন (অনুবাদ সাহিত্য)\n\n\n১৯৭১ খ্রিষ্টাব্দ\nহাসান হাফিজুর রহমান (কবিতা)\nজহির রায়হান (উপন্যাস)\nজ্যোতিপ্রকাশ দত্ত (ছোটগল্প)\nমোফাজ্জল হায়দার চৌধুরী (প্রবন্ধ-গবেষণা)\nআনোয়ার পাশা (প্রবন্ধ-গবেষণা)\nএখলাসউদ্দিন আহমদ (শিশুসাহিত্য)\n\n\n১৯৭২ খ্রিষ্টাব্দ\nআবদুল গনি হাজারী (কবিতা)\nমোহাম্মদ মনিরুজ্জামান (কবিতা)\nরশীদ করীম (উপন্যাস)\nশহীদ সাবের (ছোটগল্প)\nবদরুদ্দীন উমর (প্রবন্ধ-গবেষণা)\nকল্যাণ মিত্র (নাটক)\n\n\n১৯৭৩ খ্রিষ্টাব্দ\nফজল শাহাবুদ্দীন (কবিতা)\nশহীদ কাদরী (কবিতা)\nবেগম রাবেয়া খাতুন (উপন্যাস)\nরাহাত খান (ছোটগল্প)\nসৈয়দ মুর্তাজা আলী (প্রবন্ধ-গবেষণা)\nবুলবন ওসমান (শিশুসাহিত্য)\nকবীর চৌধুরী (অনুবাদ-সাহিত্য)\n\n\n১৯৭৪ খ্রিষ্টাব্দ\nসুফী মোতাহার হোসেন (কবিতা)\nবেগম রাজিয়া খান (উপন্যাস)\nসাইয়িদ আতীকুল্লাহ (ছোটগল্প)\nআবদুল হক (প্রবন্ধ-গবেষণা)\nমোবাশ্বের আলী (প্রবন্ধ-গবেষণা)\nসাজেদুল করিম (শিশুসাহিত্য)\n\n\n১৯৭৫ খ্রিষ্টাব্দ\nআবুল হাসান\nশামস রশীদ (উপন্যাস)\nমিন্নাত আলী (ছোটগল্প)\nআলী আহমদ (প্রবন্ধ-গবেষণা)\nসাঈদ আহমদ (নাটক)\nড. আবদুল্লাহ-আল-মুতী শরফুদ্দীন (শিশুসাহিত্য)\nআবদুস সাত্তার (অনুবাদসাহিত্য)\n\n\n১৯৭৬ খ্রিষ্টাব্দ\nমতিউল ইসলাম (কবিতা)\nদিলারা হাশেম (উপন্যাস)\nসুচরিত চৌধুরী (ছোটগল্প)\nসিরাজুদ্দিন কাসিমপুরী (প্রবন্ধ-গবেষণা)\nমমতাজউদ্দীন আহমেদ (নাটক)\nফয়েজ আহমেদ (শিশুসাহিত্য)\nসরদার ফজলুল করিম (অনুবাদ সাহিত্য)\n\n\n১৯৭৭ খ্রিষ্টাব্দ\nআবদুর রশীদ খান (কবিতা)\nমোহাম্মদ মাহফুজউল্লাহ্ (কবিতা)\nমাহমুদুল হক (উপন্যাস)\nমির্জা আবদুল হাই (ছোটগল্প)\nহাসনাত আবদুল হাই (ছোটগল্প)\nড. মমতাজুর রহমান তরফদার (প্রবন্ধ-গবেষণা)\nজিয়া হায়দার (নাটক)\nসুকুমার বড়ুয়া (শিশুসাহিত্য)\nআবদুল হাফিজ (অনুবাদ সাহিত্য)\n\n\n১৯৭৮ খ্রিষ্টাব্দ\n",
+      "original_metadata": {
+        "id": "WP-BN-2eba1b38ac28",
+        "topic_id": "T31",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%20%28%E0%A7%A7%E0%A7%AF%E0%A7%AD%E0%A7%A6-%E0%A7%AD%E0%A7%AF%29",
+        "revision_or_version": "2026-08-09T18:08:27Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-09T18:08:27Z",
+        "retrieved_at": "2026-12-17T12:13:24.432349+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%20%28%E0%A7%A7%E0%A7%AF%E0%A7%AD%E0%A7%A6-%E0%A7%AD%E0%A7%AF%29 (page_id=583408)",
+        "evidence_text_or_permitted_reference": "বাংলা একাডেমি সাহিত্য পুরস্কার বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য প্রদান করা হয়। ১৯৭০ থেকে ১৯৭৯ সাল পর্যন্ত এই পুরস্কার প্রাপ্তরা হলেন:\n\n\n১৯৭০ খ্রিষ্টাব্দ\nআতাউর রহমান (কবিতা)\nসত্যেন সেন (উপন্যাস)\nহাসান আজিজুল হক (ছোটগল্প)\nআনিসুজ্জামান (প্রবন্ধ-গবেষণা)\nইব্রাহীম খলিল (নাটক)\nআতোয়ার রহমান (শিশুসাহিত্য)\nআবুল কালাম শামসুদ্দীন (অনুবাদ সাহিত্য)\n\n\n১৯৭১ খ্রিষ্টাব্দ\nহাসান হাফিজুর রহমান (কবিতা)\nজহির রায়হান (উপন্যাস)\nজ্যোতিপ্রকাশ দত্ত (ছোটগল্প)\nমোফাজ্জল হায়দার চৌধুরী (প্রবন্ধ-গবেষণা)\nআনোয...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (১৯৭০-৭৯)",
+        "split": "unassigned",
+        "content_hash": "2eba1b38ac285e8ecefaa4859bf02727d795f6cf1491605e879634e37fb33f80",
+        "validated_at": "2026-12-17T13:12:52.449863+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-4d6e7936d7bb",
+      "original_topic_id": "T31",
+      "text": "বাংলা একাডেমি সাহিত্য পুরস্কার ১৯৬০ সালে প্রবর্তিত একটি বাৎসরিক সাহিত্য পুরস্কার। বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য এই পুরস্কার প্রদান করা হয়। ১৯৮৪ সাল পর্যন্ত বিভিন্ন শাখায় বছরে ৯ জনকে এই পুরস্কার প্রদান করা হয়। ১৯৮৬ খ্রিষ্টাব্দ থেকে বছরে ২ জনকে এই পুরস্কার প্রদানের নিয়ম করা হয়। ২০০৯ খ্রিষ্টাব্দ থেকে চারটি শাখায় পুরস্কার দেয়া শুরু হয়। ১৯৮৫, ১৯৯৭ এবং ২০০০ খ্রিষ্টাব্দ- এই তিনবার এই পুরস্কার দেওয়া হয়নি।\n\n\nইতিহাস\n১৯৫৫ সালের ৩ ডিসেম্বর বাংলা একাডেমি প্রতিষ্ঠিত হয়। ১৯৬০ সালের ২৬ জুলাই তৎকালীন পূর্ব পাকিস্তানের গভর্নর দি বেঙ্গলি একাডেমি (অ্যামেন্ডমেন্ট) অর্ডিন্যান্স জারি করেন। এর মাধ্যমে একাডেমির কার্যক্রমে কিছু পরিবর্তন আসে। তাদের কার্যাবলি সংশোধিত হয়ে সাহিত্য পুরস্কার প্রদান এবং বাংলা ভাষা, সাহিত্য ও সংস্কৃতি চর্চার ক্ষেত্রে আন্তর্জাতিক পুরস্কার প্রবর্তন এবং ফেলো, জীবনসদস্য ও সদস্যপদ প্রদান যোগ করা হয়। সেই ধারাবাহিকতায় ১৯৬০ সাল থেকে বাংলা একাডেমি বাংলা সাহিত্যে অবদানের জন্য পুরস্কার দিয়ে আসছে।\n\n\nপুরস্কারের ক্ষেত্র\nকবিতা\nউপন্যাস\nনাটক\nপ্রবন্ধ ও গবেষণা\nছোটোগল্প\nশিশুসাহিত্য\nআত্মজীবনী, স্মৃতিকথা ও ভ্রমণকাহিনি\nবিজ্ঞান, প্রযুক্তি ও পরিবেশ\nঅনুবাদ সাহিত্য\n\n\nবছর অনুযায়ী পুরস্কারপ্রাপ্তদের তালিকা\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (১৯৬০-৬৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (১৯৭০-৭৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (১৯৮০-৮৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (১৯৯০-৯৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (২০০০-০৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (২০১০-১৯)\nবাংলা একাডেমি সাহিত্য পুরস্কার বিজয়ীদের তালিকা (২০২০-২৯)\n\n\nআরো দেখুন\nবাংলা একাডেমি\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\nবাংলা একাডেমি ওয়েবসাইট\n\"বাংলা একাডেমি সাহিত্য পুরস্কারপ্রাপ্ত লেখকের তালিকা\"। banglaacademy.org.bd। বাংলা একাডেমি। ১৯ ডিসেম্বর ২০২০ তারিখে মূল থেকে আর্কাইভকৃত। সংগ্রহের তারিখ ৫ এপ্রিল ২০২৩।",
+      "original_metadata": {
+        "id": "WP-BN-4d6e7936d7bb",
+        "topic_id": "T31",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0",
+        "revision_or_version": "2026-11-17T18:13:43Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-17T18:13:43Z",
+        "retrieved_at": "2026-12-17T12:13:13.723367+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0 (page_id=67813)",
+        "evidence_text_or_permitted_reference": "বাংলা একাডেমি সাহিত্য পুরস্কার ১৯৬০ সালে প্রবর্তিত একটি বাৎসরিক সাহিত্য পুরস্কার। বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য এই পুরস্কার প্রদান করা হয়। ১৯৮৪ সাল পর্যন্ত বিভিন্ন শাখায় বছরে ৯ জনকে এই পুরস্কার প্রদান করা হয়। ১৯৮৬ খ্রিষ্টাব্দ থেকে বছরে ২ জনকে এই পুরস্কার প্রদানের নিয়ম করা হয়। ২০০৯ খ্রিষ্টাব্দ থেকে চারটি শাখায় পুরস্কার দেয়া শুরু হয়। ১৯৮৫, ১৯৯৭ এবং ২০০০ খ্রিষ্টাব্দ- এই তিনবার এই পুরস্কার দেওয়া হয়নি।\n\n\nইতিহাস\n১৯৫৫ সালের ৩ ডিসেম্বর বাংলা একাডেমি প্রতিষ্ঠিত হয়। ১৯৬০ সা...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলা একাডেমি সাহিত্য পুরস্কার",
+        "split": "unassigned",
+        "content_hash": "4d6e7936d7bb19f74058d57cb3d63971a0f6a2410afbfe6cc2c98d8de043abd8",
+        "validated_at": "2026-12-17T13:12:52.676085+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-04373f8ff88f",
+      "original_topic_id": "T32",
+      "text": "ভাষান্তর বা অনুবাদ একটি ভাষা থেকে অন্য আরেকটি ভাষায় পরিকল্পনাগত রূপান্তর প্রক্রিয়া।  ভাষার অনুবাদে দুটি ভাষার মধ্যে যে ভাষা থেকে অনুবাদ করা হয় তাকে \"উৎস ভাষা\", এবং যে ভাষায় অনুবাদ করা হচ্ছে তাকে \"লক্ষ্য ভাষা\" বলা হয়। অর্থাৎ উৎস ভাষা থেকে লক্ষ্য ভাষায় ভাষাগত উপাদান এবং যোগ্যতার (বিষয়, বক্তব্য, ভঙ্গি ইত্যদি) দ্বারা পাঠ নির্ণয় করার রূপান্তরের প্রক্রিয়াই ‘ভাষানুবাদ’।\n\nএকজন অনুবাদক সর্বদা অসাবধানতাবশত উৎস-ভাষা শব্দ, ব্যাকরণ, বা বাক্যবিন্যাস লক্ষ্য-ভাষা রেন্ডারিং-এ প্রবর্তনের ঝুঁকি নিয়ে থাকেন। অন্যদিকে, এই ধরনের \"স্পিল-ওভার\" কখনও কখনও দরকারী উৎস-ভাষা ক্যাল্ক এবং লোনওয়ার্ড আমদানি করেছে যা লক্ষ্য ভাষাগুলিকে সমৃদ্ধ করেছে। অনুবাদকরা, পবিত্র গ্রন্থের প্রথম দিকের অনুবাদক সহ, তারা যে ভাষায় অনুবাদ করেছেন সেই ভাষাগুলিকে রূপ দিতে সাহায্য করেছেন।\nঅনুবাদ প্রক্রিয়ার শ্রমসাধ্যতার কারণে, ১৯৪০ সাল থেকে অনুবাদকে স্বয়ংক্রিয়ভাবে বা যান্ত্রিকভাবে মানব অনুবাদককে সহায়তা করার জন্য বিভিন্ন মাত্রার সাফল্যের সাথে প্রচেষ্টা করা হয়েছে। অতি সম্প্রতি, ইন্টারনেটের উত্থান অনুবাদ পরিষেবার জন্য একটি বিশ্বব্যাপী বাজার গড়ে তুলেছে এবং \"ভাষা স্থানীয়করণ\" সহজতর করেছে।\n\n\nভাষানুবাদের শ্রেণিবিন্যাস\nসাধারণত অনুবাদ পদ্ধতির দুটি শ্রেণী নির্ণয় বর্ণনা করা হয়। যথা- আক্ষরিক অনুবাদ ও ভাবগত অনুবাদ। কেউ কেউ আবার মূলানুগ ও স্বাধীন এই দু’ধরনের অনুবাদ পদ্ধতির কথা স্বীকার করেছেন। অনুবাদের প্রকরণ কৌশলগুলিকে মূলত তিনটি স্তরে ভাগ করা হয়ে থাকে।\n\nশব্দের স্তর\nঅন্বয়ের স্তর\nশব্দার্থের স্তর। এছাড়া কাব্য কবিতার অনুবাদের ক্ষেত্রে একটু ভিন্নমাত্রা পায়।\nছন্দ বা ধ্বনিঝংকারের স্তর\nঅলংকারের স্তর।\n\n\nভাষানুবাদের পদ্ধতি\nগবেষণাগারে গবেষণার মতো অনুবাদ চর্চায় প্রাথমিক পদ্ধতি কতকগুলি স্তর পরম্পরার মধ্য দিয়ে সাধিত হয়।\n\nএখানে সর্বাগ্রে কোন মূলপাঠ থেকে লক্ষ্য ভাষায় অনুবাদের বিষয় নির্বাচন করতে হয়।\nলক্ষ্য ভাষা ও উৎস ভাষার পারস্পরিক যোগসূত্র নির্ণয়।\nউভয় ভাষার ভাষাবিজ্ঞানের ধ্বনিতত্ত্ব, রূপতত্ত্ব্ব, শব্দার্থতত্ত্ব, অন্বয়তত্ত্বগ",
+      "original_metadata": {
+        "id": "WP-BN-04373f8ff88f",
+        "topic_id": "T32",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6",
+        "revision_or_version": "2025-05-08T13:51:42Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-05-08T13:51:42Z",
+        "retrieved_at": "2026-12-17T12:15:08.253216+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6 (page_id=14907)",
+        "evidence_text_or_permitted_reference": "ভাষান্তর বা অনুবাদ একটি ভাষা থেকে অন্য আরেকটি ভাষায় পরিকল্পনাগত রূপান্তর প্রক্রিয়া।  ভাষার অনুবাদে দুটি ভাষার মধ্যে যে ভাষা থেকে অনুবাদ করা হয় তাকে \"উৎস ভাষা\", এবং যে ভাষায় অনুবাদ করা হচ্ছে তাকে \"লক্ষ্য ভাষা\" বলা হয়। অর্থাৎ উৎস ভাষা থেকে লক্ষ্য ভাষায় ভাষাগত উপাদান এবং যোগ্যতার (বিষয়, বক্তব্য, ভঙ্গি ইত্যদি) দ্বারা পাঠ নির্ণয় করার রূপান্তরের প্রক্রিয়াই ‘ভাষানুবাদ’।\n\nএকজন অনুবাদক সর্বদা অসাবধানতাবশত উৎস-ভাষা শব্দ, ব্যাকরণ, বা বাক্যবিন্যাস লক্ষ্য-ভাষা রেন্ডারিং-এ প্রবর্তনের ঝুঁকি নিয়ে থাকে...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018"
+        ],
+        "split_group": "অনুবাদ",
+        "split": "unassigned",
+        "content_hash": "04373f8ff88fda1482b11f5a7f35524bb37c41c7d73d8af750e70e8482f9db19",
+        "validated_at": "2026-12-17T13:12:52.226046+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-13389aeb8c24",
+      "original_topic_id": "T32",
+      "text": "\nবাংলা ভাষায় কুরআনের অনুবাদকবৃন্দ\nশাহ মুহম্মদ সগীর, ১৩৮৯\nআবদুল হাকিম, ১৬২০\nরাজেন্দ্রলাল মিত্র, ১৭৭৯ (প্রথম পারা, সাম্প্রদায়িক বিদ্বেষ প্রসূত ত্রুটিপূর্ণ অনুবাদ)\nমওলানা আমিরুদ্দীন বসুনিয়া ,১৮০৮ (আমপারা।)\nমৌলুভী নাঈমুদ্দীন, ১৮৩৬\nআকবর আলী, ১৮৬৫ (আমপারা ও সুরা ফাতিহা, ১৭৮০ সালে অনুদিত শাহ আবদুল কাদেরের উর্দু অনুবাদের বাংলা, পুঁথির মতো ছন্দানুবাদ। )\nপাদ্রি তারাচরণ মিত্র,১৮৭৩ ( প্রথম ১২ পারা)\nগিরিশ চন্দ্র সেন, ১৮৮১-১৮৮৫ (সাম্প্রদায়িক বিদ্বেষ প্রসূত ত্রুটিপূর্ণ অনুবাদ।)\nমাওলানা নায়ীমুদ্দীন, ১৮৮৭ (বিশুদ্ধ পরিপূর্ণ অনুবাদ।)\nআকবর উদ্দিন,১৮৮৯ (লেখক নিজে পবিত্র কোরআনের প্রথম পূর্ণাঙ্গ অনুবাদ সমাপ্ত করতে সমর্থ হন।)\nফিলিপ বিশ্বাস, (কলকাতা থেকে ১৮৯১ সালে প্রকাশিত এই অনুবাদের আসল উদ্দেশ্য ছিল ইসলাম ধর্মকে হেয় করা। আর এ জন্য তা বিনা মূল্যে বিতরণ করা হতো। পরে মুসলিমদের প্রবল আপত্তির কারণে সরকার অনুবাদটি বাজেয়াপ্ত করে।)\nমাওলানা আব্বাছ আলী,১৯০৫।\nআকরম খাঁ এবং আব্বাছ আলী, ১৯০৫। (যৌথ অনুবাদটি ছিল তিন ভাষায় সমন্বিত। আরবি, বাংলা ও উর্দু ভাষায় এই কোরআন অনূদিত হয়ে প্রকাশিত হয়েছিল।)\nআবদুল ছাত্তার সুফী, ১৯০৭(বাংলা কবিতার ত্রিপদী ছন্দে অনূদিত প্রথম পবিত্র কুরআন অনুবাদ।)\nরেভারেন্ড উইলিয়াম গোল্ডস্যাক,১৯০৮। (সাউথ অস্ট্রেলিয়ান ব্যাপ্টিস্ট মিশনের পক্ষ থেকে ইসলাম বিদ্বেষ ও অপপ্রচারের উদ্দেশ্যে ত্রুটিপূর্ণ অনুবাদ )\nশ্রী কিরণ গোপাল সিংহ, ১৯০৮। (সাম্প্রদায়িকতা মুক্ত অমুসলিম কর্তৃক অনুমোদিত প্রথম পরিচ্ছন্ন অনুবাদ)\nমুহাম্মদ মেহেরুল্লাহ সানী, ১৯১১।\nআলাউদ্দীন আহমদ ও হাফেজ মাহমুদ শাহ, ১৯১৩।\nমাওলানা খোন্দকার আবুল ফজল আবদুল করিম, ১৯১৪।\nমুন্সী করিম বখশ, ১৯১৬ (প্রথম বাংলাতে লিখিত উচ্চারণ সহ কুরআন।)\nমাওলানা মুহাম্মদ রুহুল আমিন, ১৯১৭।\nমাওলানা এয়ার আহমদ এলটি,১৯২০।\nমোহাম্মদ আবদুল হাকিম,১৯২২।\nমাওলানা শেখ ইদ্রিস আহমদ, ১৯২৩।\nমাওলানা ফাজেল মকিমী,১৯২৪\nফজলুর রহীম চৌধুরী,১৯২৬।\nমোহাম্মদ আবদুর রশিদ ছিদ্দিকী,১৯২৭(গদ্য ও পদ্য—দুই রীতিতে অনূদিত , বঙ্গ ভাষায় কোরআন অনুবাদের একটি ব্যতিক্রম রীতি)\nমাওলানা ওসমান গনি, ১৯২৮।",
+      "original_metadata": {
+        "id": "WP-BN-13389aeb8c24",
+        "topic_id": "T32",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%86%E0%A6%A8%E0%A7%87%E0%A6%B0%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
+        "revision_or_version": "2025-12-14T17:59:24Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-12-14T17:59:24Z",
+        "retrieved_at": "2026-12-17T12:15:15.923071+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%86%E0%A6%A8%E0%A7%87%E0%A6%B0%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AC%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE (page_id=263311)",
+        "evidence_text_or_permitted_reference": "\nবাংলা ভাষায় কুরআনের অনুবাদকবৃন্দ\nশাহ মুহম্মদ সগীর, ১৩৮৯\nআবদুল হাকিম, ১৬২০\nরাজেন্দ্রলাল মিত্র, ১৭৭৯ (প্রথম পারা, সাম্প্রদায়িক বিদ্বেষ প্রসূত ত্রুটিপূর্ণ অনুবাদ)\nমওলানা আমিরুদ্দীন বসুনিয়া ,১৮০৮ (আমপারা।)\nমৌলুভী নাঈমুদ্দীন, ১৮৩৬\nআকবর আলী, ১৮৬৫ (আমপারা ও সুরা ফাতিহা, ১৭৮০ সালে অনুদিত শাহ আবদুল কাদেরের উর্দু অনুবাদের বাংলা, পুঁথির মতো ছন্দানুবাদ। )\nপাদ্রি তারাচরণ মিত্র,১৮৭৩ ( প্রথম ১২ পারা)\nগিরিশ চন্দ্র সেন, ১৮৮১-১৮৮৫ (সাম্প্রদায়িক বিদ্বেষ প্রসূত ত্রুটিপূর্ণ অনুবাদ।)\nমাওলানা নায়ীমুদ্দীন, ১৮৮৭ (...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018"
+        ],
+        "split_group": "কুরআনের অনুবাদের তালিকা",
+        "split": "unassigned",
+        "content_hash": "13389aeb8c241714ef6d0ecf88bfb7c9ec1162bba076579623b32a8cf4e20782",
+        "validated_at": "2026-12-17T13:12:52.318717+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-06cb4baeb0e3",
+      "original_topic_id": "T33",
+      "text": "পহেলা ফাল্গুন বা পয়লা ফাল্গুন বাংলা পঞ্জিকার একাদশতম মাস ফাল্গুনের প্রথম দিন ও বসন্তের প্রথম দিন। গ্রেগরীয় বর্ষপঞ্জি অনুসারে ১৪ই ফেব্রুয়ারি পহেলা ফাল্গুন পালিত হয়। বসন্তকে বরণ করে নেয়ার জন্য বাংলাদেশে  বিশেষ উৎসবের সাথে পালিত হয়। বাংলাদেশে জাতীয় বসন্ত উৎসব উদ্‌যাপন পরিষদ এই দিনকে বরণ করতে চারুকলার বকুলতলায় এবং ধানমণ্ডির রবীন্দ্র সরোবর উন্মুক্ত মঞ্চে প্রতিবছর জাতীয় বসন্ত উৎসব আয়োজন করে। পশ্চিমবঙ্গের শান্তিনিকেতনে এ দিন বসন্ত উৎসব পালন করা হয়।\n\n\nইতিহাস\nবাংলার এই অঞ্চলে, প্রাচীন আমল থেকেই বসন্ত উৎসব পালিত হচ্ছে। বিশ্বকবি রবীন্দ্রনাথ ঠাকুরের সময়কাল থেকেই  পশ্চিমবঙ্গের শান্তিনিকেতনে বিশেষ নৃত্যগীতের মাধ্যমে বসন্তোৎসব পালনের রীতি চলে আসছে।  বঙ্গাব্দ ১৪০১ সাল থেকে বাংলাদেশে প্রথম ‘বসন্ত উৎসব’ উদ্‌যাপন করার রীতি চালু হয়। সেই থেকে জাতীয় বসন্ত উৎসব উদ্‌যাপন পরিষদ বসন্ত উৎসব নিয়মিত আয়োজন করে আসছে।\n\n\nআরও দেখুন\nরবীন্দ্রজয়ন্তী\nমাঘী পূর্ণিমা\nবৈসাবি উৎসব\nফাল্গুনী পূর্ণিমা\nপহেলা বৈশাখ\nঅমর একুশে গ্রন্থমেলা\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-06cb4baeb0e3",
+        "topic_id": "T33",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BE%20%E0%A6%AB%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%97%E0%A7%81%E0%A6%A8",
+        "revision_or_version": "2026-04-06T19:46:22Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-04-06T19:46:22Z",
+        "retrieved_at": "2026-12-17T00:56:10.532600+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BE%20%E0%A6%AB%E0%A6%BE%E0%A6%B2%E0%A7%8D%E0%A6%97%E0%A7%81%E0%A6%A8 (page_id=486940)",
+        "evidence_text_or_permitted_reference": "পহেলা ফাল্গুন বা পয়লা ফাল্গুন বাংলা পঞ্জিকার একাদশতম মাস ফাল্গুনের প্রথম দিন ও বসন্তের প্রথম দিন। গ্রেগরীয় বর্ষপঞ্জি অনুসারে ১৪ই ফেব্রুয়ারি পহেলা ফাল্গুন পালিত হয়। বসন্তকে বরণ করে নেয়ার জন্য বাংলাদেশে  বিশেষ উৎসবের সাথে পালিত হয়। বাংলাদেশে জাতীয় বসন্ত উৎসব উদ্‌যাপন পরিষদ এই দিনকে বরণ করতে চারুকলার বকুলতলায় এবং ধানমণ্ডির রবীন্দ্র সরোবর উন্মুক্ত মঞ্চে প্রতিবছর জাতীয় বসন্ত উৎসব আয়োজন করে। পশ্চিমবঙ্গের শান্তিনিকেতনে এ দিন বসন্ত উৎসব পালন করা হয়।\n\n\nইতিহাস\nবাংলার এই অঞ্চলে, প্রাচীন আমল থেকে...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200C"
+        ],
+        "split_group": "পহেলা ফাল্গুন",
+        "split": "unassigned",
+        "content_hash": "06cb4baeb0e318128ca86247ed7222ec6f3ca5573d203883bd0bc85fdbcdb17c",
+        "validated_at": "2026-12-17T13:12:52.232042+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-3ac83563bfa0",
+      "original_topic_id": "T33",
+      "text": "বাংলাদেশী বর্ষপঞ্জি (বাংলা সাল, এছাড়াও বাংলা বছর নামে পরিচিত) গ্রেগরীয় ক্যালেণ্ডার এবং ইসলামী ক্যালেণ্ডারের পাশাপাশি বাংলাদেশে ব্যবহৃত একটি সরকারি ক্যালেণ্ডার। এই অঞ্চলের প্রাচীন ক্যালেণ্ডারের ঐতিহ্য বহন করে, এটি ১৫৮৪ সালের ১০/১১ মার্চ মুঘল সম্রাট আকবর কর্তৃক প্রবর্তিত তা'রিখ-ই-ইলাহি (ঐশ্বরিক যুগ) ভিত্তিক। অমর্ত্য সেন উল্লেখ করেন যে আকবরের প্রভাবের মাত্র কয়েকটি চিহ্নই বর্তমান। এই ক্যালেণ্ডার কৃষি, উৎসব এবং রাজস্ব ও কর আদায়ের জন্য ঐতিহ্যবাহী রেকর্ড রক্ষণের ক্ষেত্রে বাংলাদেশের জন্য গুরুত্বপূর্ণ।\nএই ক্যালেণ্ডারের মতে, বাংলাদেশে এখনও সরকার কর্তৃক জমি রাজস্ব আদায় করা হয়। ক্যালেণ্ডারের নতুন বছরের দিন, পহেলা বৈশাখ, একটি জাতীয় ছুটি।\n\n\nউৎপত্তি\nবিভিন্ন শিলালিপি প্রমাণ অনুসারে, মুসলিম শাসন আসার আগে, বাংলায় ব্যাপকভাবে ব্যবহৃত হত সক-যুগ। বাংলার মানুষেরা বিক্রমী ক্যালেণ্ডার ব্যবহার করত। এই ক্যালেণ্ডারের নাম রাজা বিক্রমাদিত্যের নামে, এবং এর শূন্য তারিখ ছিল খ্রিস্টপূর্ব ৫৭ সাল। গ্রামীণ বাংলা সম্প্রদায়গুলিতে, অন্যান্য  অনেক অঞ্চলের মতো বাংলা ক্যালেণ্ডারকে \"বিক্রমাদিত্য\" বলেই জানা যায়। তবে, ৫৭ খ্রিস্টপূর্বাব্দ থেকে শুরু হয় এমন অন্যান্য অঞ্চলগুলির বিপরীতে, আধুনিক বাংলাদেশী এবং বাংলা ক্যালেণ্ডার ৫৯৩ খ্রিস্টাব্দ থেকে শুরু হয়, যা ইঙ্গিত দেয় যে শুরুর রেফারেন্স বছরটি কোন এক সময়ে সমন্বয় করা হয়েছিল।\n\n\nআকবরের প্রভাব\nফসলের চক্র সৌর ক্যালেণ্ডারের উপর নির্ভরশীল ছিল। আকবরের আমলের আগে মুঘল সরকারের ইসলামী চান্দ্র ক্যালেণ্ডার কর আদায়ে সমস্যা তৈরি করেছিল, কারণ চান্দ্র বছর সৌর বছরের চেয়ে প্রতি বছর প্রায় এগারো দিন কম ছিল। ফসলের চক্র অনুসারে জমি কর ও ফসল কর আদায়ের জন্য সম্রাট আকবর তার জ্যোতির্বিদ ফতুল্লাহ শিরাজীকে একটি নতুন সমন্বিত ক্যালেণ্ডার তৈরি করার দায়িত্ব দেন। ১৫৮৪ সালে, কর আদায় সংস্কারের অংশ হিসেবে সম্রাট আকবর একটি নতুন ক্যালেণ্ডার চালু করেন।\nশিরাজীর নতুন ক্যালেণ্ডারটি 'তারিখ-ই-ইলাহি' (ভগবানের যুগ) নামে পরিচিত ছিল। এটি শূন্য বছর হিসাবে ১৫৫৬ সালকে ব্যবহার করে, যা সম্রাট আকবরের সি",
+      "original_metadata": {
+        "id": "WP-BN-3ac83563bfa0",
+        "topic_id": "T33",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%80%20%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%AA%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF",
+        "revision_or_version": "2026-10-31T06:02:39Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-10-31T06:02:39Z",
+        "retrieved_at": "2026-12-17T00:56:19.596667+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%80%20%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%AA%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF (page_id=1428152)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশী বর্ষপঞ্জি (বাংলা সাল, এছাড়াও বাংলা বছর নামে পরিচিত) গ্রেগরীয় ক্যালেণ্ডার এবং ইসলামী ক্যালেণ্ডারের পাশাপাশি বাংলাদেশে ব্যবহৃত একটি সরকারি ক্যালেণ্ডার। এই অঞ্চলের প্রাচীন ক্যালেণ্ডারের ঐতিহ্য বহন করে, এটি ১৫৮৪ সালের ১০/১১ মার্চ মুঘল সম্রাট আকবর কর্তৃক প্রবর্তিত তা'রিখ-ই-ইলাহি (ঐশ্বরিক যুগ) ভিত্তিক। অমর্ত্য সেন উল্লেখ করেন যে আকবরের প্রভাবের মাত্র কয়েকটি চিহ্নই বর্তমান। এই ক্যালেণ্ডার কৃষি, উৎসব এবং রাজস্ব ও কর আদায়ের জন্য ঐতিহ্যবাহী রেকর্ড রক্ষণের ক্ষেত্রে বাংলাদেশের জন্য গুরুত্বপূর্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলাদেশী বর্ষপঞ্জি",
+        "split": "unassigned",
+        "content_hash": "3ac83563bfa0cccf50b023200f4b44cf1d58551435557240ec3b135ec8195164",
+        "validated_at": "2026-12-17T13:12:52.584866+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-03501b1d13ab",
+      "original_topic_id": "T34",
+      "text": "হিন্দুধর্ম নেদারল্যান্ডসের একটি সংখ্যালঘু ধর্ম, যা ২০১৯ সালে মোট জনসংখ্যার প্রায় ১.০% প্রতিনিধিত্ব করে। যুক্তরাজ্য এবং ইতালির পরে, ইউরোপের তৃতীয় বৃহত্তম হিন্দু সম্প্রদায় নেদারল্যান্ডসে বাস করে।\nনেদারল্যান্ডসে হিন্দু সম্প্রদায়ের অর্থায়নে পাঁচটি হিন্দু স্কুল রয়েছে, যেগুলোকে জাতীয় স্কুল হিসেবে গণ্য করা হয়। স্কুলগুলি অন্যান্য স্কুলের মতো একই পাঠ্যক্রম অনুসরণ করে। পাঠ্যক্রমের মধ্যে রামায়ণ ও মহাভারতের মতো হিন্দু মহাকাব্যের শিক্ষা এবং হিন্দু উৎসব উদযাপন অন্তর্ভুক্ত রয়েছে।\n\nসম্প্রদায়ের অভিযোগের সমাধান করার জন্য এবং কখনও কখনও তাদের দ্বারা সম্মুখীন হওয়া নৃশংসতাগুলিকে তুলে ধরার জন্য হিন্দুরা 'অগ্নি' নামে তাদের নিজস্ব মানবাধিকার গ্রুপও প্রতিষ্ঠা করেছে। তাদের নিজস্ব রেডিও অনুষ্ঠানের আয়োজন করার পাশাপাশি, হিন্দু সম্প্রদায় তাদের নিজস্ব 30 মিনিটের সাপ্তাহিক অনুষ্ঠান 'ওহম' জাতীয় টেলিভিশনে সম্প্রচার করত। লোকেদের সাহায্য করার জন্য 'সেবা নেটভার্ক' নামে তাদের নিজস্ব দাতব্য সংস্থাও রয়েছে।\nঅনেক সাংস্কৃতিক প্ল্যাটফর্ম এবং সমাজ আছে যারা নেদারল্যান্ডে হিন্দু সংস্কৃতি বজায় রাখার চেষ্টা করে, যেমন সরস্বতী আর্ট  ওয়েব্যাক মেশিনে আর্কাইভকৃত ২৬ জুন ২০২৪ তারিখে এবং হিন্দোরামা।\n\n\nজনসংখ্যা\n২০১০ থেকে ২০১৯ সাল পর্যন্ত হিন্দু জনসংখ্যার পরিবর্তন।\n\nনেদারল্যান্ডে প্রদেশ অনুসারে হিন্দুদের শতাংশ:\n\n\nমন্দির\n\nশ্রী শ্রী রাধে শ্যাম মন্দির, দ্য হেগ\nশ্রী কৃষ্ণ ধাম, Weimarstraat 213, 2562 HG দ্য হেগ\nমন্দির ত্রিলোকি ধাম,  টঙ্গেলরেস্ট্রেট 371, 5642 NC আইন্দহোভেন\nশ্রী জগদম্বে মন্দির, গ্রেন্ড 37-22, 8255 টিজে লেলিস্টাড, হল্যান্ড\nশ্রী রাম মন্দির, স্টেশনস্লান 18, উইজচেন\nশ্রী দুর্গা মন্দির, রটারডাম\nবিনয়গর মন্দির, ডেন হেল্ডার\nশ্রী গণেশ মন্দির, উট্রেখ্ট\nআরুলমিগু শ্রী অরুণাচলেশ্বর মন্দির, বেভারভিক\nশ্রী বিষ্ণু মন্দির, আলমেরে\n\n\nআরও দেখুন\nহিন্দু সাম্রাজ্য এবং রাজবংশের তালিকা\nহিন্দুধর্মের ইতিহাস\nহিন্দু উৎসবের তালিকা\nদেশ অনুযায়ী হিন্দুধর্ম\nত্রিনিদাদ ও টোবাগোতে হিন্দুধর্ম\nগায়ানায় হিন্দুধর্ম\nকানাডায় হিন্দুধর্ম\nমরিশা",
+      "original_metadata": {
+        "id": "WP-BN-03501b1d13ab",
+        "topic_id": "T34",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A8%E0%A7%87%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%B8%E0%A7%87%20%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE",
+        "revision_or_version": "2026-11-16T00:58:09Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-16T00:58:09Z",
+        "retrieved_at": "2026-12-17T12:16:17.074972+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A8%E0%A7%87%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%B8%E0%A7%87%20%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE (page_id=1153452)",
+        "evidence_text_or_permitted_reference": "হিন্দুধর্ম নেদারল্যান্ডসের একটি সংখ্যালঘু ধর্ম, যা ২০১৯ সালে মোট জনসংখ্যার প্রায় ১.০% প্রতিনিধিত্ব করে। যুক্তরাজ্য এবং ইতালির পরে, ইউরোপের তৃতীয় বৃহত্তম হিন্দু সম্প্রদায় নেদারল্যান্ডসে বাস করে।\nনেদারল্যান্ডসে হিন্দু সম্প্রদায়ের অর্থায়নে পাঁচটি হিন্দু স্কুল রয়েছে, যেগুলোকে জাতীয় স্কুল হিসেবে গণ্য করা হয়। স্কুলগুলি অন্যান্য স্কুলের মতো একই পাঠ্যক্রম অনুসরণ করে। পাঠ্যক্রমের মধ্যে রামায়ণ ও মহাভারতের মতো হিন্দু মহাকাব্যের শিক্ষা এবং হিন্দু উৎসব উদযাপন অন্তর্ভুক্ত রয়েছে।\n\nসম্প্রদায়ের অভিযোগ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "নেদারল্যান্ডসে হিন্দুধর্ম",
+        "split": "unassigned",
+        "content_hash": "03501b1d13ab7cd5ecc413ca800cd1e6e89f0d15be6e74665015a28a019e99b4",
+        "validated_at": "2026-12-17T13:12:52.220604+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-21dfbe244599",
+      "original_topic_id": "T34",
+      "text": "হিন্দুধর্ম ও বৌদ্ধধর্মের মধ্যে উত্তর ভারতের গাঙ্গেয় সংস্কৃতির সাধারণ মিল রয়েছে, যা দ্বিতীয় নগরায়নের সময় ৫০০ খ্রিস্টপূর্ব অব্দের সময় সংঘটিত হয়। তাদের একইরকম বিশ্বাস রয়েছে এবং তারা একে অপরের পাশাপাশি অবস্থান করে, পাশাপাশি তাদের মধ্যে পার্থক্যও রয়েছে।\nবৌদ্ধধর্ম ভারতীয় উপমহাদেশে গুরুত্ব লাভ করে, কারণ এটি রাজকীয় আদালত দ্বারা সমর্থিত ছিল, কিন্তু গুপ্ত যুগের পর থেকে এর গুরুত্ব কমতে থাকে এবং ১১শ শতাব্দীর দিকে গুনগতভাবে ভারত থেকে হারিয়ে যায়, তবে শুধু কিছু জায়গায় অবশিষ্ট থাকে। ভারতের বাইরে এর অস্তিত্বের বিস্তৃতি বহাল থাকে এবং এটি বর্তমানে বেশ কিছু এশীয় দেশের প্রধান ধর্ম।\nহিন্দুধর্ম ও বৌদ্ধধর্ম উত্তর ভারতে উৎপত্তি লাভ করলেও পরবর্তীতে ৫০০ খ্রিস্টপূর্বের সময় এটি এশিয়া জুড়ে বিস্তৃতি লাভ করে।\n\n\nআরও দেখুন\nব্রহ্ম (বৌদ্ধধর্ম)\nবিষ্ণুর অবতার হিসেবে বৌদ্ধ\nপ্রাচ্য ধর্মে বুদ্ধ\nবৌদ্ধধর্ম ও জৈনধর্ম\nতুলনামূলক ধর্মতত্ত্ব\nপ্রাচ্য শিল্পকলার ইতিহাস\nবৌদ্ধধর্ম-সম্পর্কিত নিবন্ধের সূচি\nজাম্বুভিপ\nকানহেরি গুহা\nনিবিষ্ট যোগব্যায়াম\nধর্মনিরপেক্ষ বৌদ্ধধর্ম\nবৌদ্ধধর্মে নিরামিষভোজন\n\n\nতথ্যসূত্র\n\n\nউৎস",
+      "original_metadata": {
+        "id": "WP-BN-21dfbe244599",
+        "topic_id": "T34",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE%20%E0%A6%93%20%E0%A6%AC%E0%A7%8C%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE",
+        "revision_or_version": "2026-09-13T02:08:29Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-09-13T02:08:29Z",
+        "retrieved_at": "2026-12-17T12:16:19.700442+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE%20%E0%A6%93%20%E0%A6%AC%E0%A7%8C%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE (page_id=1015976)",
+        "evidence_text_or_permitted_reference": "হিন্দুধর্ম ও বৌদ্ধধর্মের মধ্যে উত্তর ভারতের গাঙ্গেয় সংস্কৃতির সাধারণ মিল রয়েছে, যা দ্বিতীয় নগরায়নের সময় ৫০০ খ্রিস্টপূর্ব অব্দের সময় সংঘটিত হয়। তাদের একইরকম বিশ্বাস রয়েছে এবং তারা একে অপরের পাশাপাশি অবস্থান করে, পাশাপাশি তাদের মধ্যে পার্থক্যও রয়েছে।\nবৌদ্ধধর্ম ভারতীয় উপমহাদেশে গুরুত্ব লাভ করে, কারণ এটি রাজকীয় আদালত দ্বারা সমর্থিত ছিল, কিন্তু গুপ্ত যুগের পর থেকে এর গুরুত্ব কমতে থাকে এবং ১১শ শতাব্দীর দিকে গুনগতভাবে ভারত থেকে হারিয়ে যায়, তবে শুধু কিছু জায়গায় অবশিষ্ট থাকে। ভারতের বাইরে ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "হিন্দুধর্ম ও বৌদ্ধধর্ম",
+        "split": "unassigned",
+        "content_hash": "21dfbe2445995cf47fc666b4aa9c6f9a20eff40f3d2a466e2a168bd28f1f0768",
+        "validated_at": "2026-12-17T13:12:52.391794+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-193ac0aef14d",
+      "original_topic_id": "T35",
+      "text": "অলাভজনক সংগঠন (এনপিও, এছাড়াও অ-ব্যবসায়িক সত্তা হিসাবে পরিচিত) হলো একটি সংগঠন যা উদ্দেশ্য বা লক্ষ্য অর্জন করতে সংগঠনের পরিচালক (বা সমতূল্য) কর্তৃক লাভ বা লভ্যাংশ হিসেবে উদ্বৃত্ত আয় বিতরণের পাশাপাশি উদ্বৃত্ত আয় ব্যবহার করে থাকে। এটি বিতরণ বাধ্যতা হিসাবে পরিচিত।\n\n\nকার্যাবলী\nব্যবস্থাপনা বিধান\nদায়বদ্ধতা এবং নিরীক্ষণ বিধান\nসত্তা অবলোপনের ব্যবস্থা\nকর্পোরেট এবং ব্যক্তিগত দাতাদের করের স্থিতি\nপ্রতিষ্ঠাতার করের অবস্থা\n\n\nআরও দেখুন\n\n\nতথ্যসূত্র\n\n\nআরও পড়ুন\nSnyder, Gary R., Nonprofits: On the Brink : How Nonprofits have lost their way and some essentials to bring them back, 2006.\nP. Hartigan, 2006, 'It's about people, not profits', Business Strategy Review, Winter 2006\n\n\nবহিঃসংযোগ\n\nকার্লিতে অলাভজনক সম্পদ (ইংরেজি)\nএনজিও ভারত\nএইড ফর চেন্জ\nআওয়ার কমিউটিনি  ওয়েব্যাক মেশিনে আর্কাইভকৃত ১৮ ডিসেম্বর ২০১০ তারিখে অস্ট্রেলিয়ান অলাভজনক খাতের সম্পদ",
+      "original_metadata": {
+        "id": "WP-BN-193ac0aef14d",
+        "topic_id": "T35",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A6%9C%E0%A6%A8%E0%A6%95%20%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%A8",
+        "revision_or_version": "2026-04-29T14:10:00Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-04-29T14:10:00Z",
+        "retrieved_at": "2026-12-17T12:18:13.671552+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A6%9C%E0%A6%A8%E0%A6%95%20%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%A8 (page_id=419380)",
+        "evidence_text_or_permitted_reference": "অলাভজনক সংগঠন (এনপিও, এছাড়াও অ-ব্যবসায়িক সত্তা হিসাবে পরিচিত) হলো একটি সংগঠন যা উদ্দেশ্য বা লক্ষ্য অর্জন করতে সংগঠনের পরিচালক (বা সমতূল্য) কর্তৃক লাভ বা লভ্যাংশ হিসেবে উদ্বৃত্ত আয় বিতরণের পাশাপাশি উদ্বৃত্ত আয় ব্যবহার করে থাকে। এটি বিতরণ বাধ্যতা হিসাবে পরিচিত।\n\n\nকার্যাবলী\nব্যবস্থাপনা বিধান\nদায়বদ্ধতা এবং নিরীক্ষণ বিধান\nসত্তা অবলোপনের ব্যবস্থা\nকর্পোরেট এবং ব্যক্তিগত দাতাদের করের স্থিতি\nপ্রতিষ্ঠাতার করের অবস্থা\n\n\nআরও দেখুন\n\n\nতথ্যসূত্র\n\n\nআরও পড়ুন\nSnyder, Gary R., Nonprofits: On the Brink : How ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "অলাভজনক সংগঠন",
+        "split": "unassigned",
+        "content_hash": "193ac0aef14d6227d2cb73c148ebf86ed7bddbe3a115f0c048425c03f6667648",
+        "validated_at": "2026-12-17T13:12:52.347886+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-199924477d72",
+      "original_topic_id": "T35",
+      "text": "হেদায়েতুল্লাহ আল মামুন এনডিসি বাংলাদেশ সিভিল সার্ভিসের একজন অবসরপ্রাপ্ত কর্মকর্তা। তিনি বাংলাদেশ সরকারি কর্ম কমিশন, বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়, সংস্কৃতি বিষয়ক মন্ত্রণালয় এবং তথ্য মন্ত্রণালয়ের সাবেক সচিব। তিনি বাণিজ্য মন্ত্রণালয় ও অর্থ বিভাগের সিনিয়র সচিব এবং বাংলাদেশ এনজিও ফাউন্ডেশনের চেয়ারম্যান হিসেবেও দায়িত্ব পালন করেছেন।\n\n\nপ্রাথমিক জীবন\nমামুন ১৯৫৮ সালের ৫ অক্টোবর ঢাকা জেলার নবাবগঞ্জে জন্মগ্রহণ করেন। তার বাবা জালাল উদ্দিন মোল্লা এবং মা ফাতেমা খাতুন। তিনি ঢাকা বিশ্ববিদ্যালয়ের ইংরেজি বিভাগ থেকে স্নাতক (সম্মান) ডিগ্রি লাভ করেন এবং ন্যাশনাল ডিফেন্স কলেজ থেকে ন্যাশনাল ডিফেন্স কোর্স সম্পন্ন করেন। তিনি ঢাকা বিশ্ববিদ্যালয়ের অধীনে পরিচালনা প্রক্রিয়া ও জননীতি (গভর্নেন্স অ্যান্ড পাবলিক পলিসি) বিষয়ে জন-বিষয়াবলী শাস্ত্রে স্নাতকোত্তর উপাধি (মাস্টার্স ইন পাবলিক এফেয়ার্স বা এমপিএ ডিগ্রি) অর্জন করেন।\n\n\nকর্মজীবন\nহেদায়েতুল্লাহ আল মামুন বিসিএস ১৯৮২ (স্পেশাল) ব্যাচের কর্মকর্তা হলেও পরে একই ব্যাচে নিয়মিত হন। তিনি ২০০৯ সালে সচিব এবং ২০১৪ সালে সিনিয়র সচিব পদে পদোন্নতি লাভ করেন। প্রশাসনের বিভিন্ন স্তরে তিনি কাজ করেছেন। তিনি বাংলাদেশ সড়ক পরিবহন কর্পোরেশনের চেয়ারম্যান, বাংলাদেশ সরকারি কর্ম কমিশন, বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়, সংস্কৃতি বিষয়ক মন্ত্রণালয়, এবং তথ্য মন্ত্রণালয়ের সচিব, পরিকল্পনা কমিশনের সদস্য, বাণিজ্য মন্ত্রণালয় ও অর্থ বিভাগের সিনিয়র সচিবসহ বিভিন্ন গুরুত্বপূর্ণ দায়িত্ব পালন করেছেন। ২০১৭ সালে তিনি সরকারি চাকরি থেকে অবসর লাভ করেন। অবসরের গ্রহণের পর তিনি বাংলাদেশ এনজিও ফাউন্ডেশনের চেয়ারম্যান হিসেবে দায়িত্ব পালন করেন।\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-199924477d72",
+        "topic_id": "T35",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A7%87%E0%A6%A6%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%A8",
+        "revision_or_version": "2026-12-02T10:33:14Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-02T10:33:14Z",
+        "retrieved_at": "2026-12-17T12:18:16.533796+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B9%E0%A7%87%E0%A6%A6%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B9%20%E0%A6%86%E0%A6%B2%20%E0%A6%AE%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%A8 (page_id=1186821)",
+        "evidence_text_or_permitted_reference": "হেদায়েতুল্লাহ আল মামুন এনডিসি বাংলাদেশ সিভিল সার্ভিসের একজন অবসরপ্রাপ্ত কর্মকর্তা। তিনি বাংলাদেশ সরকারি কর্ম কমিশন, বেসামরিক বিমান পরিবহন ও পর্যটন মন্ত্রণালয়, সংস্কৃতি বিষয়ক মন্ত্রণালয় এবং তথ্য মন্ত্রণালয়ের সাবেক সচিব। তিনি বাণিজ্য মন্ত্রণালয় ও অর্থ বিভাগের সিনিয়র সচিব এবং বাংলাদেশ এনজিও ফাউন্ডেশনের চেয়ারম্যান হিসেবেও দায়িত্ব পালন করেছেন।\n\n\nপ্রাথমিক জীবন\nমামুন ১৯৫৮ সালের ৫ অক্টোবর ঢাকা জেলার নবাবগঞ্জে জন্মগ্রহণ করেন। তার বাবা জালাল উদ্দিন মোল্লা এবং মা ফাতেমা খাতুন। তিনি ঢাকা বিশ্ববিদ্য...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "হেদায়েতুল্লাহ আল মামুন",
+        "split": "unassigned",
+        "content_hash": "199924477d7242dbd0c9eb524a4733b6b6e6ddcc0dea57a70c141123305fa3ee",
+        "validated_at": "2026-12-17T13:12:52.350776+00:00"
+      },
+      "inherited_split": "validation"
+    }
+  ]
+}

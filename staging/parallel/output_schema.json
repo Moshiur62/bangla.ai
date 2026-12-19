@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bounded automated editorial review response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_id",
+    "reviewer_agent",
+    "records",
+    "missing_topics",
+    "summary"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "pattern": "^job(0[1-9]|10)$"
+    },
+    "reviewer_agent": {
+      "enum": [
+        "opencode",
+        "cline",
+        "kilo",
+        "codex"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "document_id",
+          "relevance_status",
+          "proposed_topic_id",
+          "proposed_subtopic",
+          "mapping_rationale",
+          "evidence_text",
+          "issues",
+          "optional_question",
+          "optional_answer"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "relevance_status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNCERTAIN"
+            ]
+          },
+          "proposed_topic_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "proposed_subtopic": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mapping_rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_text": {
+            "type": "string"
+          },
+          "issues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "optional_question": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "optional_answer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "missing_topics": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^T(0[1-9]|[1-4][0-9]|50)$"
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$comment": "Coordinator additionally enforces source/evidence, exact coverage, null mapping conditions, QA conditions, inherited split and release integrity. Schema does not verify semantics."
+}

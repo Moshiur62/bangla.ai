@@ -1,0 +1,911 @@
+{
+  "job_id": "job02",
+  "assigned_agent": "cline",
+  "topic_ids": [
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-054a22ad7b6a",
+      "original_topic_id": "T06",
+      "text": "একজন নিবন্ধিত ব্যবহারকারী (ইংরেজি: Registered user) একটি ওয়েবসাইট, প্রোগ্রাম, বা অন্য সিস্টেমের একজন ব্যবহারকারী যিনি সেখানে আগেই নিবন্ধন করেছেন। নিবন্ধিত ব্যবহারকারীরা সাধারণত তাদের পরিচয় প্রমাণ করার জন্য সিস্টেমে কিছু শংসাপত্র (যেমন ব্যবহারকারীর নাম বা ই-মেইল ঠিকানা, এবং একটি পাসওয়ার্ড) প্রদান করে: এটি লগ ইন হিসাবে পরিচিত। সাধারণ জনগণের দ্বারা ব্যবহারের জন্য অভিপ্রেত সিস্টেমগুলি প্রায়শই যে কোনও ব্যবহারকারীকে একটি রেজিস্টার বা সাইন আপ ফাংশন নির্বাচন করে এবং প্রথমবার এই শংসাপত্রগুলি প্রদান করে নিবন্ধন করার অনুমতি দেয়। নিবন্ধিত ব্যবহারকারীদের অ-নিবন্ধিত ব্যবহারকারীদের মঞ্জুরের বাইরে বিশেষাধিকার দেওয়া হতে পারে।\n\n\nযুক্তিসহ ব্যাখ্যা\nব্যবহারকারীর নিবন্ধন এবং লগইন একটি সিস্টেমে নিজেকে ব্যক্তিগতকৃত করতে দেয়। উদাহরণস্বরূপ, একটি ওয়েবসাইট ব্যবহারকারীর নামের সাথে একটি স্বাগত ব্যানার প্রদর্শন করতে পারে এবং ব্যবহারকারীর দ্বারা নির্দেশিত পছন্দ অনুযায়ী এর চেহারা বা আচরণ পরিবর্তন করতে পারে। সিস্টেমটি লগ-ইন করা ব্যবহারকারীকে বার্তা পাঠাতে এবং গ্রহণ করতে এবং ব্যক্তিগত ফাইল বা অন্যান্য তথ্য দেখতে ও পরিবর্তন করার অনুমতি দিতে পারে।\n\n\nসমালোচনা\n\n\nগোপনীয়তা উদ্বেগ\nরেজিস্ট্রেশন অগত্যা একটি সিস্টেমে অন্যথায় যা থাকে তার চেয়ে বেশি ব্যক্তিগত তথ্য প্রদান করে। এমনকি যদি ব্যবহৃত শংসাপত্রগুলি অন্যথায় অর্থহীনও হয়, তারপরও সিস্টেমটি অন্য ব্যবহারকারীদের থেকে লগ-ইন করা ব্যবহারকারীকে আলাদা করতে পারে এবং এ জন্য সম্ভবত তাদের জ্ঞান বা সম্মতি ছাড়াই ব্যবহারকারীদের ক্রিয়াকলাপ বা কার্যকলাপের ইতিহাস সংরক্ষণ করতে করতে পারে। যদিও অনেক সিস্টেমের গোপনীয়তা নীতি থাকে। কিন্তু সিস্টেমের প্রকৃতির উপর নির্ভর করে, কোন ব্যবহারকারীর কাছে সঠিকভাবে কোন তথ্য সংরক্ষণ করা হয়, কীভাবে তা ব্যবহার করা হয় এবং কার সাথে ভাগ করা হয় তা জানার কোনো উপায় নাও থাকতে পারে। এমনকি একটি সিস্টেম বিজ্ঞাপন বা অন্যান্য উদ্দেশ্যে তৃতীয় পক্ষের কাছে তার ব্যবহারকারীদের থেকে সংগ্রহ করা তথ্য বিক্রি করতে পারে এই বিষয়ে সিস্টেমের স্বচ্ছতার বি",
+      "original_metadata": {
+        "id": "WP-BN-054a22ad7b6a",
+        "topic_id": "T06",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%A4%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80",
+        "revision_or_version": "2026-11-15T21:41:14Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-15T21:41:14Z",
+        "retrieved_at": "2026-12-17T11:29:07.209459+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%A4%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80 (page_id=1118853)",
+        "evidence_text_or_permitted_reference": "একজন নিবন্ধিত ব্যবহারকারী (ইংরেজি: Registered user) একটি ওয়েবসাইট, প্রোগ্রাম, বা অন্য সিস্টেমের একজন ব্যবহারকারী যিনি সেখানে আগেই নিবন্ধন করেছেন। নিবন্ধিত ব্যবহারকারীরা সাধারণত তাদের পরিচয় প্রমাণ করার জন্য সিস্টেমে কিছু শংসাপত্র (যেমন ব্যবহারকারীর নাম বা ই-মেইল ঠিকানা, এবং একটি পাসওয়ার্ড) প্রদান করে: এটি লগ ইন হিসাবে পরিচিত। সাধারণ জনগণের দ্বারা ব্যবহারের জন্য অভিপ্রেত সিস্টেমগুলি প্রায়শই যে কোনও ব্যবহারকারীকে একটি রেজিস্টার বা সাইন আপ ফাংশন নির্বাচন করে এবং প্রথমবার এই শংসাপত্রগুলি প্রদান ক...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "নিবন্ধিত ব্যবহারকারী",
+        "split": "unassigned",
+        "content_hash": "054a22ad7b6a183a8a8e93ea7f6fd020fc7948186060469e92f43b84696d00a0",
+        "validated_at": "2026-12-17T13:12:52.228780+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-17cb0acdf182",
+      "original_topic_id": "T06",
+      "text": "পূর্ণেন্দুশেখর পত্রী (২ ফেব্রুয়ারি ১৯৩১ – ১৯ মার্চ ১৯৯৭) (পূর্ণেন্দু পত্রী নামে সর্বাধিক পরিচিত; ছদ্মনাম সমুদ্রগুপ্ত) একজন বিশিষ্ট ভারতীয় বাঙালি কবি, ঔপন্যাসিক, প্রাবন্ধিক, শিশুসাহিত্যিক, সাহিত্য গবেষক, কলকাতা গবেষক, চিত্র-পরিচালক ও প্রচ্ছদশিল্পী।\n\n\nজন্ম, শিক্ষা\nপূর্ণেন্দু পত্রীর জন্ম বর্তমান পশ্চিমবঙ্গের হাওড়া জেলার শ্যামপুরের নাকোলে। পিতা পুলিনবিহারী পত্রী, মা নির্মলা দেবী। ম্যাট্রিক পরীক্ষায় উত্তীর্ণ হওয়ার পর পারিবারিক কলহের কারণে পৈতৃক ভিটা ছেড়ে চলে আসেন কলকাতায়। ১৯৪৯ সালে ইন্ডিয়ান আর্ট কলেজে ভর্তি হন বাণিজ্যিক শিল্পকলা বা কমার্শিয়াল আর্টের ছাত্র হিসেবে। যদিও নানা কারণে এই পাঠক্রম শেষ করা তার পক্ষে সম্ভব হয়নি। ছেলেবেলায় বাগনানের বিশিষ্ট কমিউনিস্ট নেতা অমল গাঙ্গুলির সংস্পর্শে এসে কমিউনিস্ট পার্টির নানান সাংস্কৃতিক কাজকর্মের সঙ্গে জড়িয়ে পড়েছিলেন। কলকাতায় অভিভাবক কাকা নিকুঞ্জবিহারী পত্রীর চলচ্চিত্র পত্রিকা 'চিত্রিতা' ও সাহিত্যপত্র দীপালি-তে তার আঁকা ও লেখার সূচনা হয়। পঞ্চাশের দশকের শুরুতে কমিউনিস্ট পার্টির সক্রিয় সদস্য হয়ে পড়লে রাজনীতি ও সাহিত্যচর্চা উভয়েই একসঙ্গে চালাতে থাকেন।\n\n\nপ্রকাশনা\n১৯৫১ সালে তার প্রথম কাব্যগ্রন্থ একমুঠো রোদ প্রকাশিত হয়। ১৯৫৮ সালে প্রকাশিত প্রথম উপন্যাস দাঁড়ের ময়না মানিক পুরস্কার লাভ করে। তাঁর অন্যান্য কাব্যগ্রন্থগুলি হল শব্দের বিছানা (১৯৭৫), তুমি এলেসূর্যোদয়  হয় (১৯৭৬) আমাদের তুমুল হৈ-হল্লা (১৯৮০) ও গভীর রাতের ট্রাঙ্ককল (১৯৮১), আমিই কচ আমিই দেবযানী ইত্যাদি। সাহিত্য গবেষক শিশির কুমার দাশ তাঁর কাব্য সম্পর্কে মন্তব্য করেন, ছন্দের কৌশল, প্রতিমা গঠনের স্পষ্টতা এবং কথনভঙ্গির ঘরোয়া চাল তার কবিতার প্রধান বৈশিষ্ট্য। পূর্ণেন্দু পত্রীর অন্যান্য উপন্যাসের মধ্যে উল্লেখযোগ্য ভোমরাগুড়ি, মালতীমঙ্গল ইত্যাদি। রূপসী বাংলার দুই কবি তার একটি বিখ্যাত প্রবন্ধগ্রন্থ। পূর্ণেন্দু পত্রী কলকাতা সম্বন্ধে প্রায় এক ডজন গ্রন্থ রচনা করেছিলেন। এগুলির মধ্যে উল্লেখযোগ্য শহর কলকাতার আদি পর্ব, বঙ্গভঙ্গ, কি করে কলকাতা হল, ছড়ায় মোড়া কলকাতা, কলকাতার রাজকা",
+      "original_metadata": {
+        "id": "WP-BN-17cb0acdf182",
+        "topic_id": "T06",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%20%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80",
+        "revision_or_version": "2026-10-15T16:08:37Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-10-15T16:08:37Z",
+        "retrieved_at": "2026-12-17T11:29:04.656833+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%20%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80 (page_id=89625)",
+        "evidence_text_or_permitted_reference": "পূর্ণেন্দুশেখর পত্রী (২ ফেব্রুয়ারি ১৯৩১ – ১৯ মার্চ ১৯৯৭) (পূর্ণেন্দু পত্রী নামে সর্বাধিক পরিচিত; ছদ্মনাম সমুদ্রগুপ্ত) একজন বিশিষ্ট ভারতীয় বাঙালি কবি, ঔপন্যাসিক, প্রাবন্ধিক, শিশুসাহিত্যিক, সাহিত্য গবেষক, কলকাতা গবেষক, চিত্র-পরিচালক ও প্রচ্ছদশিল্পী।\n\n\nজন্ম, শিক্ষা\nপূর্ণেন্দু পত্রীর জন্ম বর্তমান পশ্চিমবঙ্গের হাওড়া জেলার শ্যামপুরের নাকোলে। পিতা পুলিনবিহারী পত্রী, মা নির্মলা দেবী। ম্যাট্রিক পরীক্ষায় উত্তীর্ণ হওয়ার পর পারিবারিক কলহের কারণে পৈতৃক ভিটা ছেড়ে চলে আসেন কলকাতায়। ১৯৪৯ সালে ইন্ডিয়ান আ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "পূর্ণেন্দু পত্রী",
+        "split": "unassigned",
+        "content_hash": "17cb0acdf1822d560bb9f548ef08396bb69ac76c8c1e1e420147d32be67583d9",
+        "validated_at": "2026-12-17T13:12:52.325960+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-1867e81ccece",
+      "original_topic_id": "T07",
+      "text": "ন্যাশনাল লিগাল এইড সার্ভিসেস অর্গানাইজেশন ( জাতীয় আইনগত সহায়তা প্রদান সংস্থা  ) আইন, বিচার ও সংসদ বিষয়ক মন্ত্রকের অধীনে বাংলাদেশ সরকারের একটি বিধিবদ্ধ সংস্থা যা দরিদ্র বাংলাদেশীদের আইনি সহায়তা দেওয়ার জন্য দায়বদ্ধ। সিনিয়র জেলা জজ মোঃ সাইফুল ইসলাম সংগঠনের বর্তমান পরিচালক।\n\n\nইতিহাস\nবাংলাদেশ সরকারের আইন সহায়তা কর্মসূচী বাস্তবায়নের নিমিত্তে আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয় কর্তৃক ইতোপূর্বে ১৯৯৪ ও ১৯৯৭ সালে দুইবার রেজুলেশন করা হলেও লিগ্যাল এইড\nব্যবস্থার প্রাতিষ্ঠানিকীকরণ না হওয়ায় সে সময়কার আইন সহায়তা কর্মসূচি ব্যর্থ হয়। এ কারণে ২০০০ সালে আইনগত সহায়তা প্রদান আইন পাশ হওয়ার পরপরই সরকার একটি প্রজ্ঞাপন জারি করে। সংবিধিবদ্ধ সংস্থা হিসেবে জাতীয় আইনগত সহায়তা প্রদান সংস্থা প্রতিষ্ঠা করে। সমগ্র বাংলাদেশে সরকারি আইন সহায়তা কার্যক্রম বাস্তবায়নের দায়িত্ব এ সংস্থার উপর ন্যস্ত থাকলেও প্রয়ােজনীয় প্রাতিষ্ঠানিক অবকাঠামাের অভাবে ২০০৯ সালের পূর্ব পর্যন্ত সরকারি আইন সহায়তা কর্মসূচীর উল্লেখযােগ্য কোনাে অগ্রগতি হয়নি। ২০০৯ সালে জাতীয় আইনগত সহায়তা প্রদান সংস্থাকে একটি সক্ষম ও কার্যকর প্রতিষ্ঠান হিসেবে গড়ে তােলার প্রথম উদ্যোগ গ্রহণ করা হয়। এ সময় সংস্থার জনবল কাঠামাে পুন:বিন্যাস করে প্রয়ােজনীয় সংখ্যক কর্মকর্তা-\nকর্মচারী নিয়ােগ প্রদান করা হয়। প্রথমবারের মতাে সংস্থায় পূর্ণকালীন পরিচালক নিয়ােগ করা হয়। সংস্থার অফিসসহ অন্যান্য ভৌত অবকাঠামাে সৃষ্টি করা হয়। সংস্থার অধীনে দেশের ৬৪টি জেলায় জেলা ও দায়রা জজের নেতৃত্বে জেলা লিগ্যাল এইড কমিটি গঠন করা হয়েছে। প্রত্যেক জেলা জজ আদালত ভবনে একটি লিগ্যাল এইড অফিস স্থাপন করা হয়। জেলা লিগ্যাল এইড কমিটিকে পুনর্গঠনের পাশাপাশি সারাদেশের উপজেলা ও ইউনিয়ন পর্যায়ে লিগ্যাল এইড কমিটি গঠন করা হয়। সুপ্রীম কোর্টে লিগ্যাল এইড কার্যক্রমকে ঢেলে সাজানাে হয়। লিগ্যাল এইড বিষয়ক আইন, নীতিমালা ও প্রবিধানমালা সংশােধন করা হয়। দরিদ্র জনগণকে আইনগত পরামর্শসহ তথ্য সেবা প্রদানের লক্ষ্যে হটলাইন সার্ভিস চালুর পাশাপাশি সংস্থার সেবাধর্মী কার্যক্রমকে ডিজি",
+      "original_metadata": {
+        "id": "WP-BN-1867e81ccece",
+        "topic_id": "T07",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%97%E0%A6%A4%20%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8%20%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE",
+        "revision_or_version": "2026-05-21T18:05:08Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-05-21T18:05:08Z",
+        "retrieved_at": "2026-12-17T11:38:21.614769+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%97%E0%A6%A4%20%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%BE%E0%A6%A8%20%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE (page_id=779905)",
+        "evidence_text_or_permitted_reference": "ন্যাশনাল লিগাল এইড সার্ভিসেস অর্গানাইজেশন ( জাতীয় আইনগত সহায়তা প্রদান সংস্থা  ) আইন, বিচার ও সংসদ বিষয়ক মন্ত্রকের অধীনে বাংলাদেশ সরকারের একটি বিধিবদ্ধ সংস্থা যা দরিদ্র বাংলাদেশীদের আইনি সহায়তা দেওয়ার জন্য দায়বদ্ধ। সিনিয়র জেলা জজ মোঃ সাইফুল ইসলাম সংগঠনের বর্তমান পরিচালক।\n\n\nইতিহাস\nবাংলাদেশ সরকারের আইন সহায়তা কর্মসূচী বাস্তবায়নের নিমিত্তে আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয় কর্তৃক ইতোপূর্বে ১৯৯৪ ও ১৯৯৭ সালে দুইবার রেজুলেশন করা হলেও লিগ্যাল এইড\nব্যবস্থার প্রাতিষ্ঠানিকীকরণ না হওয়ায় সে সময...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "জাতীয় আইনগত সহায়তা প্রদান সংস্থা",
+        "split": "unassigned",
+        "content_hash": "1867e81ccecee20969d0fd17111272b2dd4116517576f3ceee87f5a2da87b1a4",
+        "validated_at": "2026-12-17T13:12:52.340575+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-2c0ae70d30ee",
+      "original_topic_id": "T07",
+      "text": "এইড অর্গানাইজেশন অব দ্য ওলামা (সংক্ষেপে আইওইউ; পূর্বনাম আর রশিদ ট্রাস্ট) পাকিস্তান ভিত্তিক একটি বেসরকারি দাতব্য সংস্থা। ১৯৯৬ সালের ১৩ ফেব্রুয়ারি এটি প্রতিষ্ঠা করেন রশিদ আহমদ লুধিয়ানভি। প্রতিষ্ঠালগ্ন থেকে এটি আফগানিস্তান ও পাকিস্তানে দাতব্য ও কল্যাণমূলক প্রকল্প শুরু করে এবং বিশ্বব্যাপী মুসলিম জিহাদিদের আর্থিক ও আইনি সহায়তা প্রদান করে। মার্কিন যুক্তরাষ্ট্রের ট্রেজারি বিভাগের মতে, এটি ১৯৯৯ সালে তালেবানদের জন্য তহবিল সংগ্রহ শুরু করে। আলমস ফর জিহাদের তথ্যমতে, এটি কারাগারে ইসলামপন্থীদের আর্থিক ও আইনি সহায়তা প্রদান করেছে, আফগানিস্তানে মাদ্রাসা ও মসজিদের একটি নেটওয়ার্ক প্রতিষ্ঠা করেছে এবং ওসামা বিন লাদেনের অর্থায়নে পরিচালিত আফগান দাতব্য সংস্থা ওয়াফা খাইরিয়ার সাথে এর কার্যক্রমের সমন্বয় করেছে। এর কার্যক্রমের মধ্যে সমর্থনকারী প্রকাশনাগুলো টুইন টাওয়ার এবং পেন্টাগন আক্রমণকারী আরব আত্মঘাতী বোমারুদের প্রচার এবং সরাসরি প্রশংসা করে। ২০০১ সালের সেপ্টেম্বরে সংস্থাটিকে জাতিসংঘ কর্তৃক সন্ত্রাসীদের আর্থিক সহায়তাকারী হিসেবে তালিকাভুক্ত করা হয়েছে। যদিও নাইন ইলেভেনের পর পাকিস্তান কর্তৃক এর ব্যাংক অ্যাকাউন্টগুলো জব্দ করা হয়েছিল, এটি ২০০১ সালে বিভিন্ন নামে নতুন অ্যাকাউন্ট খোলার মাধ্যমে তাদের কার্যক্রম অব্যাহত রাখে। এটির বিরুদ্ধে জাতিসংঘের নিরাপত্তা পরিষদের নিষেধাজ্ঞা সত্ত্বেও, এটি অন্তত ২০২০ সাল পর্যন্ত পাকিস্তানে প্রকাশ্যে কার্যক্রম চালিয়ে যায়।\n\n\nআরও দেখুন\nদেওবন্দি সংগঠনের তালিকা\n\n\nতথ্যসূত্র\n\"আর রশিদ ট্রাস্ট\"। জাতিসংঘ নিরাপত্তা পরিষদ। ৭ সেপ্টেম্বর ২০১০।\n\"আর রশিদ ট্রাস্ট\"। সাউথ এশিয়া টেররিজম পোর্টাল।",
+      "original_metadata": {
+        "id": "WP-BN-2c0ae70d30ee",
+        "topic_id": "T07",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%8F%E0%A6%87%E0%A6%A1%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%B6%E0%A6%A8%20%E0%A6%85%E0%A6%AC%20%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE",
+        "revision_or_version": "2023-12-21T05:44:50Z",
+        "source_published_at": null,
+        "source_updated_at": "2023-12-21T05:44:50Z",
+        "retrieved_at": "2026-12-17T11:39:01.965320+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%8F%E0%A6%87%E0%A6%A1%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%B6%E0%A6%A8%20%E0%A6%85%E0%A6%AC%20%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%93%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%BE (page_id=1127153)",
+        "evidence_text_or_permitted_reference": "এইড অর্গানাইজেশন অব দ্য ওলামা (সংক্ষেপে আইওইউ; পূর্বনাম আর রশিদ ট্রাস্ট) পাকিস্তান ভিত্তিক একটি বেসরকারি দাতব্য সংস্থা। ১৯৯৬ সালের ১৩ ফেব্রুয়ারি এটি প্রতিষ্ঠা করেন রশিদ আহমদ লুধিয়ানভি। প্রতিষ্ঠালগ্ন থেকে এটি আফগানিস্তান ও পাকিস্তানে দাতব্য ও কল্যাণমূলক প্রকল্প শুরু করে এবং বিশ্বব্যাপী মুসলিম জিহাদিদের আর্থিক ও আইনি সহায়তা প্রদান করে। মার্কিন যুক্তরাষ্ট্রের ট্রেজারি বিভাগের মতে, এটি ১৯৯৯ সালে তালেবানদের জন্য তহবিল সংগ্রহ শুরু করে। আলমস ফর জিহাদের তথ্যমতে, এটি কারাগারে ইসলামপন্থীদের আর্থিক ও আই...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "এইড অর্গানাইজেশন অব দ্য ওলামা",
+        "split": "unassigned",
+        "content_hash": "2c0ae70d30eebc05120d83aecce46f4f8ea44a95a4d620d582cdf74c7be40679",
+        "validated_at": "2026-12-17T13:12:52.427165+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-2e9fa2869029",
+      "original_topic_id": "T08",
+      "text": "১৯৫৮ সালে সিকিমে সাধারণ নির্বাচন অনুষ্ঠিত হয়।  সিকিম স্টেট কংগ্রেস ২০টি আসনের মধ্যে সাতটি আসন জিতে বৃহত্তম দল হিসেবে আবির্ভূত হয়েছে। ভোটার উপস্থিতি ছিল প্রায় ৩৫%।\n\n\nনির্বাচনী ব্যবস্থা\nরাজ্য পরিষদ ১৯৫৩ সালে চোগিয়াল দ্বারা প্রতিষ্ঠিত হয়। এটিতে মূলত ১৮ জন সদস্য ছিল, যার মধ্যে ১২ জন নির্বাচিত এবং ছয়জন (সভাপতি সহ) চোগিয়াল দ্বারা নিযুক্ত হন। ১২ জন নির্বাচিত সদস্যের মধ্যে ছয়জন নেপালি সম্প্রদায়ের এবং ছয়জন লেপচা ও ভুটিয়া সম্প্রদায়ের জন্য। ১৯৫৮ সালের নির্বাচনের জন্য আসন সংখ্যা বাড়িয়ে ২০ করা হয়। সংঘের জন্য একটি অসংরক্ষিত আসনের সাথে একটি আসন যোগ করা হয়েছে।\nপরিষদে নির্বাচনের জন্য প্রার্থীদের বয়স কমপক্ষে ৩০ বছর হতে হবে, যেখানে ভোট দেওয়ার বয়স ২১ নির্ধারণ করা হয়। নির্বাচনে প্রায় ৫৫,০০০ ভোটার নিবন্ধন করেছেন।\n\n\nফলাফল\n\n\nকার্যনির্বাহী পরিষদ\nনির্বাচিত সদস্যদের মধ্য থেকে কার্যনির্বাহী পরিষদকে নির্বাচিত করা হয়েছিল। সিকিমের দেওয়ানও অন্তর্ভুক্ত, যিনি এর সভাপতি ছিলেন:\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-2e9fa2869029",
+        "topic_id": "T08",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%2C%20%E0%A7%A7%E0%A7%AF%E0%A7%AB%E0%A7%AE",
+        "revision_or_version": "2024-04-20T17:46:11Z",
+        "source_published_at": null,
+        "source_updated_at": "2024-04-20T17:46:11Z",
+        "retrieved_at": "2026-12-17T09:55:28.637495+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A6%AE%E0%A7%87%E0%A6%B0%20%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%2C%20%E0%A7%A7%E0%A7%AF%E0%A7%AB%E0%A7%AE (page_id=1167068)",
+        "evidence_text_or_permitted_reference": "১৯৫৮ সালে সিকিমে সাধারণ নির্বাচন অনুষ্ঠিত হয়।  সিকিম স্টেট কংগ্রেস ২০টি আসনের মধ্যে সাতটি আসন জিতে বৃহত্তম দল হিসেবে আবির্ভূত হয়েছে। ভোটার উপস্থিতি ছিল প্রায় ৩৫%।\n\n\nনির্বাচনী ব্যবস্থা\nরাজ্য পরিষদ ১৯৫৩ সালে চোগিয়াল দ্বারা প্রতিষ্ঠিত হয়। এটিতে মূলত ১৮ জন সদস্য ছিল, যার মধ্যে ১২ জন নির্বাচিত এবং ছয়জন (সভাপতি সহ) চোগিয়াল দ্বারা নিযুক্ত হন। ১২ জন নির্বাচিত সদস্যের মধ্যে ছয়জন নেপালি সম্প্রদায়ের এবং ছয়জন লেপচা ও ভুটিয়া সম্প্রদায়ের জন্য। ১৯৫৮ সালের নির্বাচনের জন্য আসন সংখ্যা বাড়িয়ে ২০ করা ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "সিকিমের সাধারণ নির্বাচন, ১৯৫৮",
+        "split": "unassigned",
+        "content_hash": "2e9fa286902959604ba420f75e4123072c1f4c56cdd00f1eba610e33d238be9a",
+        "validated_at": "2026-12-17T13:12:52.449218+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-35212b8cfc0c",
+      "original_topic_id": "T08",
+      "text": "উজিরপুর পৌরসভা বাংলাদেশের বরিশাল জেলার উজিরপুর শহরের স্থানীয় সরকার সংস্থা। ২০১৩ সালে পৌরসভাটি প্রতিষ্ঠিত হয়। এটি একটি গ শ্রেণীর পৌরসভা।\n\n\nইতিহাস\n২০১৩ সালের ২৬ ফেব্রুয়ারি ৬.২৫ বর্গকিলোমিটার এলাকা নিয়ে উজিরপুর পৌরসভা প্রতিষ্ঠিত হয়। ঐ বছর ৮ জানুয়ারি উজিরপুর উপজেলায় পৌরসভা স্থাপনের ঘোষণা দেয়া হয়। ফেব্রুয়ারিতে স্থানীয় সরকার মন্ত্রণালয় উজিরপুর উপজেলার শিকারপুর ও উজিরপুর সদর ইউনিয়নের ৮টি এবং গুঠিয়া ইউনিয়নের দুটি গ্রাম নিয়ে উজিরপুর পৌরসভা গঠন করে গেজেট প্রকাশ করে। ২২ মে স্থানীয় সরকার মন্ত্রণালয় থেকে ১৩ সদস্যের পৌর সহায়তা (কাউন্সিলর) পরিষদ গঠন করা হয়। গেজেট প্রকাশের পর উপজেলা নির্বাহী অফিসার সোহরাব হোসেন পৌরসভার প্রশাসক হিসেবে দায়িত্ব পালন করেন।\n\n\nপ্রশাসনিক অবকাঠামো\nউজিরপুর পৌরসভা ৯ টি ওয়ার্ড নিয়ে গঠিত। এখানে ৯টি ওয়ার্ডে ৯জন সাধারণ আসনের ওয়ার্ড কাউন্সিলর এবং ৩ জন সংরক্ষিত আসনে মহিলা কাউন্সিলর নির্বাচিত হন। মেয়র এবং কাউন্সিলরগণ জনগনের প্রত্যক্ষ ভোটে নির্বাচিত হয়ে থাকেন। বর্তমানে উপজেলা নির্বাহী অফিসার পৌর প্রশাসকের দায়িত্ব পালন করছেন। পৌরসভার প্রশাসনিক কার্যক্রম উজিরপুর থানার আওতাধীন। এটি জাতীয় সংসদের ১২০নং নির্বাচনী এলাকা বরিশাল-২ এর অংশ।\n\n\nজনসংখ্যা\n২০১১ সালে আদমশুমারী অনুযায়ী উজিরপুর পৌরসভায় ৫১,৫৯৭ জন মানুষ বাস করে। পৌর এলাকার মোট জনসংখ্যা ১৪,৫৪৯ জন। ভোটার সংখ্যা ৯,৬২৬ জন।\n\n\nচেয়ারম্যান ও মেয়রগণের তালিকা\nমো. সোহরাব হোসেন, ইউএনও (ভারপ্রাপ্ত মেয়র), কার্যকাল (২৬/০২/২০১৩)\n\n\nউল্লে­খযোগ্য স্থান ও স্থাপনা\nসন্ধ্যা নদী\nমেজর এম.এ জলিল সেতু\nঐতিহ্যবাহী তারাবাড়ি শ্রী শ্রী দুর্গা মন্দির\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ",
+      "original_metadata": {
+        "id": "WP-BN-35212b8cfc0c",
+        "topic_id": "T08",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%89%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE",
+        "revision_or_version": "2026-11-10T04:20:12Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-10T04:20:12Z",
+        "retrieved_at": "2026-12-17T09:57:17.919285+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%89%E0%A6%9C%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%AA%E0%A7%8C%E0%A6%B0%E0%A6%B8%E0%A6%AD%E0%A6%BE (page_id=458992)",
+        "evidence_text_or_permitted_reference": "উজিরপুর পৌরসভা বাংলাদেশের বরিশাল জেলার উজিরপুর শহরের স্থানীয় সরকার সংস্থা। ২০১৩ সালে পৌরসভাটি প্রতিষ্ঠিত হয়। এটি একটি গ শ্রেণীর পৌরসভা।\n\n\nইতিহাস\n২০১৩ সালের ২৬ ফেব্রুয়ারি ৬.২৫ বর্গকিলোমিটার এলাকা নিয়ে উজিরপুর পৌরসভা প্রতিষ্ঠিত হয়। ঐ বছর ৮ জানুয়ারি উজিরপুর উপজেলায় পৌরসভা স্থাপনের ঘোষণা দেয়া হয়। ফেব্রুয়ারিতে স্থানীয় সরকার মন্ত্রণালয় উজিরপুর উপজেলার শিকারপুর ও উজিরপুর সদর ইউনিয়নের ৮টি এবং গুঠিয়া ইউনিয়নের দুটি গ্রাম নিয়ে উজিরপুর পৌরসভা গঠন করে গেজেট প্রকাশ করে। ২২ মে স্থানীয় সরকার মন...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+00AD"
+        ],
+        "split_group": "উজিরপুর পৌরসভা",
+        "split": "unassigned",
+        "content_hash": "35212b8cfc0c344102de74f201540423a47c00be6dd538547de44f6c824ce9a6",
+        "validated_at": "2026-12-17T13:12:52.496763+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-07d307e1cd84",
+      "original_topic_id": "T09",
+      "text": "নিচের তালিকাটি ২০১৪ সালের জন্য তাদের মাথাপিছু জিডিপি অনুসারে শীর্ষ ৬ টি ভারতীয় মহানগরকে তালিকাভুক্ত করে। \n\n\nআরো দেখুন\nজনসংখ্যা অনুযায়ী ভারতে শহরগুলির তালিকা\nভারতে দশ লাখের অধিক জনসংখ্যার শহরের তালিকা\nভারতের মহানগর সমূহের তালিকা\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-07d307e1cd84",
+        "topic_id": "T09",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%B6%E0%A6%B9%E0%A6%B0%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B9%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%BF%E0%A6%9B%E0%A7%81%20%E0%A6%9C%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A6%BF%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
+        "revision_or_version": "2023-05-16T21:10:03Z",
+        "source_published_at": null,
+        "source_updated_at": "2023-05-16T21:10:03Z",
+        "retrieved_at": "2026-12-17T10:06:21.544270+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%B6%E0%A6%B9%E0%A6%B0%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B9%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%BF%E0%A6%9B%E0%A7%81%20%E0%A6%9C%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A6%BF%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE (page_id=731992)",
+        "evidence_text_or_permitted_reference": "নিচের তালিকাটি ২০১৪ সালের জন্য তাদের মাথাপিছু জিডিপি অনুসারে শীর্ষ ৬ টি ভারতীয় মহানগরকে তালিকাভুক্ত করে। \n\n\nআরো দেখুন\nজনসংখ্যা অনুযায়ী ভারতে শহরগুলির তালিকা\nভারতে দশ লাখের অধিক জনসংখ্যার শহরের তালিকা\nভারতের মহানগর সমূহের তালিকা\n\n\nতথ্যসূত্র",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ভারতীয় শহরসমূহের মাথাপিছু জিডিপি অনুযায়ী তালিকা",
+        "split": "unassigned",
+        "content_hash": "07d307e1cd84927341c7c36d474d4975e624970a153f98f57bacd937cea77419",
+        "validated_at": "2026-12-17T13:12:52.236868+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-16e9eec8c088",
+      "original_topic_id": "T09",
+      "text": "এটি এশীয় দেশগুলোর একটি সাজানো তালিকা, যা আন্তর্জাতিক মুদ্রা তহবিল (IMF) কর্তৃক নির্ধারিত প্রকৃত ও আনুমানিক মোট দেশজ উৎপাদন (GDP) তথ্য অনুযায়ী র‍্যাঙ্কিং অনুযায়ী উপস্থাপন করা হয়েছে। এশিয়ার শীর্ষ ৩টি বৃহত্তম অর্থনীতি হলো চীন, জাপান এবং ভারত।\n\n\nতালিকা\n\n\nমোট দেশজ উৎপাদন: জিডিপি (সাধারণ)\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-16e9eec8c088",
+        "topic_id": "T09",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A6%BF%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%8F%E0%A6%B6%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
+        "revision_or_version": "2026-04-30T04:45:18Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-04-30T04:45:18Z",
+        "retrieved_at": "2026-12-17T10:06:10.600336+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A6%BF%20%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87%20%E0%A6%8F%E0%A6%B6%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE (page_id=1543796)",
+        "evidence_text_or_permitted_reference": "এটি এশীয় দেশগুলোর একটি সাজানো তালিকা, যা আন্তর্জাতিক মুদ্রা তহবিল (IMF) কর্তৃক নির্ধারিত প্রকৃত ও আনুমানিক মোট দেশজ উৎপাদন (GDP) তথ্য অনুযায়ী র‍্যাঙ্কিং অনুযায়ী উপস্থাপন করা হয়েছে। এশিয়ার শীর্ষ ৩টি বৃহত্তম অর্থনীতি হলো চীন, জাপান এবং ভারত।\n\n\nতালিকা\n\n\nমোট দেশজ উৎপাদন: জিডিপি (সাধারণ)\n\n\nতথ্যসূত্র",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "জিডিপি অনুসারে এশীয় দেশের তালিকা",
+        "split": "unassigned",
+        "content_hash": "16e9eec8c088a8033d886813fcaaf23a38a36b9e4fb7bb3c150b6cbd80b8b7b3",
+        "validated_at": "2026-12-17T13:12:52.323809+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-0133a53cc5b4",
+      "original_topic_id": "T10",
+      "text": "আল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. বাংলাদেশের বেসরকারি খাতে ইসলামী শরিয়াভিত্তিক একটি বাণিজ্যিক ব্যাংক। এটি ১৯৯৫ সালে যাত্রা শুরু করে। ব্যাংকটি ঢাকা স্টক এক্সচেঞ্জ এবং চট্টগ্রাম স্টক এক্সচেঞ্জ -এ নিবন্ধিত।\n\n\nগঠন\nআল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. ১৮ জুন, ১৯৯৫ সালে গঠিত হয় এবং বাণিজ্যিক যাত্রা শুরু করে ২৭ সেপ্টেম্বর, ১৯৯৫ সালে ।\n\n\nব্যাংকিং পরিষেবা\nআল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. গ্রাহকদের চাহিদা অনুযায়ী ইসলামী শরিয়াভিত্তিক বিভিন্ন ধরনের ব্যাংকিং পরিসেবা দিয়ে থাকে।\n\nবিনিয়োগ ব্যাংকিং\nইসলামী ব্যাংকিং\nবৈদেশিক বাণিজ্য\n\n\nব্যাংকিং কার্যক্রম\n\n\nশাখা\nবর্তমানে (নভেম্বর, ২০২৪) ব্যাংকিং শাখা ২২৬ টি এবং উপ-শাখা ৭৬ টি। \n\n\nএটিএম\nবর্তমানে (নভেম্বর, ২০২৪) এটিএম বুথ সংখ্যা ২৩৫ টি। \n\n\nসহযোগী প্রতিষ্ঠান\nএআইবিএল ক্যাপিটাল মার্কেট সার্ভিসেস লিমিটেড\nএআইবিএল ক্যাপিটাল ম্যানেজমেন্ট লিমিটেড\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\nদাপ্তরিক ওয়েবসাইট",
+      "original_metadata": {
+        "id": "WP-BN-0133a53cc5b4",
+        "topic_id": "T10",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%B9%E0%A7%8D%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95",
+        "revision_or_version": "2026-08-06T11:31:20Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-06T11:31:20Z",
+        "retrieved_at": "2026-12-17T10:18:20.719933+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%B9%E0%A7%8D%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95 (page_id=385307)",
+        "evidence_text_or_permitted_reference": "আল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. বাংলাদেশের বেসরকারি খাতে ইসলামী শরিয়াভিত্তিক একটি বাণিজ্যিক ব্যাংক। এটি ১৯৯৫ সালে যাত্রা শুরু করে। ব্যাংকটি ঢাকা স্টক এক্সচেঞ্জ এবং চট্টগ্রাম স্টক এক্সচেঞ্জ -এ নিবন্ধিত।\n\n\nগঠন\nআল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. ১৮ জুন, ১৯৯৫ সালে গঠিত হয় এবং বাণিজ্যিক যাত্রা শুরু করে ২৭ সেপ্টেম্বর, ১৯৯৫ সালে ।\n\n\nব্যাংকিং পরিষেবা\nআল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. গ্রাহকদের চাহিদা অনুযায়ী ইসলামী শরিয়াভিত্তিক বিভিন্ন ধরনের ব্যাংকিং পরিসেবা দিয়ে থাকে।\n\nবিনিয়োগ ব্যাংকিং\nইসলামী ব্যাং...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "আল-আরাফাহ্ ইসলামী ব্যাংক",
+        "split": "unassigned",
+        "content_hash": "0133a53cc5b4c1189e818e777b0709cc0b00d3f9bb6b0f358c7fa8964ee91bf3",
+        "validated_at": "2026-12-17T13:12:52.209999+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-067e92c94de6",
+      "original_topic_id": "T10",
+      "text": "ঋণমান নির্ধারন বা ক্রেডিট রেটিং (ইংরেজি: Credit rating) বলতে কোনও হবু ঋণগ্রহীতার (ব্যক্তি, ব্যবসা, কোম্পানি বা সরকার) ঋণ পরিশোধের ঝুঁকির (Credit Risk) বা ঋণপ্রাপ্তিযোগ্যতার (Creditworthiness) এক ধরনের মূল্যায়নকে বোঝায়, যার দ্বারা ঋণ পরিশোধে তার সক্ষমতার পূর্বাভাস প্রদান করা হয়। অর্থাৎ এটি ঋণগ্রহীতার ঋণ পরিশোধে সক্ষমতার কিংবা অক্ষমতার একটি পরোক্ষ পূর্বাভাস হিসেবে কাজ করে।\nএকটি ঋণমান নির্ধারণী সংস্থা বা ঋণ পরিশোধে ঝুঁকি মূল্যায়নকারী সংস্থা (Credit Rating Agency) হবু ঋণগ্রহীতার গুণবাচক ও পরিমাণবাচক তথ্যাদির ভিত্তিতে এই মূল্যায়ন প্রকাশ করে। ঐসব তথ্য হবু ঋণগ্রহীতা নিজেই সরবরাহ করতে পারে কিংবা সংস্থাটির বিশ্লেষকেরা অন্যান্য গোপন বা অনুন্মোচিত অথবা প্রকাশ্য সূত্র থেকে তথ্য জোগাড় করে নিতে পারে।\nঋণ প্রতিবেদন (Credit Reporting) বা ঋণ সাফল্যাংক (Credit Score) হল ঋণ পরিশোধে ঝুঁকির মূল্যায়নের একটি মানদণ্ড। এটি একটি নির্দিষ্ট ব্যক্তির ঋণপ্রাপ্তিযোগ্যতার সাংখ্যিক বা আংকিক মূল্যায়ন। সাধারণত একটি ঋণ কার্যালয় (credit bureau) বা ভোক্তাঋণ প্রতিবেদনকারী সংস্থা (Consumer credit reporting agency) এই মূল্যায়নের কাজটি করে থাকে।\n\n\nআরও দেখুন\nসরকারের বাজেট অনুযায়ী দেশের তালিকা\nঋণ পরিশোধে ঝুঁকির মূল্যায়ন অনুযায়ী দেশের তালিকা\nকরাগত আয় ও মোট জাতীয় উৎপাদনের অনুপাত অনুযায়ী দেশের তালিকা\nসরকারি ঋণ অনুযায়ী দেশের তালিকা\nব্যক্তি পর্যায়ে:\n\nঋণের ইতিহাস\nঋণ সাফল্যাংক\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\n উইকিমিডিয়া কমন্সে ঋণ পরিশোধে ঝুঁকির মূল্যায়ন সম্পর্কিত মিডিয়া দেখুন।",
+      "original_metadata": {
+        "id": "WP-BN-067e92c94de6",
+        "topic_id": "T10",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%8B%E0%A6%A3%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A7%87%20%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF%E0%A6%B0%20%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A8",
+        "revision_or_version": "2025-06-24T12:01:16Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-06-24T12:01:16Z",
+        "retrieved_at": "2026-12-17T10:19:26.756140+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%8B%E0%A6%A3%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A7%87%20%E0%A6%9D%E0%A7%81%E0%A6%81%E0%A6%95%E0%A6%BF%E0%A6%B0%20%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A8 (page_id=1137331)",
+        "evidence_text_or_permitted_reference": "ঋণমান নির্ধারন বা ক্রেডিট রেটিং (ইংরেজি: Credit rating) বলতে কোনও হবু ঋণগ্রহীতার (ব্যক্তি, ব্যবসা, কোম্পানি বা সরকার) ঋণ পরিশোধের ঝুঁকির (Credit Risk) বা ঋণপ্রাপ্তিযোগ্যতার (Creditworthiness) এক ধরনের মূল্যায়নকে বোঝায়, যার দ্বারা ঋণ পরিশোধে তার সক্ষমতার পূর্বাভাস প্রদান করা হয়। অর্থাৎ এটি ঋণগ্রহীতার ঋণ পরিশোধে সক্ষমতার কিংবা অক্ষমতার একটি পরোক্ষ পূর্বাভাস হিসেবে কাজ করে।\nএকটি ঋণমান নির্ধারণী সংস্থা বা ঋণ পরিশোধে ঝুঁকি মূল্যায়নকারী সংস্থা (Credit Rating Agency) হবু ঋণগ্রহীতার গুণবাচক ও পরিমাণ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ঋণ পরিশোধে ঝুঁকির মূল্যায়ন",
+        "split": "unassigned",
+        "content_hash": "067e92c94de6d834d48d3dfed815c9f02364ba5927c4233a32d420796e30a585",
+        "validated_at": "2026-12-17T13:12:52.231245+00:00"
+      },
+      "inherited_split": "train"
+    }
+  ]
+}

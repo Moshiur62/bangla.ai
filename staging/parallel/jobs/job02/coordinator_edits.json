@@ -1,0 +1,15 @@
+{
+  "editor": "codex",
+  "reviewer_type": "automated",
+  "original_response": "response.agent_original.json",
+  "changes": [
+    {
+      "document_id": "WP-BN-1867e81ccece",
+      "reason": "Removed unrelated Arabic word from otherwise Bengali question; evidence and answer unchanged."
+    },
+    {
+      "document_id": "WP-BN-35212b8cfc0c",
+      "reason": "Model introduced Hindi text into quoted evidence/answer; replaced both with exact original Bengali sentence after source comparison."
+    }
+  ]
+}

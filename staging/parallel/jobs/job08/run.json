@@ -1,0 +1,8 @@
+{
+  "job_id": "job08",
+  "agent": "codex",
+  "status": "validated",
+  "execution": "Codex assigned worker; explicit AI editorial review",
+  "finished_at": "2026-12-17T17:49:05.755473+00:00",
+  "editorial_status": "ai_review_complete_factual_license_pending"
+}

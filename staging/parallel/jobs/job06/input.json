@@ -1,0 +1,918 @@
+{
+  "job_id": "job06",
+  "assigned_agent": "cline",
+  "topic_ids": [
+    "T26",
+    "T27",
+    "T28",
+    "T29",
+    "T30"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-03cd67f0d56b",
+      "original_topic_id": "T26",
+      "text": "মেধাবী (আবাসন প্রকল্প) হলো আস-সুন্নাহ ফাউন্ডেশন পরিচালিত একটি আবাসন ও শিক্ষাসহায়তা প্রকল্প, যা জগন্নাথ বিশ্ববিদ্যালয়-এর শিক্ষার্থীদের জন্য পরিচালিত হয়। বিশ্ববিদ্যালয়ের আবাসন সংকটের প্রেক্ষাপটে আস-সুন্নাহ ফাউন্ডেশন ও জগন্নাথ বিশ্ববিদ্যালয়ের মধ্যে ১০ ডিসেম্বর ২০২৪ সালে স্বাক্ষরিত একটি সমঝোতা স্মারকের মাধ্যমে প্রকল্পটি শুরু হয়। ২০২৫ সালের জুলাইয়ে এর আনুষ্ঠানিক কার্যক্রম শুরু হয়।\n\n\nইতিহাস\nজগন্নাথ বিশ্ববিদ্যালয়ে দীর্ঘদিন ধরে শিক্ষার্থীদের আবাসন সংকট রয়েছে। এই পরিস্থিতিতে বিশ্ববিদ্যালয় প্রশাসন ও আস-সুন্নাহ ফাউন্ডেশন শিক্ষার্থীদের জন্য আবাসন সুবিধা তৈরির লক্ষ্যে ২০২৪ সালের ১০ ডিসেম্বর একটি সমঝোতা স্মারক স্বাক্ষর করে।চুক্তি অনুযায়ী প্রাথমিকভাবে ৭০০ শিক্ষার্থীর আবাসনের ব্যবস্থা এবং পর্যায়ক্রমে প্রকল্পের সক্ষমতা ৫,০০০ শিক্ষার্থী পর্যন্ত সম্প্রসারণের পরিকল্পনা করা হয়।\nপ্রকল্পের জন্য ঢাকার দক্ষিণ কেরানীগঞ্জের হাসনাবাদ এলাকার একটি ১০ তলা ভবন অস্থায়ী আবাসন হিসেবে ব্যবহারের ব্যবস্থা করা হয়। ২০২৫ সালের ১৬ জুলাই থেকে এর আনুষ্ঠানিক কার্যক্রম শুরু হয়।\n\n\nকার্যক্রম\n২০২৫ সালের মে মাসে প্রকল্পের প্রথম পর্যায়ে জগন্নাথ বিশ্ববিদ্যালয়ের ২০২৩–২৪ শিক্ষাবর্ষের ৫০০ জন ছাত্রের আবাসনের জন্য আবেদন আহ্বান করা হয়। আবেদনকারীদের সাক্ষাৎকারের মাধ্যমে নির্বাচনের ব্যবস্থা করা হয়। ফলাফল ও আর্থিক অবস্থার ভিত্তিতে শিক্ষার্থীদের ১০০, ৭৫, ৫০ ও ২৫ শতাংশ হারে বৃত্তির ব্যবস্থা রাখা হয়।\nপরবর্তী পর্যায়ে ২০২৪–২৫ শিক্ষাবর্ষের আরও ৫০০ শিক্ষার্থীর জন্য আবেদন আহ্বান করা হয়। ২০২৫ সালের সেপ্টেম্বরে ২০২২–২৩, ২০২৩–২৪ ও ২০২৪–২৫ শিক্ষাবর্ষের শিক্ষার্থীদের জন্য তৃতীয় ধাপের আবেদন শুরু হয়।\n২০২৬ সালের মে মাসে ২০২৫–২৬ শিক্ষাবর্ষের প্রথম বর্ষের শিক্ষার্থীদের জন্য প্রকল্পের চতুর্থ ধাপে আবেদন আহ্বান করা হয়। একই মাসে ২০২২–২৩, ২০২৩–২৪, ২০২৪–২৫ ও ২০২৫–২৬ শিক্ষাবর্ষের আবেদনকারীদের সাক্ষাৎকার অনুষ্ঠিত হয়।\n২০২৬ সালের জুলাইয়ে প্রকাশিত এক প্রতিবেদনে বলা হয়, প্রকল্পটির আওতায় প্রায় ৬৪৫ থেকে ৬৭০ জন শিক্ষার্থী আবাসন সু",
+      "original_metadata": {
+        "id": "WP-BN-03cd67f0d56b",
+        "topic_id": "T26",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%AC%E0%A7%80%20%28%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%29",
+        "revision_or_version": "2026-12-08T12:24:33Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-08T12:24:33Z",
+        "retrieved_at": "2026-12-17T11:58:31.281166+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%AC%E0%A7%80%20%28%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%A8%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%29 (page_id=1652847)",
+        "evidence_text_or_permitted_reference": "মেধাবী (আবাসন প্রকল্প) হলো আস-সুন্নাহ ফাউন্ডেশন পরিচালিত একটি আবাসন ও শিক্ষাসহায়তা প্রকল্প, যা জগন্নাথ বিশ্ববিদ্যালয়-এর শিক্ষার্থীদের জন্য পরিচালিত হয়। বিশ্ববিদ্যালয়ের আবাসন সংকটের প্রেক্ষাপটে আস-সুন্নাহ ফাউন্ডেশন ও জগন্নাথ বিশ্ববিদ্যালয়ের মধ্যে ১০ ডিসেম্বর ২০২৪ সালে স্বাক্ষরিত একটি সমঝোতা স্মারকের মাধ্যমে প্রকল্পটি শুরু হয়। ২০২৫ সালের জুলাইয়ে এর আনুষ্ঠানিক কার্যক্রম শুরু হয়।\n\n\nইতিহাস\nজগন্নাথ বিশ্ববিদ্যালয়ে দীর্ঘদিন ধরে শিক্ষার্থীদের আবাসন সংকট রয়েছে। এই পরিস্থিতিতে বিশ্ববিদ্যালয় প্রশ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "মেধাবী (আবাসন প্রকল্প)",
+        "split": "unassigned",
+        "content_hash": "03cd67f0d56b89ce5be10c44671eeb8c5361be6d4322e8ac270150ec3b57e5dc",
+        "validated_at": "2026-12-17T13:12:52.224930+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0b541c1c20c9",
+      "original_topic_id": "T26",
+      "text": "ইউক্লিডীয় জ্যামিতি অনুসারে বৃত্ত হলো  একটি নির্দিষ্ট বিন্দুকে কেন্দ্র করে বিন্দু থেকে সমান দূরত্বে এবং একই সমতলে অবস্থিত সকল বিন্দুসমূহের সমষ্টি। অর্থাৎ, বৃত্তের পরিধিস্থ সকল বিন্দু কেন্দ্র থেকে একই দূরত্বে অবস্থিত অথবা কোনো সমতলে একটি নির্দিষ্ট বিন্দুু হতে সমদূরবর্তী সকল বিন্দুুর সেট। অন্যভাবে বলা যায় যে, বৃত্ত একটি বিশেষ ধরনের উপবৃত্ত, যার নাভিদ্বয় সমবিন্দু। একটি বৃত্তীয় কনিকের অক্ষের সাপেক্ষে লম্ব সমতল কনিকটিকে ছেদ করলে প্রাপ্ত বক্ররেখাটি একটি বৃত্ত হয়। বৃত্ত একটি আবদ্ধ বক্ররেখা যা কোনো  স্থানকে অন্তস্থ এবং বহিস্থ এই দুই ভাগে ভাগ করে। এদের মধ্যে অন্তস্থ অঞ্চলটি সসীম এবং বহিস্থ অংশটি অসীম। অন্তস্থ অঞ্চলটি চাকতি হিসেবেও পরিচিত ।\n\n\nসংজ্ঞাসমূহ\nবৃত্তচাপ: বৃত্তের পরিধির কোনো অংশ।\nঅধিচাপ:অর্ধবৃত্ত অপেক্ষা বড় চাপ।\nউপচাপ:অর্ধবৃত্ত অপেক্ষা ছোট চাপ।\nকেন্দ্র: বৃত্তের সকল বিন্দুর সেট হতে সমদূরবর্তী একটি নির্দিষ্ট বিন্দু, যা বৃত্তের অন্তস্থ।\n\nজ্যা: এমন একটি রেখাংশ যার প্রান্তিক বিন্দুদ্বয় বৃত্তের ভেতর থাকে। একটি বৃত্তের ব্যাস-ই বৃহত্তম জ্যা।\nবৃত্তকলা: দুটি ব্যাসার্ধ ও একটি চাপ দ্বারা পরিবেষ্টিত অঞ্চল।\nবৃত্তাংশ: জ্যা এর শেষ বিন্দুদ্বয়ের মধ্যে অবস্থিত অপর একটি জ্যা ও চাপ দ্বারা পরিবেষ্টিত অঞ্চল, যার কোনো কেন্দ্র নেই।\nপরিধি: বৃত্তের পরিসীমার দৈর্ঘ্য।\nব্যাস: একটি কেন্দ্রগামী জ্যা। অন্যভাবে বলা যায়, ব্যাস বৃত্তের উপরিস্থ দুটি বিন্দুর মধ্যে বৃহত্তম দৈর্ঘ্য।এটি ব্যাসার্ধের দ্বিগুণ। ব্যাস একটি বৃত্তকে সমান দুটি ভাগে বিভক্ত করে যার প্রতিটি অর্ধবৃত্ত।\nব্যাসার্ধ:ব্যাসের অর্ধাংশ\nকর্তক: এমন একটি রেখাংশ যা বৃত্তকে দুটি বিন্দুতে ছেদ করে।\nঅর্ধবৃত্ত: ব্যাস ও একটি চাপ (যা ব্যাসের শেষ বিন্দুদ্বয়ের সাথে সংযুক্ত) দ্বারা বেষ্টিত অংশ।\nস্পর্শক: একটি বৃত্ত বহির্ভূত একতলীয় সরলরেখা যা বৃত্ততে একটি একক বিন্দুতে স্পর্শ করে মাত্র।\n\n\nইতিহাস\n\nলিখিত ইতিহাস সংরক্ষণ শুরু হওয়ারও আগে থেকে বৃত্ত সম্পর্কে মানুষের ধারণা ছিল। প্রাকৃতিক বৃত্তগুলো, যেমন: চাঁদ, সূর্য ইত্যাদি পরিলক্ষিত হয়েছিলো। চাকা, যা মানব সভ্",
+      "original_metadata": {
+        "id": "WP-BN-0b541c1c20c9",
+        "topic_id": "T26",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4",
+        "revision_or_version": "2026-08-16T12:21:27Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-16T12:21:27Z",
+        "retrieved_at": "2026-12-17T11:56:41.627102+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4 (page_id=33976)",
+        "evidence_text_or_permitted_reference": "ইউক্লিডীয় জ্যামিতি অনুসারে বৃত্ত হলো  একটি নির্দিষ্ট বিন্দুকে কেন্দ্র করে বিন্দু থেকে সমান দূরত্বে এবং একই সমতলে অবস্থিত সকল বিন্দুসমূহের সমষ্টি। অর্থাৎ, বৃত্তের পরিধিস্থ সকল বিন্দু কেন্দ্র থেকে একই দূরত্বে অবস্থিত অথবা কোনো সমতলে একটি নির্দিষ্ট বিন্দুু হতে সমদূরবর্তী সকল বিন্দুুর সেট। অন্যভাবে বলা যায় যে, বৃত্ত একটি বিশেষ ধরনের উপবৃত্ত, যার নাভিদ্বয় সমবিন্দু। একটি বৃত্তীয় কনিকের অক্ষের সাপেক্ষে লম্ব সমতল কনিকটিকে ছেদ করলে প্রাপ্ত বক্ররেখাটি একটি বৃত্ত হয়। বৃত্ত একটি আবদ্ধ বক্ররেখা যা কোনো ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+03C0"
+        ],
+        "split_group": "বৃত্ত",
+        "split": "unassigned",
+        "content_hash": "0b541c1c20c96d9e36766b41685e06d64e2fbc5bc262d918340e277b79a3cbc5",
+        "validated_at": "2026-12-17T13:12:52.249852+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-1b6fec3ad757",
+      "original_topic_id": "T27",
+      "text": "সিঙ্গাপুরের ন্যাশনাল জবস কাউন্সিল (NJC) হল একটি ১৭-সদস্যের উচ্চ-স্তরের কাউন্সিল যার লক্ষ্য চাকরি সৃষ্টি এবং প্রশিক্ষণ, যা ২০২০ সালে সিঙ্গাপুর সরকার গঠন করে।[১] সিনিয়র মন্ত্রী এবং প্রাক্তন উপ-প্রধানমন্ত্রী থারমান শানমুগারত্নামের সভাপতিত্বে, ন্যাশনাল জবস কাউন্সিলের লক্ষ্য হল কোভিড-১৯ মহামারি চলাকালীন সিঙ্গাপুরবাসীদের জন্য কাজের সুযোগ এবং দক্ষতা প্রশিক্ষণ চিহ্নিত করা এবং বিকাশ করা;[২] বিদ্যমান চাকরি সংরক্ষণ এবং চাকরি খোলার সাথে সিঙ্গাপুরবাসীদের মেলানোর জন্য দৃষ্টিভঙ্গি।[৩]\n\n\nইতিহাস\n২৬ মে ২০২০-এ, উপ-প্রধানমন্ত্রী হেং সুই কিট তার চতুর্থ বাজেটে জাতীয় চাকরি পরিষদ গঠনের পরিকল্পনা ঘোষণা করেন।[৪]\n\n\nতথ্যসূত্র\n\"First Meeting of National Jobs Council\".www.mti.gov.sg. Retrieved 28 January 2022\n\"National Jobs Council: Do we have sufficient representation?\".The Independent Singapore News. 10 June 2020. Retrieved 28 January 2022.\n\"National Jobs Council will create jobs and training opportunities on an unprecedented scale: Tharman | The Straits Times\".www.straitstimes.com. Retrieved 30 January 2022.\n\"National Jobs Council will open pathways to jobs amid COVID-19 pandemic: Josephine Teo\"  ওয়েব্যাক মেশিনে আর্কাইভকৃত ১০ জুন ২০২২ তারিখে. CNA. Retrieved 12 March 2022.",
+      "original_metadata": {
+        "id": "WP-BN-1b6fec3ad757",
+        "topic_id": "T27",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%20%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%B2",
+        "revision_or_version": "2025-04-03T06:23:38Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-04-03T06:23:38Z",
+        "retrieved_at": "2026-12-17T12:01:09.436892+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BF%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%20%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BF%E0%A6%B2 (page_id=1147679)",
+        "evidence_text_or_permitted_reference": "সিঙ্গাপুরের ন্যাশনাল জবস কাউন্সিল (NJC) হল একটি ১৭-সদস্যের উচ্চ-স্তরের কাউন্সিল যার লক্ষ্য চাকরি সৃষ্টি এবং প্রশিক্ষণ, যা ২০২০ সালে সিঙ্গাপুর সরকার গঠন করে।[১] সিনিয়র মন্ত্রী এবং প্রাক্তন উপ-প্রধানমন্ত্রী থারমান শানমুগারত্নামের সভাপতিত্বে, ন্যাশনাল জবস কাউন্সিলের লক্ষ্য হল কোভিড-১৯ মহামারি চলাকালীন সিঙ্গাপুরবাসীদের জন্য কাজের সুযোগ এবং দক্ষতা প্রশিক্ষণ চিহ্নিত করা এবং বিকাশ করা;[২] বিদ্যমান চাকরি সংরক্ষণ এবং চাকরি খোলার সাথে সিঙ্গাপুরবাসীদের মেলানোর জন্য দৃষ্টিভঙ্গি।[৩]\n\n\nইতিহাস\n২৬ মে ২০২০-এ, উ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "সিঙ্গাপুর জাতীয় চাকরি কাউন্সিল",
+        "split": "unassigned",
+        "content_hash": "1b6fec3ad7575663f629057a630d49641ab65e1f0983ff64ebac840533c673fb",
+        "validated_at": "2026-12-17T13:12:52.357531+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-1ca590d8d45a",
+      "original_topic_id": "T27",
+      "text": "দেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী (১৯৩৯-২০২১) বাংলাদেশের একজন বিশিষ্ট সাহিত্যিক, গবেষক ও সরকারি কর্মকর্তা। তিনি ইসলামিক ফাউন্ডেশন বাংলাদেশের মহাপরিচালক ছিলেন। বাংলাদেশ সরকারের যুগ্ম-সচিব হিসেবে তিনি সরকারি চাকরি থেকে অবসরগ্রহণ করেন।\n\n\nজন্ম\nদেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী ১৯৩৯ সালের ২৮ ফেব্রুয়ারি বৃহত্তর সিলেটের হবিগঞ্জ জেলার নবীগঞ্জ উপজেলার সদরঘাটে জন্মগ্রহণ করেন। তাঁর বাবা দেওয়ান গওহর চৌধুরী এবং মা কুলসুম আক্তার চৌধুরী। দেওয়ান নুরুল আনোয়ার শৈশবেই বাবা-মা দুজনকেই হারান। তখন তাঁর বয়স ছিলো মাত্র সাত।\n\n\nশিক্ষাজীবন\nদেওয়ান নুরুল আনোয়ারের শিক্ষাজীবন শুরু হয় দিনারপুর এম ই মাদ্রাসায়। পরে দিনারপুর উচ্চ বিদ্যালয় থেকে তিনি মেট্রিকুলেশন পাশ করেন। ১৯৫৯ সালে মৌলভীবাজার কলেজ থেকে আই কম পাশ করেন দেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী। বি.এ সম্পন্ন করেন ঢাকা বিশ্ববিদ্যালয়ের অধীনে সলিমুল্লাহ কলেজ থেকে ১৯৬২ সালে। তিনি ঢাকা বিশ্ববিদ্যালয়  থেকে ১৯৬৫ সালে এলএলবি পাশ করেন। \n\n\nকর্মজীবন\nতিনি শিক্ষাজীবন শেষে কিছুদিন আইন পেশায় নিয়োজিত ছিলেন। পরে ১৯৬৯ সালে ইস্ট পাকিস্তান সিভিল সার্ভিসে যোগদান করেন। দেওয়ান নুরুল আনোয়ার তাঁর সুদীর্ঘ কর্মজীবনে পাবনা সদর মহকুমার এসডিও, পাবনার অতিরিক্ত জেলা ম্যাজিস্ট্রেট, শ্রম ও কর্মসংস্থান মন্ত্রণালয়,প্রতিস্থাপন মন্ত্রণালয় এবং ধর্ম বিষয়ক মন্ত্রনালয়ের উপসচিব ও দুর্নীতি দমন ব্যুরোর পরিচালক হিসেবে দায়িত্ব পালন করেন। ১৯৯০ সালের ২৭ ডিসেম্বর তিনি ইসলামিক ফাউন্ডেশন বাংলাদেশের মহাপরিচালক পদে নিযুক্ত হন। তিনি সর্বশেষ বাংলাদেশ সরকারের  সংস্থাপন মন্ত্রণালয়ের যুগ্ম সচিব হিসেবে ১৯৯৭ সালে সরকারি চাকরি থেকে অবসর গ্রহণ করেন।\n\n\nসাহিত্য সাধনা\n\n\nসাহিত্যকর্ম\nদেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী তাঁর সরকারি চাকুরির শত ব্যস্ততার মধ্যেও নিরলস সাহিত্য সাধনা করে গেছেন। তাঁর সাহিত্য সাধনা ও গবেষণার প্রধান বিষয়বস্তু ছিল সিলেট বিভাগের প্রাচীন ইতিহাস-ঐতিহ্য ও সমাজ -সংস্কৃতি।তাঁর রচিত উল্লেখযোগ্য গ্রন্থের মধ্যে রয়েছে -\n\nজালালাবাদের কথা\nহযরত শাহজালাল র.\nআমাদের সুফিয়ায়ে কেরাম",
+      "original_metadata": {
+        "id": "WP-BN-1ca590d8d45a",
+        "topic_id": "T27",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%20%E0%A6%A8%E0%A7%81%E0%A6%B0%E0%A7%81%E0%A6%B2%20%E0%A6%86%E0%A6%A8%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%20%E0%A6%B9%E0%A7%8B%E0%A6%B8%E0%A7%87%E0%A6%A8%20%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80",
+        "revision_or_version": "2026-03-30T22:25:02Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-03-30T22:25:02Z",
+        "retrieved_at": "2026-12-17T12:00:16.466484+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%20%E0%A6%A8%E0%A7%81%E0%A6%B0%E0%A7%81%E0%A6%B2%20%E0%A6%86%E0%A6%A8%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%20%E0%A6%B9%E0%A7%8B%E0%A6%B8%E0%A7%87%E0%A6%A8%20%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80 (page_id=1143003)",
+        "evidence_text_or_permitted_reference": "দেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী (১৯৩৯-২০২১) বাংলাদেশের একজন বিশিষ্ট সাহিত্যিক, গবেষক ও সরকারি কর্মকর্তা। তিনি ইসলামিক ফাউন্ডেশন বাংলাদেশের মহাপরিচালক ছিলেন। বাংলাদেশ সরকারের যুগ্ম-সচিব হিসেবে তিনি সরকারি চাকরি থেকে অবসরগ্রহণ করেন।\n\n\nজন্ম\nদেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী ১৯৩৯ সালের ২৮ ফেব্রুয়ারি বৃহত্তর সিলেটের হবিগঞ্জ জেলার নবীগঞ্জ উপজেলার সদরঘাটে জন্মগ্রহণ করেন। তাঁর বাবা দেওয়ান গওহর চৌধুরী এবং মা কুলসুম আক্তার চৌধুরী। দেওয়ান নুরুল আনোয়ার শৈশবেই বাবা-মা দুজনকেই হারান। তখন তাঁর বয়স ছিল...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "দেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী",
+        "split": "unassigned",
+        "content_hash": "1ca590d8d45ac867901a19d6f2825ed0f643e16acb4f8860a7486b4061146fd5",
+        "validated_at": "2026-12-17T13:12:52.362955+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-0347722d613c",
+      "original_topic_id": "T28",
+      "text": "আমিনুল ইসলাম (১৯৭৩ – ৪ এপ্রিল ২০১২) একজন বাংলাদেশী শ্রম সংগঠক ছিলেন যিনি ২০১২ সালে খুন হয়েছিলেন এবং বিষয়টি আন্তর্জাতিক দৃষ্টি আকর্ষণ করেছিল।\n\n\nজীবনী\n\n\nকর্ম\nপ্রাক্তন পোশাক শ্রমিক ইসলাম আশুলিয়া ও সাভার চ্যাপ্টার্স বাংলাদেশ গার্মেন্টস অ্যান্ড ইন্ডাস্ট্রিয়াল ওয়ার্কার্স ফেডারেশনের এবং বাংলাদেশ শ্রমিক সংহতির কেন্দ্রের নেতা ছিলেন, যা কাজের অবস্থার উন্নতি ও উচ্চ বেতনের পক্ষে ছিলেন। ২০১০ সালে, সংগঠনটি বাংলাদেশ টেক্সটাইল শিল্পে গার্মেন্টস শ্রমিকদের ন্যূনতম মজুরির বৃহত্তর বর্ধনের জন্য প্রতিবাদের নেতৃত্ব দেয়। এই বিক্ষোভের অভিযোগে ইসলাম এবং অন্যান্য শ্রমিক নেতাদের গ্রেপ্তার করা হয়েছিল। ২০১০ সালে গ্রেপ্তারের সময় তাকে জাতীয় নিরাপত্তা গোয়েন্দা কর্মকর্তাদের দ্বারা শারীরিক নির্যাতন করা হয়েছিল।\n\n\nপরিবার\nআমিনুল ইসলাম বিবাহিত ছিলেন এবং তার দুটি পুত্র এবং একটি কন্যা ছিল।\n\n\nহত্যা\n৬ এপ্রিল ২০১২-এর বাংলা ভাষা পত্রিকা আমার দেশ পত্রিকার একটি ব্যক্তির ছবি বহন করেছিল যার পরিচয় তখন অজানা ছিল এবং যার লাশ টাঙ্গাইল পুলিশ পেয়েছিল। আমার দেশে  প্রকাশিত ছবি থেকে, ইসলামের পরিবার তাকে চিনতে সক্ষম হয়েছিল।\nআমিনুল ইসলামের লাশ ৫ এপ্রিল ২০১২ সালে ঢাকার ৬১ মাইল উত্তরে ঘাটাইল এর কাছাকাছি একটি রাস্তার পাশে খুঁজে পাওয়া গেছে। তার দেহে নির্যাতনের চিহ্ন ছিল। ঢাকার কাছে পোশাক শিল্পের কেন্দ্র আশুলিয়ায় তাকে শেষবার জীবিত দেখা গিয়েছিল। বাংলাদেশের গার্মেন্টস সেক্টরের সাধারণ কর্মী হত্যার বিচার চাইতে গিয়ে ওই আন্দোলনে তিনি জড়িত থাকার কারণে তাকে হত্যা করা হয়েছিল বলে সন্দেহ করা হচ্ছে।\n আমিনুল ইসলামের হত্যার বিষয়টি এখনও নিষ্পত্তি হয়নি, তবে এএফএল-সিআইও এবং মার্কিন পররাষ্ট্র দফতরের কাছ থেকে তার মামলা আন্তর্জাতিক মনোযোগ পেয়েছে।\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-0347722d613c",
+        "topic_id": "T28",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%20%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%95%20%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A7%81%E0%A6%B2%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%20%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1",
+        "revision_or_version": "2024-01-14T10:43:32Z",
+        "source_published_at": null,
+        "source_updated_at": "2024-01-14T10:43:32Z",
+        "retrieved_at": "2026-12-17T12:06:14.462823+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%20%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A6%A0%E0%A6%95%20%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%A8%E0%A7%81%E0%A6%B2%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%20%E0%A6%B9%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A3%E0%A7%8D%E0%A6%A1 (page_id=829675)",
+        "evidence_text_or_permitted_reference": "আমিনুল ইসলাম (১৯৭৩ – ৪ এপ্রিল ২০১২) একজন বাংলাদেশী শ্রম সংগঠক ছিলেন যিনি ২০১২ সালে খুন হয়েছিলেন এবং বিষয়টি আন্তর্জাতিক দৃষ্টি আকর্ষণ করেছিল।\n\n\nজীবনী\n\n\nকর্ম\nপ্রাক্তন পোশাক শ্রমিক ইসলাম আশুলিয়া ও সাভার চ্যাপ্টার্স বাংলাদেশ গার্মেন্টস অ্যান্ড ইন্ডাস্ট্রিয়াল ওয়ার্কার্স ফেডারেশনের এবং বাংলাদেশ শ্রমিক সংহতির কেন্দ্রের নেতা ছিলেন, যা কাজের অবস্থার উন্নতি ও উচ্চ বেতনের পক্ষে ছিলেন। ২০১০ সালে, সংগঠনটি বাংলাদেশ টেক্সটাইল শিল্পে গার্মেন্টস শ্রমিকদের ন্যূনতম মজুরির বৃহত্তর বর্ধনের জন্য প্রতিবাদের নেতৃত...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "শ্রম সংগঠক আমিনুল ইসলাম হত্যাকাণ্ড",
+        "split": "unassigned",
+        "content_hash": "0347722d613c0ed884f8169a27de5e59b9873cc5b8ef8300c1670b43c216570b",
+        "validated_at": "2026-12-17T13:12:52.220144+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0f016dfd0f3d",
+      "original_topic_id": "T28",
+      "text": "অ্যান্থনি চার্লস লিন্টন ব্লেয়ার বা টোনি ব্লেয়ার (ইংরেজিতে: Anthony Charles Lynton Blair বা Tony Blair) (জন্ম: ৬ই মে, ১৯৫৩) একজন ব্রিটিশ রাজনীতিবিদ, যিনি ১৯৯৭ থেকে ২০০৭ সাল পর্যন্ত যুক্তরাজ্যের প্রধানমন্ত্রী এবং ১৯৯৪ থেকে ২০০৭ সাল পর্যন্ত লেবার পার্টির নেতা হিসেবে দায়িত্ব পালন করেছেন। তিনি ১৯৯৪ থেকে ১৯৯৭ সাল পর্যন্ত বিরোধী দলের নেতা ছিলেন এবং ১৯৮৭ থেকে ১৯৯৪ সাল পর্যন্ত বিভিন্ন ছায়া মন্ত্রিসভার পদে অধিষ্ঠিত ছিলেন। ব্লেয়ার ১৯৮৩ থেকে ২০০৭ সাল পর্যন্ত সেজফিল্ডের সংসদ সদস্য (এমপি) ছিলেন এবং ২০০৭ থেকে ২০১৫ সাল পর্যন্ত মধ্যপ্রাচ্য বিষয়ক কোয়ার্টেটের বিশেষ দূত ছিলেন। যুদ্ধোত্তর ব্রিটিশ ইতিহাসে তিনি মার্গারেট থ্যাচারের পরে দ্বিতীয় দীর্ঘতম ক্ষমতায় থাকা প্রধানমন্ত্রী, যিনি এই পদে সবচেয়ে বেশি সময় ধরে দায়িত্ব পালন করেছেন এবং এখন পর্যন্ত প্রথম ও একমাত্র ব্যক্তি যিনি টানা তিনবার সাধারণ নির্বাচনে দলকে জয়লাভের নেতৃত্ব দিয়েছেন। ব্লেয়ার ২০১৬ সালে টনি ব্লেয়ার ইনস্টিটিউট ফর গ্লোবাল চেঞ্জ প্রতিষ্ঠা করেন এবং বর্তমানে এর নির্বাহী চেয়ারম্যান হিসেবে দায়িত্ব পালন করছেন।\nব্লেয়ার স্বতন্ত্র স্কুল ফেটেস কলেজে পড়াশোনা করেন, অক্সফোর্ডের সেন্ট জনস কলেজে আইন অধ্যয়ন করেন এবং ব্যারিস্টার হিসেবে যোগ্যতা অর্জন করেন। তিনি লেবার পার্টিতে জড়িত হন এবং ১৯৮৩ সালে কাউন্টি ডারহামের সেজফিল্ড নির্বাচনী এলাকার জন্য হাউস অফ কমন্সে নির্বাচিত হন। একজন ব্যাকবেঞ্চার হিসেবে, ব্লেয়ার দলটিকে ব্রিটিশ রাজনীতির রাজনৈতিক কেন্দ্রে স্থানান্তরিত করার পক্ষে ছিলেন। ১৯৮৮ সালে তিনি নীল কিনকের ছায়া মন্ত্রিসভায় নিযুক্ত হন এবং ১৯৯২ সালে জন স্মিথ তাকে ছায়া স্বরাষ্ট্র সচিব নিযুক্ত করেন। ১৯৯৪ সালে স্মিথের মৃত্যুর পর, ব্লেয়ার তার উত্তরসূরি হিসেবে নেতৃত্বের নির্বাচনে জয়লাভ করেন। নেতা হিসেবে, ব্লেয়ার দলের একটি ঐতিহাসিক পুনর্গঠন শুরু করেন, যা \"নতুন লেবার\" নামে পরিচিতি পায়। ১৯৯৭ সালের সাধারণ নির্বাচনে তার দল ৪১৮টি আসন (ইতিহাসে বৃহত্তম) ভূমিধস জয়ের পর ব্লেয়ার বিংশ শতাব্দীর সর্বকনিষ্ঠ প্রধানমন্ত্রী হন, যার ফলে ১৮ বছরের ব",
+      "original_metadata": {
+        "id": "WP-BN-0f016dfd0f3d",
+        "topic_id": "T28",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9F%E0%A6%A8%E0%A6%BF%20%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0",
+        "revision_or_version": "2026-07-04T08:30:19Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-07-04T08:30:19Z",
+        "retrieved_at": "2026-12-17T12:05:17.472449+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9F%E0%A6%A8%E0%A6%BF%20%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0 (page_id=6647)",
+        "evidence_text_or_permitted_reference": "অ্যান্থনি চার্লস লিন্টন ব্লেয়ার বা টোনি ব্লেয়ার (ইংরেজিতে: Anthony Charles Lynton Blair বা Tony Blair) (জন্ম: ৬ই মে, ১৯৫৩) একজন ব্রিটিশ রাজনীতিবিদ, যিনি ১৯৯৭ থেকে ২০০৭ সাল পর্যন্ত যুক্তরাজ্যের প্রধানমন্ত্রী এবং ১৯৯৪ থেকে ২০০৭ সাল পর্যন্ত লেবার পার্টির নেতা হিসেবে দায়িত্ব পালন করেছেন। তিনি ১৯৯৪ থেকে ১৯৯৭ সাল পর্যন্ত বিরোধী দলের নেতা ছিলেন এবং ১৯৮৭ থেকে ১৯৯৪ সাল পর্যন্ত বিভিন্ন ছায়া মন্ত্রিসভার পদে অধিষ্ঠিত ছিলেন। ব্লেয়ার ১৯৮৩ থেকে ২০০৭ সাল পর্যন্ত সেজফিল্ডের সংসদ সদস্য (এমপি) ছিলেন এবং ২০০৭ ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "টনি ব্লেয়ার",
+        "split": "unassigned",
+        "content_hash": "0f016dfd0f3dd123526bed75cb3d47e55b5ead1e10ac946d60416517920ae0e8",
+        "validated_at": "2026-12-17T13:12:52.302667+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-0923acd0cd71",
+      "original_topic_id": "T29",
+      "text": "বাউল কামাল উদ্দিন বা কামাল পাশা; (জন্ম- ৬ ডিসেম্বর, ১৯০১—মৃত্যু, ৬ মে ১৯৮৫) বাংলাদেশী মরমী কবি, গীতিকার, সুরকার, ভাষা সৈনিক, মুক্তিযুদ্ধের একজন সংগঠক। ভাটি বাংলার বিখ্যাত গায়ক হিসেবে দেশ বিদেশে সমাদৃত স্মরণীয়।\n\n\nপরিচিতি\nপ্রায় ছয় হাজার গানের রচয়িতা, ভাটি বাংলার মরমী ভূবনের কালজয়ী সাধক কামাল উদ্দিন বা কামাল পাশা ১৯০১ সালের ৬ ডিসেম্বর জন্ম গ্রহণ করেন। তার পিতার নাম বাউল কবি আজিজ উদ্দিন ও মাতার নাম আমেনা খাতুন। কামাল উদ্দিন বাংলাদেশের প্রান্তিক অঞ্চল সিলেট বিভাগের, সুনামগঞ্জ জেলায়, দিরাই উপজেলার, ভাটিপাড়া ইউনিয়নের ভাটিপাড়া গ্রামে তালুকদার বাড়িতে এক সম্ভ্রান্ত মুসলিম পরিবারে জন্মগ্রহণ করেন। মরমী পরিবারে জন্ম নেয়া এই সাধক ছোট বেলা থেকেই তার পিতার কাছে হতে সঙ্গীত চর্চা করেন।\n\n\nশিক্ষা\nকামাল উদ্দিন প্রাতিষ্ঠানিক শিক্ষায় শিক্ষিত ছিলেন। তিনি বাংলা, উর্দু, আরবি ও ইংরেজি ভাষায় কথা বলতেন ও সঙ্গীত রচনা করতেন। লেখা-পড়ার হাতেখড়ি ভাটি পাড়া গ্রামের সরকারি প্রাথমিক বিদ্যালয়ে। পরবর্তীতে নিজ গ্রাম থেকে দূরবর্তী রাজানগর উচ্চ বিদ্যালয় থেকে এমই, সুনামগঞ্জ জুবিলী উচ্চ বিদ্যালয় থেকে এসএসসি এবং সিলেটের এমসি কলেজ থেকে বিএ পাশ করেন তিনি। এক পর্যায়ে ভারতের দারুল উলুম দেওবন্দ মাদ্রাসায় হাদিস শাস্ত্রের উপর লেখাপড়া করেন। লেখা পড়ায় উচ্চ মানের ডিগ্রী অর্জন করার ইচ্ছা থাকা সত্ত্বেও তিনি এমএ পর্যন্ত লেখাপড়া করতে পারেননি। এ হতাশার কথাটি তিনি স্বরচিত একটি আঞ্চলিক গানে প্রকাশ করে গিয়েছেন এভাবে,  বলো মোদের সিলেটবাসীর কিসের ভয়যে জায়গাতে জালাল বাবা শুইয়ে আছেন সব সময়। আদা হলদি পিঁঁয়াজ রসুন ঐ সিলেটে সব আছে স্কুল কলেজ মাদ্রাসা ভাই জায়গায় জায়গায় বসেছেএ কামাল কয় দুঃখের বিষয় এম.এ পড়ার সুযোগ নয়।\n\n\nআন্দোলনে অংশগ্রহণ\nব্রিটিশ আমলের জমিদাররা গরিব অসহায় মজুরদের প্রতি বিনা মজুরিতে কাজ করাতো এবং জমিদারের সামনে জুতো পায়ে ও ছাতা টাঙিয়ে কোন গরিব মজুররা চলা ফেরা করলে অসাধারণ জুলুম অত্যাচার করত। জমিদারদের এই প্রথার বিরোদ্ধে কৃষক শ্রমিক সমিতির নেতৃবৃন্দের নেতৃত্বে ১৯২২ ইংরেজি থেকে ১৯৪৯ ইংরে",
+      "original_metadata": {
+        "id": "WP-BN-0923acd0cd71",
+        "topic_id": "T29",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%20%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8",
+        "revision_or_version": "2026-08-12T05:35:41Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-12T05:35:41Z",
+        "retrieved_at": "2026-12-17T12:07:23.857463+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%20%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8 (page_id=614466)",
+        "evidence_text_or_permitted_reference": "বাউল কামাল উদ্দিন বা কামাল পাশা; (জন্ম- ৬ ডিসেম্বর, ১৯০১—মৃত্যু, ৬ মে ১৯৮৫) বাংলাদেশী মরমী কবি, গীতিকার, সুরকার, ভাষা সৈনিক, মুক্তিযুদ্ধের একজন সংগঠক। ভাটি বাংলার বিখ্যাত গায়ক হিসেবে দেশ বিদেশে সমাদৃত স্মরণীয়।\n\n\nপরিচিতি\nপ্রায় ছয় হাজার গানের রচয়িতা, ভাটি বাংলার মরমী ভূবনের কালজয়ী সাধক কামাল উদ্দিন বা কামাল পাশা ১৯০১ সালের ৬ ডিসেম্বর জন্ম গ্রহণ করেন। তার পিতার নাম বাউল কবি আজিজ উদ্দিন ও মাতার নাম আমেনা খাতুন। কামাল উদ্দিন বাংলাদেশের প্রান্তিক অঞ্চল সিলেট বিভাগের, সুনামগঞ্জ জেলায়, দিরাই উপজে...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+201C",
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "কামাল উদ্দিন",
+        "split": "unassigned",
+        "content_hash": "0923acd0cd712d741ac5857715ab29c993981513c5790bac91a1c60a359e729b",
+        "validated_at": "2026-12-17T13:12:52.240644+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-110163a8ab48",
+      "original_topic_id": "T29",
+      "text": "ব্রুনাইয়ের পাসপোর্ট আন্তর্জাতিক ভ্রমণের উদ্দেশ্যে ব্রুনাইয়ের নাগরিকদের প্রদান করা হয়।\nব্রুনাই হচ্ছে একমাত্র দেশ যার নাগরিকরা ভিসা ছাড়া চীন, রাশিয়া, সেনজেন এলাকা এবং  যুক্তরাষ্ট্রে ভ্রমণ করতে পারে।\n\n\nভাষা\nউপাত্ত পাতা/তথ্য পাতা মালয় এবং ইংরেজি ভাষায় প্রিন্ট করা থাকে।\n\n\nবৈধতা\nব্রুনাইয়ের পাসপোর্টের ৫ বছর সময়সীমা পর‍্যন্ত বৈধতা থাকে। বিদেশে ভ্রমণের ক্ষেত্রে পাসপোর্টের মেয়াদ কমপক্ষে ছয়মাস থাকতে হবে।\n\n\nবায়োমেট্রিক পাসপোর্ট\n২০০৮ সাল থেকে, ব্রুনাইয়ের প্রতিটি পাসপোর্টে বায়োমেট্রিক বৈশিষ্ট্য সংজোযন করা হয়। এসব বায়োমেট্রিক পাসপোর্টসমূহে একটি চিপ রয়েছে যেখানে একজন নাগরিকের মুখাবয়ব এবং আঙুলেরচাপের চিত্র থাকে।\n\n\nভিসা আবশ্যক\n\n২০১৮ সালে, ১৫৩টি দেশ এবং অঞ্চলে ব্রুনাইয়ের নাগরিকদের ভিসা-মুক্ত বা আগমনকালে ভিসা নিয়ে প্রবেশাধিকার ছিল, যা ভিসাহীন ভ্রমণের ক্ষেত্রে হেনলী পাসপোর্ট সূচক অনুযায়ী ব্রুনাইয়ের পাসপোর্টকে বিশ্বে ২২তম অবস্থানে অধিষ্ঠিত করে।\n\n\nআরো দেখুন\nব্রুনাইয়ের নাগরিকদের জন্য ভিসার প্রয়োজনীয়তা\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-110163a8ab48",
+        "topic_id": "T29",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F",
+        "revision_or_version": "2025-09-25T03:29:16Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-09-25T03:29:16Z",
+        "retrieved_at": "2026-12-17T12:08:22.464061+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F (page_id=629818)",
+        "evidence_text_or_permitted_reference": "ব্রুনাইয়ের পাসপোর্ট আন্তর্জাতিক ভ্রমণের উদ্দেশ্যে ব্রুনাইয়ের নাগরিকদের প্রদান করা হয়।\nব্রুনাই হচ্ছে একমাত্র দেশ যার নাগরিকরা ভিসা ছাড়া চীন, রাশিয়া, সেনজেন এলাকা এবং  যুক্তরাষ্ট্রে ভ্রমণ করতে পারে।\n\n\nভাষা\nউপাত্ত পাতা/তথ্য পাতা মালয় এবং ইংরেজি ভাষায় প্রিন্ট করা থাকে।\n\n\nবৈধতা\nব্রুনাইয়ের পাসপোর্টের ৫ বছর সময়সীমা পর‍্যন্ত বৈধতা থাকে। বিদেশে ভ্রমণের ক্ষেত্রে পাসপোর্টের মেয়াদ কমপক্ষে ছয়মাস থাকতে হবে।\n\n\nবায়োমেট্রিক পাসপোর্ট\n২০০৮ সাল থেকে, ব্রুনাইয়ের প্রতিটি পাসপোর্টে বায়োমেট্রিক বৈশিষ্ট্য ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "ব্রুনাইয়ের পাসপোর্ট",
+        "split": "unassigned",
+        "content_hash": "110163a8ab48218fc2592d96161297ac8aed27e18649b7e6f3804d0c5fd87105",
+        "validated_at": "2026-12-17T13:12:52.308752+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-06423cd67d68",
+      "original_topic_id": "T30",
+      "text": "বাংলা স্বরবর্ণ হচ্ছে বাংলা ভাষার এমন কিছু লিখিতরূপ যারা ব্যঞ্জনবর্ণের সাহায্য ছাড়াই নিজে নিজে উচ্চারিত হতে পারে । আন্তর্জাতিক ৭ টি মৌলিক (ই এ অ্যা আ অ ও এবং উ) স্বরবর্ণের ৬ টি (অ্যা বাদে যদিও বাংলা ভাষার কথ্য ও লেখ্য কথা ও লেখাদিতে উপস্থিত  বিশ্বের প্রতিটি ভাষাতেই এধরনের কিছু বর্ণ রয়েছে। বাংলা ভাষায় স্বরবর্ণের সংখ্যা মোট ১১টি।\n\n\nস্বরবর্ণাদির উচ্চারণস্থানীয় ধ্বনিবিন্যাস\n\n\nসংজ্ঞা\nযেসব বাংলা বর্ণ উচ্চারিত হওয়ার সময় মুখগহ্বরের  কোথাও বাধাপ্রাপ্ত হয় না, তাদের বলা হয় বাংলা স্বরবর্ণ। স্বরবর্ণগুলো উচ্চারিত হতে অন্য বর্ণের সাহায্যের প্রয়োজন হয় না; বরং এরা অন্যান্য বর্ণকে (মূলতঃ ব্যঞ্জনবর্ণকে) উচ্চারিত হতে সাহায্য করে থাকে।\n\n\nস্বরবর্ণসমূহ\n\nবাংলা ভাষায় মোট ১১টি স্বরবর্ণ রয়েছে; এগুলো হল:\n\n\nযৌগিক স্বরবর্ণ\nবাংলা বর্ণমালায় দেখা যায় কিছু যৌগিক ধ্বনি রয়েছে। ভাষাবিজ্ঞানীরা বলেন যে, মৌলিক স্বরধ্বনি ৭টি; আর যৌগিক স্বরধ্বনি ৩টি। যৌগিক স্বরবর্ণগুলো হলো:\n\n\nসংক্ষিপ্ত রূপ\n\n\nআরও দেখুন\nব্যঞ্জনবর্ণ\nভাষাবিজ্ঞান\nবাংলা ভাষা\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-06423cd67d68",
+        "topic_id": "T30",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3",
+        "revision_or_version": "2026-07-27T13:15:06Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-07-27T13:15:06Z",
+        "retrieved_at": "2026-12-17T12:12:21.992413+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%20%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3 (page_id=470875)",
+        "evidence_text_or_permitted_reference": "বাংলা স্বরবর্ণ হচ্ছে বাংলা ভাষার এমন কিছু লিখিতরূপ যারা ব্যঞ্জনবর্ণের সাহায্য ছাড়াই নিজে নিজে উচ্চারিত হতে পারে । আন্তর্জাতিক ৭ টি মৌলিক (ই এ অ্যা আ অ ও এবং উ) স্বরবর্ণের ৬ টি (অ্যা বাদে যদিও বাংলা ভাষার কথ্য ও লেখ্য কথা ও লেখাদিতে উপস্থিত  বিশ্বের প্রতিটি ভাষাতেই এধরনের কিছু বর্ণ রয়েছে। বাংলা ভাষায় স্বরবর্ণের সংখ্যা মোট ১১টি।\n\n\nস্বরবর্ণাদির উচ্চারণস্থানীয় ধ্বনিবিন্যাস\n\n\nসংজ্ঞা\nযেসব বাংলা বর্ণ উচ্চারিত হওয়ার সময় মুখগহ্বরের  কোথাও বাধাপ্রাপ্ত হয় না, তাদের বলা হয় বাংলা স্বরবর্ণ। স্বরবর্ণগু...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলা স্বরবর্ণ",
+        "split": "unassigned",
+        "content_hash": "06423cd67d682d431c4541425c49219a3e19cb35b523777d360a5e7f0761b224",
+        "validated_at": "2026-12-17T13:12:52.229809+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-06d37c2b52da",
+      "original_topic_id": "T30",
+      "text": "ৡ (উচ্চারণ: দীর্ঘ লি) বাংলা বর্ণমালার একটি স্বরবর্ণ। এই বর্ণটি পূর্বে ব্যবহৃত হলেও বর্তমানে আর ব্যবহৃত হয় না। বর্ণটি লেখার ক্ষেত্রে ব্যবহৃত না হওয়ায় ঈশ্বরচন্দ্র বিদ্যাসাগর বাংলা বর্ণমালার তালিকা থেকে এই বর্ণটিকে বাদ দেন।\n১৭৬৮ খ্রিষ্টাব্দে প্রকাশিত ন্যাথানিয়েল ব্র্যাসি হালেদের বইয়ে স্বরবর্ণের সংখ্যা ছিল ১৬টি। পরবর্তী প্রায় একশত বছর ধরে প্রকাশিত বইগুলিতে, মদনমোহনের শিশুশিক্ষা প্রথম ভাগ পর্যন্ত, স্বরবর্ণের সংখ্যা ১৬টি দেয়া ছিল। এগুলো হল অ, আ, ই, ঈ, উ, ঊ, ঋ, ৠ, ঌ, ৡ, এ, ঐ, ও, ঔ, অং, অঃ। ঈশ্বরচন্দ্র বিদ্যাসাগর এই সংখ্যা কমিয়ে ১২টিতে আনেন। তিনি তার বর্ণপরিচয় বইয়ের ভূমিকায় লিখেন: “বহূকালাবধি বর্ণমালা ষোল স্বর ও চৌত্রিশ ব্যঞ্জন এই পঞ্চাশ অক্ষরে পরিগণিত ছিল। কিন্তু বাঙ্গালা ভাষায় দীর্ঘ ৠ-কার ও দীর্ঘ ৡ-কারের প্রয়োজন নাই। এই নিমিত্ত ঐ দুই বর্ণ পরিত্যক্ত হইয়াছে।”\n\n\nইউনিকোড\n\n\nআরও দেখুন\nঌ (লি)\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-06d37c2b52da",
+        "topic_id": "T30",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A7%A1",
+        "revision_or_version": "2025-10-31T04:06:19Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-10-31T04:06:19Z",
+        "retrieved_at": "2026-12-17T12:10:54.747274+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A7%A1 (page_id=716919)",
+        "evidence_text_or_permitted_reference": "ৡ (উচ্চারণ: দীর্ঘ লি) বাংলা বর্ণমালার একটি স্বরবর্ণ। এই বর্ণটি পূর্বে ব্যবহৃত হলেও বর্তমানে আর ব্যবহৃত হয় না। বর্ণটি লেখার ক্ষেত্রে ব্যবহৃত না হওয়ায় ঈশ্বরচন্দ্র বিদ্যাসাগর বাংলা বর্ণমালার তালিকা থেকে এই বর্ণটিকে বাদ দেন।\n১৭৬৮ খ্রিষ্টাব্দে প্রকাশিত ন্যাথানিয়েল ব্র্যাসি হালেদের বইয়ে স্বরবর্ণের সংখ্যা ছিল ১৬টি। পরবর্তী প্রায় একশত বছর ধরে প্রকাশিত বইগুলিতে, মদনমোহনের শিশুশিক্ষা প্রথম ভাগ পর্যন্ত, স্বরবর্ণের সংখ্যা ১৬টি দেয়া ছিল। এগুলো হল অ, আ, ই, ঈ, উ, ঊ, ঋ, ৠ, ঌ, ৡ, এ, ঐ, ও, ঔ, অং, অঃ। ঈশ্বর...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+201C"
+        ],
+        "split_group": "ৡ",
+        "split": "unassigned",
+        "content_hash": "06d37c2b52daf522a8f04f6b1066e6448368319d85afa5ec012b47102443dfa4",
+        "validated_at": "2026-12-17T13:12:52.232238+00:00"
+      },
+      "inherited_split": "train"
+    }
+  ]
+}

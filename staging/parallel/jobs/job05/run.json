@@ -1,0 +1,10 @@
+{
+  "job_id": "job05",
+  "agent": "opencode",
+  "status": "validated",
+  "started_at": "2026-12-17T19:50:10.995285+00:00",
+  "timeout_seconds": 900,
+  "pid": 34619,
+  "exit_code": 0,
+  "finished_at": "2026-12-17T19:51:45.650956+00:00"
+}

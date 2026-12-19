@@ -1,0 +1,916 @@
+{
+  "job_id": "job01",
+  "assigned_agent": "opencode",
+  "topic_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-04e129328356",
+      "original_topic_id": "T01",
+      "text": "পলাশী (পুরনো ইংরেজি নাম: Plassey) ভারতের পশ্চিমবঙ্গ রাজ্যের নদিয়া জেলার সদর শহর কৃষ্ণনগরের প্রায় ৫০ কিলোমিটার উত্তরে ভাগীরথী নদীর তীরে অবস্থিত একটি Censos Town (সেন্সাস টাউন)। ১৭৫৭ সালে এই গ্রামেই বিখ্যাত পলাশীর যুদ্ধ হয়েছিল। বর্তমানে পলাশী একটি গ্রাম পঞ্চায়েত ও বাণিজ্যকেন্দ্র। পলাশীর কাছাকাছি উল্লেখযোগ্য শহর মুর্শিদাবাদের বেলডাঙা।\n\n\nযোগাযোগ\nশিয়ালদহ - লালগোলা লাইনে পলাশী নদীয়া জেলার শেষ স্টেশন। কলকাতা হতে একাধিক লালগোলা প্যাসেঞ্জার, ভাগিরথী এক্সপ্রেস বা হাজারদুয়ারী এক্সপ্রেস/ধনধান্য এক্সপ্রেস পলাশীর ওপর দিয়ে যায়। ৩৪ নং জাতীয় সড়ক পলাশীর প্রধান রাস্তা। উত্তরবঙ্গ ও দক্ষিণবঙ্গের সংযোগকারী এই মূল সড়কপথ ধরেও পলাশী আসা যায়।\n\n\nইতিহাস\n১৭৫৭ সালের ২৩শে জুন পলাশীর আমবাগানে মুর্শিদাবাদের নবাব সিরাজদ্দৌলার সঙ্গে রবার্ট ক্লাইভের নেতৃত্বাধীন ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির যুদ্ধ হয়। এই যুদ্ধ পলাশীর যুদ্ধ নামে পরিচিত। এই যুদ্ধে জয়লাভ করে ইংরেজরা আস্তে আস্তে সারা ভারতে নিজেদের আধিপত্য বিস্তার করতে শুরু করে। পলাশীর যুদ্ধই পলাশী গ্রামকে ঐতিহাসিকভাবে গুরুত্বপূর্ণ করে তোলে। ইংরেজ রাজত্বে পলাশী বাংলা প্রদেশের (অধুনা পশ্চিমবঙ্গের) নদিয়া জেলার অন্তর্ভুক্ত হয়। যুদ্ধের স্মৃতিতে পলাশীতে একটি স্তম্ভ প্রোথিত করা হয় যা পলাশী মনুমেন্ট নামে পরিচিত।\n১৯৯৮ সালে স্থানীয় চিনিকলের মালিক খৈতান গোষ্ঠী এই গ্রামের নাম পালটে \"খৈতান নগর\" রাখার চেষ্টা করে। কিন্তু স্থানীয় সংবাদপত্র ও বুদ্ধিজীবীরা এর প্রতিবাদ জানালে তারা সেই পরিকল্পনা ত্যাগ করতে বাধ্য হয়।\n\n\nভূগোল\nপলাশীর ভৌগোলিক অবস্থান ২৩.৮০° উত্তর ৮৮.২৫° পূর্ব﻿ / 23.80; 88.25। সমুদ্রপৃষ্ঠ থেকে এই অঞ্চলের উচ্চতা ১৭ মি (৫৬ ফু)। ভাগীরথী নদীর অপর প্রান্তে মুর্শিদাবাদ জেলার বাজারসাউ গ্রামটি অবস্থিত। তার ১১ কি.মি. দূরে রয়েছে বড়চাঁদঘর ঠাকুর পাড়া গ্রাম।\n\n\nনামকরণ\nপলাশী নামটি এসেছে লাল রঙের ফুল পলাশ থেকে।\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\nMap of West Bengal - Government of West Bengal  ওয়েব্যাক মেশিনে আর্কাইভকৃত ৫ আগস্ট ২০১১ তারিখে\nThe battle of Palashi - Bangl",
+      "original_metadata": {
+        "id": "WP-BN-04e129328356",
+        "topic_id": "T01",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B2%E0%A6%BE%E0%A6%B6%E0%A7%80",
+        "revision_or_version": "2026-08-08T08:19:07Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-08T08:19:07Z",
+        "retrieved_at": "2026-12-17T00:47:14.161815+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B2%E0%A6%BE%E0%A6%B6%E0%A7%80 (page_id=256452)",
+        "evidence_text_or_permitted_reference": "পলাশী (পুরনো ইংরেজি নাম: Plassey) ভারতের পশ্চিমবঙ্গ রাজ্যের নদিয়া জেলার সদর শহর কৃষ্ণনগরের প্রায় ৫০ কিলোমিটার উত্তরে ভাগীরথী নদীর তীরে অবস্থিত একটি Censos Town (সেন্সাস টাউন)। ১৭৫৭ সালে এই গ্রামেই বিখ্যাত পলাশীর যুদ্ধ হয়েছিল। বর্তমানে পলাশী একটি গ্রাম পঞ্চায়েত ও বাণিজ্যকেন্দ্র। পলাশীর কাছাকাছি উল্লেখযোগ্য শহর মুর্শিদাবাদের বেলডাঙা।\n\n\nযোগাযোগ\nশিয়ালদহ - লালগোলা লাইনে পলাশী নদীয়া জেলার শেষ স্টেশন। কলকাতা হতে একাধিক লালগোলা প্যাসেঞ্জার, ভাগিরথী এক্সপ্রেস বা হাজারদুয়ারী এক্সপ্রেস/ধনধান্য এক্সপ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+00B0"
+        ],
+        "split_group": "পলাশী",
+        "split": "unassigned",
+        "content_hash": "04e1293283562a674b6b743d739af95baba0ac3603ee22ac3f60f4663b593224",
+        "validated_at": "2026-12-17T13:12:52.227787+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0def1e84ee3e",
+      "original_topic_id": "T01",
+      "text": "মহাগুজরাত আন্দোলন বা মহাগুজরাট আন্দোলন ছিল ১৯৫৬ সালে ভারতের দ্বিভাষিক বোম্বে রাজ্য থেকে গুজরাটি ভাষী জনগোষ্ঠীর জন্য পৃথক গুজরাত রাজ্য গঠনের দাবিতে একটি রাজনৈতিক আন্দোলন। ১৯৬০ সালের ১ মে মারাঠি ভাষী মহারাষ্ট্র রাজ্যের পাশাপাশি গুজরাটি ভাষী গুজরাত রাজ্য গঠনের মাধ্যমে আন্দোলনটি সফলতা লাভ করে।\n\n\nব্যুৎপত্তি\nমহাগুজরাত শব্দটিতে গুজরাতের মূল ভূখণ্ড এবং সৌরাষ্ট্র ও কচ্ছ উপদ্বীপ সহ সমস্ত গুজরাটি ভাষী অঞ্চল অন্তর্ভুক্ত রয়েছে। লেখক-রাজনীতিবিদ কানাইয়ালাল মুন্সী ১৯৩৭ সালে গুজরাটি সাহিত্য পরিষদের করাচি-সম্মেলনে মহাগুজরাত শব্দটি প্রথমবার উপস্থাপন করেন।\n\n\nপটভূমি\n\nব্রিটিশ শাসনকালে ভারতের পশ্চিম উপকূলের বেশকিছু অংশ বোম্বে প্রেসিডেন্সির অংশ ছিল। ১৯৩৭ সালে বোম্বে প্রেসিডেন্সি ব্রিটিশ ভারতের একটি প্রদেশে পরিণত হয়। ১৯৪৭ সালে ভারতবর্ষের স্বাধীনতার পর বিভিন্ন অঞ্চল থেকে ভাষাগত রাজ্য-গঠনের দাবি উঠে আসে। ১৯৪৮ সালের ১ জুনে ভারতের তৎকালীন রাষ্ট্রপতি রাজেন্দ্র প্রসাদ ভাষাগত ভিত্তিতে রাজ্যগুলো পুনর্গঠন করা উচিত কিনা, সে বিষয়ে সুপারিশ করার জন্য ভাষাগত প্রদেশ কমিশন গঠন করেন। কমিশনে এসকে ধর (এলাহাবাদ হাইকোর্টের অবসরপ্রাপ্ত বিচারক), জেএন লাল (আইনজীবী) এবং পান্না লাল (অবসরপ্রাপ্ত ভারতীয় সিভিল সার্ভিস অফিসার) অন্তর্ভুক্ত ছিলেন। এসকে ধরের নামানুসারে এটি \"ধর কমিশন' নামেই অধিক পরিচিত। ১৯৪৮ সালের ১০ ডিসেম্বরের প্রতিবেদনে এই কমিশন সুপারিশ করেছিল, \"একচেটিয়াভাবে এমনকি মূলত ভাষাগত বিবেচনার ভিত্তিতে প্রদেশ গঠন ভারতীয় জাতির বৃহত্তর স্বার্থের অনুকূল নয়\"।\nএকক প্রশাসনের অধীনে সকল গুজরাটি ভাষী লোককে অন্তর্ভুক্ত করার জন্য ১৯৪৮ সালে মহাগুজরত সম্মেলন অনুষ্ঠিত হয়, যার ফলস্বরূপ অবশেষে গুজরাত রাজ্য গঠিত হয়।\nইন্দুলাল যাজ্ঞিকের আত্মজীবনী অনুসারে, বোম্বে রাজ্যের মুখ্যমন্ত্রী বিজি খের এবং তৎকালীন স্বরাষ্ট্রমন্ত্রী মোরারজি দেসাই ১৯৪৯ সালের মে মাসে ডাং সফর করেছিলেন। বিজি খের বলেছিলেন ডাংয়ের উপজাতিরা মারাঠি ভাষায় কথা বলে এবং সেদিকে দৃষ্টি নিবদ্ধ করা উচিত। ইন্দুলাল যাজ্ঞিক এবং অন্যান্যরা বিষয়টি পরীক্ষা করতে ডাং সফর করেছি",
+      "original_metadata": {
+        "id": "WP-BN-0def1e84ee3e",
+        "topic_id": "T01",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%9C%E0%A6%B0%E0%A6%BE%E0%A6%A4%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8",
+        "revision_or_version": "2026-11-19T21:05:41Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-19T21:05:41Z",
+        "retrieved_at": "2026-12-17T00:49:05.762142+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%9C%E0%A6%B0%E0%A6%BE%E0%A6%A4%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8 (page_id=950082)",
+        "evidence_text_or_permitted_reference": "মহাগুজরাত আন্দোলন বা মহাগুজরাট আন্দোলন ছিল ১৯৫৬ সালে ভারতের দ্বিভাষিক বোম্বে রাজ্য থেকে গুজরাটি ভাষী জনগোষ্ঠীর জন্য পৃথক গুজরাত রাজ্য গঠনের দাবিতে একটি রাজনৈতিক আন্দোলন। ১৯৬০ সালের ১ মে মারাঠি ভাষী মহারাষ্ট্র রাজ্যের পাশাপাশি গুজরাটি ভাষী গুজরাত রাজ্য গঠনের মাধ্যমে আন্দোলনটি সফলতা লাভ করে।\n\n\nব্যুৎপত্তি\nমহাগুজরাত শব্দটিতে গুজরাতের মূল ভূখণ্ড এবং সৌরাষ্ট্র ও কচ্ছ উপদ্বীপ সহ সমস্ত গুজরাটি ভাষী অঞ্চল অন্তর্ভুক্ত রয়েছে। লেখক-রাজনীতিবিদ কানাইয়ালাল মুন্সী ১৯৩৭ সালে গুজরাটি সাহিত্য পরিষদের করাচি-সম্মে...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "মহাগুজরাত আন্দোলন",
+        "split": "unassigned",
+        "content_hash": "0def1e84ee3e12fe615ae5fbb9b6b765acdfe37af801a385cc02086fae3a01c1",
+        "validated_at": "2026-12-17T13:12:52.273600+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-01883b2179b6",
+      "original_topic_id": "T02",
+      "text": "ভাষা আন্দোলন দিবস (যা মাতৃভাষা দিবস বা জাতীয় শহীদ দিবস নামেও পরিচিত) বাংলাদেশে পালিত একটি জাতীয় দিবস। ১৯৫২ সালে তদানীন্তন পাকিস্তান অধিরাজ্যের পূর্ববঙ্গে সংঘটিত ভাষা আন্দোলনের মাধ্যমে মাতৃভাষা বাংলাকে রাষ্ট্রভাষার মর্যাদা দেওয়ার লক্ষ্যে যারা শহীদ হয় তাদের প্রতি যথাযথ সম্মান প্রদর্শনের জন্য প্রতি বছর ২১শে ফেব্রুয়ারি এই জাতীয় দিবসটি পালন করা হয়। \n\n\nইতিহাস\n\n\nপ্রেক্ষাপট\n১৯৪৭ সালে দেশভাগের সময় পূর্ব বাংলার বাংলা ভাষাভাষী ৪ কোটি ৪০ লাখ জনগণ পাকিস্তান অধিরাজ্যের অংশ হয়ে যায়। পাকিস্তানের সরকার, প্রসাশন, সামরিক বাহিনীতে পাকিস্তানের পশ্চিম প্রান্তের আধিপত্য দেখা দেয়। করাচিতে জাতীয় শিক্ষা সম্মেলনে শুধুমাত্র উর্দুকে রাষ্ট্রভাষা এবং স্কুল ও মিডিয়াতে ব্যবহার করার প্রস্তাব করা হয়। সঙ্গে সঙ্গে পূর্ব প্রান্তে এর প্রতিবাদ দেখা দেয়। ঢাকায় ছাত্ররা তমদ্দুন মজলিসের প্রতিষ্ঠাতা আবুল কাসেমের নেতৃত্বে র‍্যালি বের করে। বৈঠকে বাংলাকে পাকিস্তানের একটি সরকারি ভাষা এবং পূর্ব বাংলার শিক্ষার মাধ্যম করার সিদ্ধান্ত নেয়া হয়।  তবে, পাকিস্তান পাবলিক সার্ভিস কমিশন অনুমোদিত বিষয় তালিকা থেকে বাংলাকে বাদ দেয় এবং একই সঙ্গে মুদ্রার নোট এবং স্ট্যাম্প থেকে বাংলা মুছে ফেলা হয়। পাকিস্তানের কেন্দ্রীয় শিক্ষা মন্ত্রী ফজলুর রহমান উর্দুকে পাকিস্তানের একমাত্র রাষ্ট্র ভাষা করতে ব্যাপক প্রস্তুতি নেন।  এর ফলে বাঙালি জনগণ বিক্ষুব্ধ হয় এবং ছাত্রদের একটি বড় অংশ আনুষ্ঠানিকভাবে বাংলাকে একটি সরকারী ভাষা করার দাবিতে ১৯৪৭ সালের ৮ ডিসেম্বর ঢাকা কলেজ ও ঢাকা বিশ্ববিদ্যালয়ের  ছাত্ররা ঢাকা বিশ্ববিদ্যালয় ক্যাম্পাসে জমায়েত হয়। এজন্য ছাত্ররা ঢাকায় মিছিল ও সমাবেশের আয়োজন করে।\n\n\nপ্রতিবাদ\n\n১৯৫২ সালের হিসেবে পাকিস্তানের সংখ্যাগরিষ্ঠ নাগরিক ছিল বাঙালি, যারা মোট নাগরিকের প্রায় ৫৪%। ঐ সালের ২১ ফেব্রুয়ারি (৮ ফাল্গুন ১৩৫৮) শুধুমাত্র উর্দুকে জাতীয় ভাষা হিসেবে ঘোষণার প্রতিবাদে বাঙালী ছাত্ররা সরকারের বিরুদ্ধে সোচ্চার হয়ে ওঠে। সকাল নয়টায় ১৪৪ ধারা ভঙ্গ করে ঢাকা বিশ্ববিদ্যালয় প্রাঙ্গনে জড়ো হতে শুরু করে। সশস্ত্র পুলিশ ",
+      "original_metadata": {
+        "id": "WP-BN-01883b2179b6",
+        "topic_id": "T02",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8",
+        "revision_or_version": "2026-11-01T15:26:40Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-01T15:26:40Z",
+        "retrieved_at": "2026-12-17T09:48:48.289067+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8 (page_id=263371)",
+        "evidence_text_or_permitted_reference": "ভাষা আন্দোলন দিবস (যা মাতৃভাষা দিবস বা জাতীয় শহীদ দিবস নামেও পরিচিত) বাংলাদেশে পালিত একটি জাতীয় দিবস। ১৯৫২ সালে তদানীন্তন পাকিস্তান অধিরাজ্যের পূর্ববঙ্গে সংঘটিত ভাষা আন্দোলনের মাধ্যমে মাতৃভাষা বাংলাকে রাষ্ট্রভাষার মর্যাদা দেওয়ার লক্ষ্যে যারা শহীদ হয় তাদের প্রতি যথাযথ সম্মান প্রদর্শনের জন্য প্রতি বছর ২১শে ফেব্রুয়ারি এই জাতীয় দিবসটি পালন করা হয়। \n\n\nইতিহাস\n\n\nপ্রেক্ষাপট\n১৯৪৭ সালে দেশভাগের সময় পূর্ব বাংলার বাংলা ভাষাভাষী ৪ কোটি ৪০ লাখ জনগণ পাকিস্তান অধিরাজ্যের অংশ হয়ে যায়। পাকিস্তানের সরকার...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "ভাষা আন্দোলন দিবস",
+        "split": "unassigned",
+        "content_hash": "01883b2179b66c28a89b5f27f2ca9870edf12b948c48c0d253222181afa73d99",
+        "validated_at": "2026-12-17T13:12:52.211048+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0ca445705e99",
+      "original_topic_id": "T02",
+      "text": "আবদুল জব্বার (১১ অক্টোবর ১৯১৯ - ২১ ফেব্রুয়ারি ১৯৫২) ছিলেন পূর্ববঙ্গের একজন বাংলা ভাষা আন্দোলনকারী বাঙালি যিনি পাকিস্তানের রাষ্ট্রভাষা হিসেবে বাংলাকে স্বীকৃতির দাবিতে তৎকালীন পূর্ব পাকিস্তানে সৃষ্ট বাংলা ভাষা আন্দোলনে ১৯৫২ সালে নিহত হন। বাংলাদেশে রাষ্ট্রীয়ভাবে তাকে শহিদ হিসেবে ভূষিত করা হয়। তিনি ভাষা আন্দোলনের ২য় শহিদ।\n\n\nজন্ম ও প্রাথমিক জীবন\nআব্দুল জব্বার ১৩২৬ বাঙ্গাব্দের ২৬ আশ্বিন ১৯১৯ সালের ১১ অক্টোবর ময়মনসিংহ জেলার গফরগাঁও উপজেলার পাঁচুয়া গ্রামে একটি বাঙালি মুসলিম পরিবারে জন্মগ্রহণ  করেন। তার পিতার নাম হাসান আলী এবং মাতার নাম সাফাতুন নেছা। তার অন্য ভাইদের নাম হচ্ছে - আবদুল কাদের ও এ,এইচ,এম আসাদ (নয়ন)। তিনি স্থানীয় ধোপাঘাট কৃষ্টবাজার প্রাথমিক বিদ্যালয়ে কিছুকাল অধ্যয়নের পরে দারিদ্র্যের কারণে লেখাপড়া ত্যাগ করে পিতাকে কৃষিকাজে সাহায্য করেন। পনের বছর বয়সে গৃহত্যাগ করেন।\n\n\nকর্মজীবন\nজব্বার গৃহত্যাগ করে নারায়ণগঞ্জে এসে সেখানে জাহাজ ঘাটে এক ইংরেজ ব্যবসায়ীর সান্নিধ্যে আসেন। ব্যবসায়ী তাকে একটি চাকুরি দিয়ে বার্মায় (বর্তমান মায়ানমার) পাঠান। সেখানে দশ-বারো বছর অবস্থান করেন। পরবর্তীতে নিজ গ্রামে ফিরে আসেন। দেশে ফেরার পর পাকিস্তান ন্যাশনাল গার্ডে (পিএনজি) যোগদান করেন। পিএনজি ভেঙ্গে দেওয়া হলে পরবর্তীকালে তিনি আনসার বাহিনীতে যোগদান করেন। ময়মনসিংহ থেকে প্রশিক্ষণ শেষে নিজ গ্রামে ‘আনসার কমান্ডার’ হিসেবে কাজ করেন।\n\n\nভাষা আন্দোলন\nআবদুল জব্বারের পুত্র (মুক্তিযোদ্ধা বাদল) জন্ম হওয়ার কিছুকাল পরে তার শাশুড়ি ক্যান্সারে আক্রান্ত হন। শাশুড়িকে নিয়ে ১৯৫২ সালের ২০শে ফেব্রুয়ারি ঢাকায় আসেন। হাসপাতালে তার শাশুড়িকে ভর্তি করে আবদুল জব্বার ঢাকা মেডিকেল কলেজ হাসপাতালের ছাত্রদের আবাসস্থল (ছাত্র ব্যারাক) গফরগাঁও নিবাসী সিরাজুল ইসলামের রুমে (২০/৮) উঠেন। ২১ ফেব্রুয়ারি ছাত্ররা ১৪৪ ধারা ভঙ্গ করে মিছিল বের করে। মিছিলটি ঢাকা মেডিকেল কলেজ প্রাঙ্গণে আসলে জব্বার তাতে যোগদান করেন। এ সময় আন্দোলনকারীদের উপর পুলিশ গুলি বর্ষণ করে এবং জব্বার গুলিবিদ্ধ হন। ছাত্ররা তাকে হাসপাতালে নিয়ে গেলে রাতে ত",
+      "original_metadata": {
+        "id": "WP-BN-0ca445705e99",
+        "topic_id": "T02",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AC%E0%A6%A6%E0%A7%81%E0%A6%B2%20%E0%A6%9C%E0%A6%AC%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%28%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%20%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6%29",
+        "revision_or_version": "2026-11-27T05:50:10Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-27T05:50:10Z",
+        "retrieved_at": "2026-12-17T09:49:12.961628+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AC%E0%A6%A6%E0%A7%81%E0%A6%B2%20%E0%A6%9C%E0%A6%AC%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%28%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE%20%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6%29 (page_id=4580)",
+        "evidence_text_or_permitted_reference": "আবদুল জব্বার (১১ অক্টোবর ১৯১৯ - ২১ ফেব্রুয়ারি ১৯৫২) ছিলেন পূর্ববঙ্গের একজন বাংলা ভাষা আন্দোলনকারী বাঙালি যিনি পাকিস্তানের রাষ্ট্রভাষা হিসেবে বাংলাকে স্বীকৃতির দাবিতে তৎকালীন পূর্ব পাকিস্তানে সৃষ্ট বাংলা ভাষা আন্দোলনে ১৯৫২ সালে নিহত হন। বাংলাদেশে রাষ্ট্রীয়ভাবে তাকে শহিদ হিসেবে ভূষিত করা হয়। তিনি ভাষা আন্দোলনের ২য় শহিদ।\n\n\nজন্ম ও প্রাথমিক জীবন\nআব্দুল জব্বার ১৩২৬ বাঙ্গাব্দের ২৬ আশ্বিন ১৯১৯ সালের ১১ অক্টোবর ময়মনসিংহ জেলার গফরগাঁও উপজেলার পাঁচুয়া গ্রামে একটি বাঙালি মুসলিম পরিবারে জন্মগ্রহণ  করেন...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018",
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "আবদুল জব্বার (ভাষা শহীদ)",
+        "split": "unassigned",
+        "content_hash": "0ca445705e99d244b8fbdc5e01ead1af9c4d437ec4ab0c1c976ffa05c30bc44e",
+        "validated_at": "2026-12-17T13:12:52.257149+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-026bbfe2471d",
+      "original_topic_id": "T03",
+      "text": "বাংলাদেশ মান সময় (BST) হচ্ছে বাংলাদেশের সময় স্থান যেটি সারা দেশে একই এবং ইউটিসির সাথে ৬ ঘণ্টা যোগ করে পাওয়া যায় । বাংলাদেশে ২০০৯ সালে স্বল্প সময়ের জন্য দিবালোক সংরক্ষণ সময় ব্যবহার শুরু হয়েছিল। বাংলাদেশের মান সময় ৯০° পূর্ব দ্রাঘিমাংশের উপর নির্ধারন করা হয়েছে, যে রেখাটি ঢাকা বিভাগের মানিকগঞ্জ জেলার হারুকান্দি ইউনিয়নের উপর দিয়ে গেছে ।\n\n\nইতিহাস\n১৮৫৮ থেকে ১৯৪১ এর মধ্যে বাংলা অঞ্চল  ব্রিটিশ শাসনের অধীনে ছিলো এবং কলকাতার সময় (ইউটিসি+৫:৫৩:২০) ব্যবহৃত হতো।\n\n১ অক্টোবর ১৯৪১-এ, এটি পরিবর্তন ঘটে হয় ইউটিসি+০৬:৩০\n১৫ই মে ১৯৪২-এ এটি পরিবর্তন ঘটে হয় ইউটিসি+০৫:৩০\n১ সেপ্টেম্বর ১৯৪২-এ, এটি পুনরায় ইউটিসি+০৬:৩০\n১৯৪৭-এ ভারতবর্ষের স্বাধীনতার পর, ব্রিটিশ ইন্ডিয়া ভারত ও পাকিস্তান দুইভাগে ভাগ হয়, যেটির পূর্ব পাকিস্তান হচ্ছে বর্তমানের বাংলাদেশ। এই বিভক্তিকরণের ফলে পূর্ব পাকিস্তানের মান সময় তাৎক্ষনিক ভাবে আক্রান্ত হয়নি।\n১৯৫১-এ, এটি পরিবর্তন ঘটে ইউটিসি+০৬:৩০ থেকে হয় ইউটিসি+০৬:০০,  আর এই মান সময় বাংলাদেশে এখন পর্যন্ত ব্যবহৃত হচ্ছে।\n৮ মে ২০১৪ সালে, বাংলাদেশ স্ট্যান্ডার্ড অ্যান্ড টেস্টিং ইনস্টিটিউটের (বিএসটিআই) উদ্যোগে গ্রিনিচ মান সময়ের সাথে +৬:০০ ঘন্টা পার্থক্য রেখে আনুষ্ঠানিকভাবে বাংলাদেশ মান সময় চালু করা হয়।\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\nবাংলাদেশে বর্তমান সময়\nঢাকায় বর্তমান স্থানীয় সময়",
+      "original_metadata": {
+        "id": "WP-BN-026bbfe2471d",
+        "topic_id": "T03",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%20%E0%A6%B8%E0%A6%AE%E0%A6%AF%E0%A6%BC",
+        "revision_or_version": "2026-02-03T08:54:13Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-02-03T08:54:13Z",
+        "retrieved_at": "2026-12-17T00:51:45.382260+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%AE%E0%A6%BE%E0%A6%A8%20%E0%A6%B8%E0%A6%AE%E0%A6%AF%E0%A6%BC (page_id=61228)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশ মান সময় (BST) হচ্ছে বাংলাদেশের সময় স্থান যেটি সারা দেশে একই এবং ইউটিসির সাথে ৬ ঘণ্টা যোগ করে পাওয়া যায় । বাংলাদেশে ২০০৯ সালে স্বল্প সময়ের জন্য দিবালোক সংরক্ষণ সময় ব্যবহার শুরু হয়েছিল। বাংলাদেশের মান সময় ৯০° পূর্ব দ্রাঘিমাংশের উপর নির্ধারন করা হয়েছে, যে রেখাটি ঢাকা বিভাগের মানিকগঞ্জ জেলার হারুকান্দি ইউনিয়নের উপর দিয়ে গেছে ।\n\n\nইতিহাস\n১৮৫৮ থেকে ১৯৪১ এর মধ্যে বাংলা অঞ্চল  ব্রিটিশ শাসনের অধীনে ছিলো এবং কলকাতার সময় (ইউটিসি+৫:৫৩:২০) ব্যবহৃত হতো।\n\n১ অক্টোবর ১৯৪১-এ, এটি পরিবর্তন ঘটে ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+00B0"
+        ],
+        "split_group": "বাংলাদেশ মান সময়",
+        "split": "unassigned",
+        "content_hash": "026bbfe2471ddd12e076916707ac427660a85fbec901a7be9c150802875f44d3",
+        "validated_at": "2026-12-17T13:12:52.214536+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0c3375304258",
+      "original_topic_id": "T03",
+      "text": "বাংলাদেশের রন্ধনশৈলী বা বাংলাদেশের  রান্না মূলতঃ বাংলাদেশে প্রচলিত রন্ধনশৈলী অতি সাধারণ বিষয়াদি নিয়ে আবর্তিত হয়েছে। রন্ধনপ্রণালীতে অনেক ফারসি-আরবী উপাদান, উপকরণ-সহ ভারতের পশ্চিমবঙ্গের রান্নার সাথে সংশ্লিষ্টতা বিশেষভাবে লক্ষণীয়। অঞ্চলগত সীমারেখা অতিক্রম করে এ রান্না বিশ্বের সর্বত্র ছড়িয়ে-ছিটিয়ে রয়েছে।\nবাংলাদেশি রন্ধনশৈলী গড়ে উঠেছে এই অঞ্চলের ইতিহাস এবং নদীমাতৃক ভূগোলের প্রভাবে। বাংলাদেশে রয়েছে ক্রান্তীয় মৌসুমি জলবায়ু। বাংলাদেশের প্রধান খাদ্য ভাত ও মাছ। বাংলাদেশি জনগণের অধিকাংশই জাতিগত বাঙালি, এবং একটি সংখ্যালঘু অ-বাঙালি জনগোষ্ঠী রয়েছে, যাদের অনেকেই ভিন্ন ঐতিহ্য ও অঞ্চলের রন্ধনশৈলীর সাথে পরিচিত। \n\n\nইতিহাস\nবাংলাদেশি রন্ধনাভ্যাস এই অঞ্চলের ইতিহাসে মোগল শাসকদের রন্ধনশৈলী ও সংস্কৃতি দ্বারা গভীরভাবে প্রভাবিত হয়েছিল। ঢাকা ছিল সুবাহ বাংলা-র মোগল রাজধানী এবং দক্ষিণ এশিয়া-র একটি প্রধান বাণিজ্যকেন্দ্র। বণিক, অভিবাসী ও আগন্তুকরা বিশ্বের বিভিন্ন প্রান্ত থেকে রন্ধনশৈলী নিয়ে আসেন, যা শহরটির রন্ধনশৈলীকে প্রভাবিত করে। ঢাকা পূর্ববঙ্গ-এর রাজধানী হওয়ার পর পারসিক, তুর্কি ও আরব-প্রভাবিত খাবার জনপ্রিয় হয়ে ওঠে। আমেরিকা থেকে মরিচ আসার আগে গোলমরিচ ও চুই ঝাল ব্যবহার করে ঝাল স্বাদ যোগ করা হতো।\n\n\nরন্ধনশৈলী ও প্রভাব\nভাত বাংলাদেশের প্রধান খাদ্য, আর মাছ বাংলাদেশে প্রোটিনের সবচেয়ে সাধারণ উৎস। বাংলাদেশি রান্নায় ২৫০টি উদ্ভিজ্জ উপাদান রয়েছে। সয়াবিন তেল প্রবর্তনের আগে সরিষার তেল ছিল প্রচলিত ভোজ্য তেল।\n\n\nআঞ্চলিক প্রভাব\n\nবাংলাদেশে রান্নার ধরন ও সনাতনী ধারা বাংলাদেশী রান্নায় ব্যাপকভাবে প্রতিফলিত হয়ে আসছে যুগ যুগ ধরে। এছাড়াও স্থানভেদে খাবারের ভিন্নতা লক্ষ করা যায়। থালা, রান্না পদ্ধতি, রীতি-নীতি, খাবার পরিবেশন, খাদ্যের নামকরণ, স্বাদ-সহ অনেকগুলো বিষয়ে এ ভিন্নতা রয়েছে। সচরাচর প্রশাসনিক বিভাগসমূহে রান্নার বহমান ধারা কম-বেশি বিভাজিত হয়ে থাকে।\n\nতন্মধ্যে - বরিশাল, চট্টগ্রাম, খুলনা বিভাগের স্থায়ী অধিবাসীগণ সাগর তীরবর্তী এলাকায় অবস্থান করেন বিধায় তাদের খাদ্য তালিকায় সামুদ্রিক খাবারের ব্",
+      "original_metadata": {
+        "id": "WP-BN-0c3375304258",
+        "topic_id": "T03",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%80%20%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%A8%E0%A6%B6%E0%A7%88%E0%A6%B2%E0%A7%80",
+        "revision_or_version": "2026-12-01T08:22:56Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-01T08:22:56Z",
+        "retrieved_at": "2026-12-17T00:52:16.497657+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%80%20%E0%A6%B0%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%A8%E0%A6%B6%E0%A7%88%E0%A6%B2%E0%A7%80 (page_id=263682)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশের রন্ধনশৈলী বা বাংলাদেশের  রান্না মূলতঃ বাংলাদেশে প্রচলিত রন্ধনশৈলী অতি সাধারণ বিষয়াদি নিয়ে আবর্তিত হয়েছে। রন্ধনপ্রণালীতে অনেক ফারসি-আরবী উপাদান, উপকরণ-সহ ভারতের পশ্চিমবঙ্গের রান্নার সাথে সংশ্লিষ্টতা বিশেষভাবে লক্ষণীয়। অঞ্চলগত সীমারেখা অতিক্রম করে এ রান্না বিশ্বের সর্বত্র ছড়িয়ে-ছিটিয়ে রয়েছে।\nবাংলাদেশি রন্ধনশৈলী গড়ে উঠেছে এই অঞ্চলের ইতিহাস এবং নদীমাতৃক ভূগোলের প্রভাবে। বাংলাদেশে রয়েছে ক্রান্তীয় মৌসুমি জলবায়ু। বাংলাদেশের প্রধান খাদ্য ভাত ও মাছ। বাংলাদেশি জনগণের অধিকাংশই জাতিগত...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "বাংলাদেশী রন্ধনশৈলী",
+        "split": "unassigned",
+        "content_hash": "0c3375304258892405ae9e25c3aa975805abf4349179c0f8d750cfee9167eefa",
+        "validated_at": "2026-12-17T13:12:52.256060+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-02cd60f5f8d7",
+      "original_topic_id": "T04",
+      "text": "মার্কিন সংবিধানের শিশুশ্রম সংশোধনী হলো মার্কিন যুক্তরাষ্ট্রের সংবিধানের একটি প্রস্তাবিত এবং এখনও মুলতবি সংশোধনী যা বিশেষভাবে কংগ্রেসকে \"আঠারো বছরের কম বয়সী ব্যক্তিদের শ্রম\" নিয়ন্ত্রণের অনুমতি প্রদান করবে। ১৯১৮ এবং ১৯২২ সালে সুপ্রিম কোর্টের আদেশের পর ১৯২৪ সালের ২ জুন এ সংশোধনী প্রস্তাব করা হয়েছিল যে, ১৪ ও ১৬ বছরের কম বয়সী কর্মচারীদের দ্বারা উৎপাদিত পণ্য নিয়ন্ত্রণ ও করের ফেডারেল আইন অসাংবিধানিক।\nঅধিকাংশ অঙ্গরাজ্য সরকার ১৯৩০-এর দশকের মাঝামাঝি সময়ে সংশোধনী অনুমোদন করে; যাই হোক, এটি সংবিধানের পঞ্চম অনুুুচ্ছেদ অনুযায়ী, প্রয়োজনীয় অঙ্গরাজ্যের তিন-চতুর্থাংশ দ্বারা অনুমোদিত হয়নি এবং ১৯৩৭ সাল থেকে কেউ এটি অনুমোদন করেনি। ১৯৩৮ সালের ফেয়ার লেবার স্ট্যান্ডার্ডস অ্যাক্ট পাস হওয়ার পর সংশোধনীতে আগ্রহ কমে যায়, যা ১৯৪১ সালে সুপ্রিম কোর্টের অনুমোদনে শিশুশ্রমের ফেডারেল বিধিনিয়ম বাস্তবায়ন করে।\nসংশোধনটি ছিল ১৯৩৯ সালের সুপ্রিম কোর্টের সিদ্ধান্তের বিষয়, কোলম্যান বনাম মিলার (307 U.S. 433), এর সম্ভাব্য মেয়াদ শেষে বিষয়টি হয়। যেহেতু কংগ্রেস এটার অনুমোদনের জন্য সময়সীমা নির্ধারণ করেনি, তাই সংশোধনী এখনও অঙ্গরাজ্যগুলির সমীপে মুলতবি রয়েছে। এই সংশোধনী কার্যকর হওয়ার জন্য অতিরিক্ত দশটি  অঙ্গরাজ্যের অনুমোদন প্রয়োজন হবে।\n\n\nমূল পাঠ\n\nধারা ১. আঠারো বছরের কম বয়সী ব্যক্তিদের শ্রম সীমিত, নিয়ন্ত্রণ ও নিষিদ্ধ করার ক্ষমতা কংগ্রেসের থাকবে।\n\nধারা ২. কংগ্রেস কর্তৃক প্রণীত আইনকে কার্যকর করার জন্য প্রয়োজনীয় সংখ্যক অঙ্গরাজ্য আইনের কার্যকারিতা স্থগিত করা হবে এই ব্যতীত বেশ কয়েকটি অঙ্গরাজ্যের ক্ষমতা এই অনুচ্ছেদ দ্বারা অসম্পূর্ণ।\n\n\nপটভূমি\n১৯১৬ সালের কিটিং—ওয়েন আইনের মাধ্যমে, মার্কিন যুক্তরাষ্ট্রের কংগ্রেস কাজের ধরন অনুসারে ১৪ বা ১৬ বছরের কম বয়সী কর্মচারীদের দ্বারা উৎপাদিত পণ্যগুলির সাথে আন্তঃঅঙ্গরাজ্য বাণিজ্য নিয়ন্ত্রণ করার চেষ্টা করেছিল। সুপ্রিম কোর্ট হ্যামার বনাম ডাগেনহার্ট (১৯১৮) এই আইনটিকে অসাংবিধানিক বলে মনে করেন। সেই বছরের শেষের দিকে, কংগ্রেস ১৪ বা ১৬ বছরের কম বয়সী কর্মচারীদের (আবার কাজের ধ",
+      "original_metadata": {
+        "id": "WP-BN-02cd60f5f8d7",
+        "topic_id": "T04",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8%20%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%20%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%20%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%A8%E0%A7%80",
+        "revision_or_version": "2026-05-04T15:02:04Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-05-04T15:02:04Z",
+        "retrieved_at": "2026-12-17T11:26:27.482411+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8%20%E0%A6%B8%E0%A6%82%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0%20%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%20%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%A8%E0%A7%80 (page_id=1093412)",
+        "evidence_text_or_permitted_reference": "মার্কিন সংবিধানের শিশুশ্রম সংশোধনী হলো মার্কিন যুক্তরাষ্ট্রের সংবিধানের একটি প্রস্তাবিত এবং এখনও মুলতবি সংশোধনী যা বিশেষভাবে কংগ্রেসকে \"আঠারো বছরের কম বয়সী ব্যক্তিদের শ্রম\" নিয়ন্ত্রণের অনুমতি প্রদান করবে। ১৯১৮ এবং ১৯২২ সালে সুপ্রিম কোর্টের আদেশের পর ১৯২৪ সালের ২ জুন এ সংশোধনী প্রস্তাব করা হয়েছিল যে, ১৪ ও ১৬ বছরের কম বয়সী কর্মচারীদের দ্বারা উৎপাদিত পণ্য নিয়ন্ত্রণ ও করের ফেডারেল আইন অসাংবিধানিক।\nঅধিকাংশ অঙ্গরাজ্য সরকার ১৯৩০-এর দশকের মাঝামাঝি সময়ে সংশোধনী অনুমোদন করে; যাই হোক, এটি সংবিধানের প...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "মার্কিন সংবিধানের শিশুশ্রম সংশোধনী",
+        "split": "unassigned",
+        "content_hash": "02cd60f5f8d7b88656d2b1b1dbacece0e39a2797cd9077253c4f1613522ee066",
+        "validated_at": "2026-12-17T13:12:52.216495+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0429b6d4a1df",
+      "original_topic_id": "T04",
+      "text": "বাংলাদেশের মন্ত্রিসভা গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের নির্বাহী বিভাগের প্রধান প্রতিষ্ঠান। আইনসভায় প্রণীত আইনের আলোকে মন্ত্রিসভা প্রধানমন্ত্রীর নেতৃত্বে সরকারের নীতি ও সিদ্ধান্ত বাস্তবায়ন করে এবং সম্পাদিত কার্যাবলীর জন্য সম্মিলিতভাবে জাতীয় সংসদের নিকট দায়বদ্ধ থাকে। বাংলাদেশের সংবিধানের ৭০নং অনুচ্ছেদ প্রধানমন্ত্রীর হাতে অনিয়ন্ত্রণীয় অপ্রতিদ্বন্দ্বী ক্ষমতা ন্যস্ত করেছে বলে সমালোচনা রয়েছে।\n৫ই আগস্ট ২০২৪ প্রাক্তন প্রধানমন্ত্রী শেখ হাসিনা পলায়নের পর ৬ই আগস্ট ২০২৪ রাষ্ট্রপতি মোহাম্মদ সাহাবুদ্দিন মন্ত্রিসভা ভেঙে দেন।\nপরবর্তীতে ১২ই ফেব্রুয়ারি ২০২৬, ১৩শ জাতীয় সংসদ নির্বাচনের মাধ্যমে নির্বাচিত বিএনপি সরকার ১৭ই ফেব্রুয়ারি ২০২৬ শপথ পাঠ করে। বর্তমান মন্ত্রিসভায় প্রধানমন্ত্রী তারেক রহমান ব্যতীত ২৫ জন পূর্ণমন্ত্রী ও ২৪ জন প্রতিমন্ত্রী রয়েছেন।\n\n\nমন্ত্রিসভা\nবাংলাদেশের সংবিধানের চতুর্থ ভাগের দ্বিতীয় পরিচ্ছেদে প্রধানমন্ত্রী ও মন্ত্রিসভা সংক্রান্ত বিধিমালা রয়েছে।\n\nপ্রধানমন্ত্রীর নেতৃত্বে বাংলাদেশের একটি মন্ত্রিসভা থাকিবে এবং প্রধানমন্ত্রী ও সময়ে সময়ে তিনি যেরূপ স্থির করিবেন, সেইরূপ অন্যান্য মন্ত্রী লইয়া এই মন্ত্রিসভা গঠিত হইবে। প্রধানমন্ত্রী কর্তৃক বা তাঁহার কর্তত্বে এই সংবিধান-অনুযায়ী প্রজাতন্ত্রের নির্বাহী ক্ষমতা প্রযুক্ত হইবে। মন্ত্রিসভা যৌথভাবে সংসদের নিকট দায়ী থাকিবেন। সরকারের সকল নির্বাহী ব্যবস্থা রাষ্ট্রপতির নামে গৃহীত হইয়াছে বলিয়া প্রকাশ করা হইবে। রাষ্ট্রপতির নামে প্রণীত আদেশসমূহ ও অন্যান্য চুক্তিপত্র কিরূপে সত্যায়িত বা প্রমাণীকৃত হইবে, রাষ্ট্রপতি তাহা বিধিসমূহ-দ্বারা নির্ধারণ করিবেন এবং অনুরূপভাবে সত্যায়িত বা প্রমাণীকৃত কোন আদেশ বা চুক্তিপত্র যথাযথভাবে প্রণীত বা সম্পাদিত হয় নাই বলিয়া তাহার বৈধতা সম্পর্কে কোন আদালতে প্রশ্ন উত্থাপন করা যাইবে না। রাষ্ট্রপতি সরকারী কার্যাবলী বণ্টন ও পরিচালনার জন্য বিধিসমূহ প্রণয়ন করিবেন।\nমন্ত্রিসভার মন্ত্রীদের মর্যাদাক্রম নিম্নলিখিত,\n\nমন্ত্রী বা পূর্ণাঙ্গ মন্ত্রী: মন্ত্রিসভার সদস্য; একটি বা একাধিক মন্ত্রণালয়ের কার্যনির্বাহক।",
+      "original_metadata": {
+        "id": "WP-BN-0429b6d4a1df",
+        "topic_id": "T04",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A6%AD%E0%A6%BE",
+        "revision_or_version": "2026-12-02T11:30:27Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-02T11:30:27Z",
+        "retrieved_at": "2026-12-17T11:25:06.194272+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A6%AD%E0%A6%BE (page_id=434156)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশের মন্ত্রিসভা গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের নির্বাহী বিভাগের প্রধান প্রতিষ্ঠান। আইনসভায় প্রণীত আইনের আলোকে মন্ত্রিসভা প্রধানমন্ত্রীর নেতৃত্বে সরকারের নীতি ও সিদ্ধান্ত বাস্তবায়ন করে এবং সম্পাদিত কার্যাবলীর জন্য সম্মিলিতভাবে জাতীয় সংসদের নিকট দায়বদ্ধ থাকে। বাংলাদেশের সংবিধানের ৭০নং অনুচ্ছেদ প্রধানমন্ত্রীর হাতে অনিয়ন্ত্রণীয় অপ্রতিদ্বন্দ্বী ক্ষমতা ন্যস্ত করেছে বলে সমালোচনা রয়েছে।\n৫ই আগস্ট ২০২৪ প্রাক্তন প্রধানমন্ত্রী শেখ হাসিনা পলায়নের পর ৬ই আগস্ট ২০২৪ রাষ্ট্রপতি মোহাম্মদ সাহাবুদ্দি...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলাদেশের মন্ত্রিসভা",
+        "split": "unassigned",
+        "content_hash": "0429b6d4a1df4ae05b11cd8ae49aef4f236f60cf8e55d9bac2a5b21b09c01301",
+        "validated_at": "2026-12-17T13:12:52.225473+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-85559bc57906",
+      "original_topic_id": "T05",
+      "text": "বারবাজার ইউনিয়ন বাংলাদেশের খুলনা বিভাগের ঝিনাইদহ জেলায় অবস্থিত কালীগঞ্জ উপজেলার অন্তর্গত একটি ইউনিয়ন পরিষদ। এটি ৩৬.২৬ কিমি২ (১৪.০০ বর্গমাইল) এলাকা জুড়ে অবস্থিত এবং ১৯৯১ সালের আদমশুমারীর হিসাব অনুযায়ী এখানকার জনসংখ্যা ছিল প্রায় ২৪,৪৮৩ জন। ইউনিয়নটিতে মোট গ্রামের সংখ্যা ১৯টি ও মৌজার সংখ্যা ১৮টি।\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-85559bc57906",
+        "topic_id": "T05",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8",
+        "revision_or_version": "2026-12-05T06:03:14Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-05T06:03:14Z",
+        "retrieved_at": "2026-12-17T11:28:12.934064+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8 (page_id=873262)",
+        "evidence_text_or_permitted_reference": "বারবাজার ইউনিয়ন বাংলাদেশের খুলনা বিভাগের ঝিনাইদহ জেলায় অবস্থিত কালীগঞ্জ উপজেলার অন্তর্গত একটি ইউনিয়ন পরিষদ। এটি ৩৬.২৬ কিমি২ (১৪.০০ বর্গমাইল) এলাকা জুড়ে অবস্থিত এবং ১৯৯১ সালের আদমশুমারীর হিসাব অনুযায়ী এখানকার জনসংখ্যা ছিল প্রায় ২৪,৪৮৩ জন। ইউনিয়নটিতে মোট গ্রামের সংখ্যা ১৯টি ও মৌজার সংখ্যা ১৮টি।\n\n\nতথ্যসূত্র",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বারবাজার ইউনিয়ন",
+        "split": "unassigned",
+        "content_hash": "85559bc57906a0f889af12116305fdd3eb9be00dfb8d468dcc7eacbcf2d86bc8",
+        "validated_at": "2026-12-17T13:12:53.012719+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-980169180b93",
+      "original_topic_id": "T05",
+      "text": "ফরিদপুর ইউনিয়ন পরিষদ বাংলদেশের কিশোরগঞ্জ জেলার কুলিয়ারচর উপজেলার একটি ইউনিয়ন। এর দক্ষিণে ব্রহ্মপুত্র নদ, পশ্চিমে বিন্নাবাইদ ইউনিয়ন, উত্তরে সালুয়া ইউনিয়ন ও পূর্বে ছয়সূতী ইউনিয়ন।\n\n\nআয়তন\nফরিদপুর ইউনিয়নের আয়তন ২.৭৭ বর্গ কিলোমিটার।\n\n\nপ্রশাসনিক কাঠামো\nফরিদপুর ইউনিয়ন কুলিয়ারচর উপজেলার আওতাধীন একটি ইউনিয়ন পরিষদ। এই ইউনিয়নের প্রশাসনিক কার্যক্রম কুলিয়ারচর থানার আওতাধীন। কিশোরগঞ্জ-৬ হল বাংলাদেশের জাতীয় সংসদের ৩০০টি নির্বাচনী এলাকার একটি। নির্বাচনী আসনটি কুলিয়ারচর ও ভৈরব এই দুই থানার সমন্বয়ে ঘটিত।  এটি কিশোরগঞ্জ জেলায় অবস্থিত জাতীয় সংসদের ১৬৭নং আসন।\n\n\nজনসংখ্যার উপাত্ত\n২০১১ সালের আদমশুমারি অনুযায়ী ফরিদপুর ইউনিয়নের মোট জনসংখ্যা ১৫,৩৭৭ জন। এর মধ্যে পুরুষ ৭,৮৯৭ জন এবং মহিলা ৭,৪৮০ জন। মোট পরিবার ২,১২০ টি।\n\n\nযোগাযোগ ব্যবস্থা\nপায়েচালিত রিক্সা, অটোরিক্সা, সিএনজি  এই তিন প্রকারের যানবাহন দিয়ে ফরিদপুর ইউনিয়নের লোকজন  যাতায়াত করেন।\nকুলিয়ারচর উপজেলা থেকে দারিয়াকান্দী বাসট্যান্ড (উপজেলা থেকে দারিয়াকান্দী বাসট্যান্ড ভাড়া ১০ টাকা) হয়ে দারিয়াকান্দী বাসষ্ট্যান্ড থেকে(দারিয়াকান্দী থেকে ফরিদপুর সিএনজি ভাড়া ভাড়া ২০ টাকা) ফরিদপুর ইউনিয়ন পরিষদ।\nকিশোরগঞ্জ জেলা অফিস থেকে ৩২বাস স্টেশন রিক্সা ভাড়া ২০ টাকা, ৩২বাস ষ্টেসন থেকে বাসে দারিয়াকান্দী বাসট্যান্ড বাস ভাড়া ৪০/৫০ টাকা, দারিয়াকান্দী বাসট্যান্ড থেকে  থেকে ফরিদপুর ইউনিয়ন পরিষদ সিএনজি ভাড়া ভাড়া ২০ টাকা।\nফরিদপুর সাবু সরকার বাড়ি থেকে ফরিদপুর ইউনিয়ন পরিষদ রিক্সা ভাড়া ১০, বাংলাবাজার থেকে ফরিদপুর ইউনিয়ন পরিষদ পর্যন্ত রিক্সা ভাড়া ১৫ টাকা, আলীনগর থেকে ফরিদপুর ইউনিয়ন পরিষদ রিক্সা ভাড়া ২০, নলবাইদ থেকে ফরিদপুর ইউনিয়ন পরিষদ রিক্সা ভাড়া ১৫,  চরপাড়া থেকে ফরিদপুর ইউনিয়ন পরিষদ রিক্সা ভাড়া ১৫, নাপিতের চর থেকে ফরিদপুর ইউনিয়ন পরিষদ রিক্সা ভাড়া ২০।\n\n\nশিক্ষা প্রতিষ্ঠান\nনিম্ন মাধ্যমিক বিদ্যালয় (১)\nপ্রাথমিক বিদ্যালয় (৭)\nমাদ্রাসা (২)\nমাধ্যমিক বিদ্যালয় (২)\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ",
+      "original_metadata": {
+        "id": "WP-BN-980169180b93",
+        "topic_id": "T05",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%2C%20%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%9A%E0%A6%B0",
+        "revision_or_version": "2026-12-05T06:19:54Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-05T06:19:54Z",
+        "retrieved_at": "2026-12-17T11:28:07.508375+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AB%E0%A6%B0%E0%A6%BF%E0%A6%A6%E0%A6%AA%E0%A7%81%E0%A6%B0%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%2C%20%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%9A%E0%A6%B0 (page_id=826524)",
+        "evidence_text_or_permitted_reference": "ফরিদপুর ইউনিয়ন পরিষদ বাংলদেশের কিশোরগঞ্জ জেলার কুলিয়ারচর উপজেলার একটি ইউনিয়ন। এর দক্ষিণে ব্রহ্মপুত্র নদ, পশ্চিমে বিন্নাবাইদ ইউনিয়ন, উত্তরে সালুয়া ইউনিয়ন ও পূর্বে ছয়সূতী ইউনিয়ন।\n\n\nআয়তন\nফরিদপুর ইউনিয়নের আয়তন ২.৭৭ বর্গ কিলোমিটার।\n\n\nপ্রশাসনিক কাঠামো\nফরিদপুর ইউনিয়ন কুলিয়ারচর উপজেলার আওতাধীন একটি ইউনিয়ন পরিষদ। এই ইউনিয়নের প্রশাসনিক কার্যক্রম কুলিয়ারচর থানার আওতাধীন। কিশোরগঞ্জ-৬ হল বাংলাদেশের জাতীয় সংসদের ৩০০টি নির্বাচনী এলাকার একটি। নির্বাচনী আসনটি কুলিয়ারচর ও ভৈরব এই দুই থানার সমন্ব...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ফরিদপুর ইউনিয়ন, কুলিয়ারচর",
+        "split": "unassigned",
+        "content_hash": "980169180b93d9efee67d7a0cf6cd16f3fa8fbd98711b591a14ed91329d8a6a3",
+        "validated_at": "2026-12-17T13:12:53.103144+00:00"
+      },
+      "inherited_split": "test"
+    }
+  ]
+}

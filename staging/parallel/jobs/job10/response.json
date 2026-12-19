@@ -1,0 +1,79 @@
+{
+  "job_id": "job10",
+  "reviewer_agent": "cline",
+  "records": [
+    {
+      "document_id": "WP-BN-1295c000ed95",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T46",
+      "proposed_subtopic": "Artificial intelligence",
+      "mapping_rationale": "General Bengali explanation of Generative AI concepts; fits T46 Artificial intelligence subtopic for a Bangladesh-focused assistant seeking tech literacy content.",
+      "evidence_text": "উৎপাদনী কৃত্রিম বুদ্ধিমত্তা (উকৃবু) বা জেনারেটিভ আর্টিফিশিয়াল ইন্টেলিজেন্স (ইংরেজি: Generative artificial intelligence, generative AI, GenAI বা GAI) বলতে এমন এক ধরনের কৃত্রিম বুদ্ধিমত্তাকে বোঝায় যেটি উৎপাদনী প্রতিমান ব্যবহার করে পাঠ্যবস্তু (টেক্সট), চিত্র ও অন্যান্য সম্প্রচারযোগ্য বিষয়বস্তু (মিডিয়া) উৎপাদন করার সামর্থ্য রাখে।",
+      "issues": [],
+      "optional_question": "উৎপাদনী কৃত্রিম বুদ্ধিমত্তা কী?",
+      "optional_answer": "এমন এক ধরনের কৃত্রিম বুদ্ধিমত্তাকে বোঝায় যেটি উৎপাদনী প্রতিমান ব্যবহার করে পাঠ্যবস্তু (টেক্সট), চিত্র ও অন্যান্য সম্প্রচারযোগ্য বিষয়বস্তু (মিডিয়া) উৎপাদন করার সামর্থ্য রাখে"
+    },
+    {
+      "document_id": "WP-BN-1939c12b9d85",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T46",
+      "proposed_subtopic": "Artificial intelligence",
+      "mapping_rationale": "Bengali summary of Alan Turing's 1950 paper and the Turing test; foundational AI history suitable for T46 Artificial intelligence subtopic.",
+      "evidence_text": "টুরিং পরীক্ষার \"স্ট্যান্ডার্ড ব্যাখ্যা\" অনুসারে জিজ্ঞাসক চেষ্টা করে বের করতে কোন খেলোয়াড় মানুষ আর কোনটি কম্পিউটার।",
+      "issues": [],
+      "optional_question": "টুরিং পরীক্ষার স্ট্যান্ডার্ড ব্যাখ্যা অনুযায়ী জিজ্ঞাসক কী করার চেষ্টা করে?",
+      "optional_answer": "বের করতে কোন খেলোয়াড় মানুষ আর কোনটি কম্পিউটার"
+    },
+    {
+      "document_id": "WP-BN-05329bf2e9d9",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T48",
+      "proposed_subtopic": "Basic science",
+      "mapping_rationale": "Bengali definition of Cognitive Science as an interdisciplinary field; fits T48 Basic science subtopic for general science literacy.",
+      "evidence_text": "সংজ্ঞানাত্মক বিজ্ঞান (ইংরেজি: Cognitive science) হচ্ছে মন, মস্তিষ্ক ও বুদ্ধি (intelligence) সংক্রান্ত বৈজ্ঞানিক গবেষণা।",
+      "issues": [],
+      "optional_question": "সংজ্ঞানাত্মক বিজ্ঞান কী?",
+      "optional_answer": "মন, মস্তিষ্ক ও বুদ্ধি (intelligence) সংক্রান্ত বৈজ্ঞানিক গবেষণা"
+    },
+    {
+      "document_id": "WP-BN-05a68f2d7b99",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T48",
+      "proposed_subtopic": "Scientific research",
+      "mapping_rationale": "Describes Bangladesh Academy of Sciences, a national institution founded in 1973; directly Bangladesh-relevant and fits T48 Scientific research subtopic.",
+      "evidence_text": "বাংলাদেশ বিজ্ঞান একাডেমী হলো বাংলাদেশের বিজ্ঞানী ও প্রযুক্তিবিদদের একটি জাতীয় ফোরাম যা ১৯৭৩ সালে প্রতিষ্ঠিত হয়।",
+      "issues": [],
+      "optional_question": "বাংলাদেশ বিজ্ঞান একাডেমী কী?",
+      "optional_answer": "বাংলাদেশের বিজ্ঞানী ও প্রযুক্তিবিদদের একটি জাতীয় ফোরাম"
+    },
+    {
+      "document_id": "WP-BN-0f7701af66b0",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T49",
+      "proposed_subtopic": "Cricket",
+      "mapping_rationale": "Bengali definition of List A cricket (limited-overs domestic cricket); cricket is hugely popular in Bangladesh, fits T49 Cricket subtopic for sports literacy.",
+      "evidence_text": "লিস্ট এ ক্রিকেট হল সীমিতসংখ্যক ওভারের (একদিনের) ক্রিকেট খেলা।",
+      "issues": [],
+      "optional_question": "লিস্ট এ ক্রিকেট কী?",
+      "optional_answer": "সীমিতসংখ্যক ওভারের (একদিনের) ক্রিকেট খেলা"
+    },
+    {
+      "document_id": "WP-BN-253344cd64a4",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Describes BCCI (Board of Control for Cricket in India), an Indian administrative body; not relevant to Bangladesh-focused assistant.",
+      "evidence_text": "",
+      "issues": [
+        "Foreign national cricket board administration"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    }
+  ],
+  "missing_topics": [
+    "T47",
+    "T50"
+  ],
+  "summary": "Reviewed 6 documents for job10 (topics T46–T50). 5 PASS: two Generative AI/Turing test articles mapped to T46 Artificial intelligence; Cognitive Science and Bangladesh Academy of Sciences mapped to T48 (Basic science, Scientific research); List A cricket mapped to T49 Cricket. 1 FAIL: Indian BCCI article not Bangladesh-relevant. No documents for T47 Industry or T50 Media Literacy."
+}

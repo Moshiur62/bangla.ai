@@ -1,0 +1,12 @@
+{
+  "job_id": "job07",
+  "agent": "kilo",
+  "status": "validated",
+  "started_at": "2026-12-17T17:48:26.985282+00:00",
+  "timeout_seconds": 420,
+  "pid": 26407,
+  "exit_code": 0,
+  "finished_at": "2026-12-17T17:52:16.177782+00:00",
+  "editorial_status": "ai_review_complete_factual_license_pending",
+  "coordinator_corrections": "coordinator_edits.json"
+}

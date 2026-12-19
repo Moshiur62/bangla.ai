@@ -1,0 +1,146 @@
+{
+  "job_id": "job04",
+  "reviewer_agent": "codex",
+  "records": [
+    {
+      "document_id": "WP-BN-04a328127ef1",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Indian river description is unrelated to Bangladesh fisheries. Fish references do not establish Bangladesh fish-culture relevance.",
+      "evidence_text": "চৈতা নদী ইছামতি নদী থেকে উৎপন্ন হয়ে গাইঘাটায় যমুনা নদীতে মিলিত হয়ছে।",
+      "issues": [
+        "foreign_location",
+        "original_topic_mismatch"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-071bda262791",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T03",
+      "proposed_subtopic": "Rivers & river systems",
+      "mapping_rationale": "Bangladesh river is relevant to geography; retained introduction does not establish fisheries.",
+      "evidence_text": "ডলু নদী বা টংকাবতী নদী বাংলাদেশের পূর্ব-পাহাড়ি অঞ্চলের বান্দরবান ও চট্টগ্রাম জেলার একটি নদী।",
+      "issues": [
+        "remapped_from_fisheries"
+      ],
+      "optional_question": "ডলু নদী বা টংকাবতী নদী বাংলাদেশের কোন কোন জেলায় অবস্থিত?",
+      "optional_answer": "ডলু নদী বা টংকাবতী নদী বাংলাদেশের পূর্ব-পাহাড়ি অঞ্চলের বান্দরবান ও চট্টগ্রাম জেলার একটি নদী।"
+    },
+    {
+      "document_id": "WP-BN-43f5e54b1103",
+      "relevance_status": "UNCERTAIN",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Religious text is unrelated to livestock; taxonomy offers Islam in Bangladesh but excerpt does not establish that regional connection.",
+      "evidence_text": "সূরা বাকারা, কুরআনের সবচেয়ে দীর্ঘতম সূরা, আয়াত সংখ্যা ২৮৬, মাসহাফে এটি সূরা ফাতিহার পর দ্বিতীয় ক্রমে অবস্থান করছে।",
+      "issues": [
+        "original_topic_mismatch",
+        "no_supported_regional_subtopic",
+        "religion_requires_source_review"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-455ec7baaa50",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Pakistani temple and associated legends do not establish Bangladesh livestock or another necessary Bangladesh topic.",
+      "evidence_text": "উমারকোট শিব মন্দির (উর্দু: شِو مندِر‎‎) বা অমরকোট শিব মন্দির হল একটি হিন্দু মন্দির যা পাকিস্তানের সিন্ধু প্রদেশের রানা জাগীর গোথের কাছে উমরকোট জেলায় অবস্থিত।",
+      "issues": [
+        "foreign_location",
+        "original_topic_mismatch"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-08ed143422d9",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T18",
+      "proposed_subtopic": "Food safety",
+      "mapping_rationale": "Definition directly supports food-safety branch; only a definition QA is proposed, with no treatment advice.",
+      "evidence_text": "নিরাপদ খাদ্য নিশ্চিতকরণ বা খাদ্য সুরক্ষা (ইংরেজি: Food safety) বলতে খাদ্যবাহিত অসুস্থতা প্রতিরোধ করার উদ্দেশ্যে খাদ্য ব্যবহার, প্রস্তুতকরণ, প্রক্রিয়াজাতকরণ ও সংরক্ষণের বৈজ্ঞানিক পদ্ধতি বা বিদ্যাকে বোঝায়।",
+      "issues": [
+        "health_source_not_expert_verified"
+      ],
+      "optional_question": "খাদ্য সুরক্ষা বলতে কী বোঝায়?",
+      "optional_answer": "নিরাপদ খাদ্য নিশ্চিতকরণ বা খাদ্য সুরক্ষা (ইংরেজি: Food safety) বলতে খাদ্যবাহিত অসুস্থতা প্রতিরোধ করার উদ্দেশ্যে খাদ্য ব্যবহার, প্রস্তুতকরণ, প্রক্রিয়াজাতকরণ ও সংরক্ষণের বৈজ্ঞানিক পদ্ধতি বা বিদ্যাকে বোঝায়।"
+    },
+    {
+      "document_id": "WP-BN-0b4e66da48aa",
+      "relevance_status": "UNCERTAIN",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Food-science introduction and processing research are relevant broadly but no listed nutrition branch clearly matches the excerpt.",
+      "evidence_text": "খাদ্য বিজ্ঞান ফলিত বিজ্ঞানের একটি শাখা যা খাদ্য সম্পর্কিত বিষয়ে আলোচনা করে।",
+      "issues": [
+        "taxonomy_gap"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-07afff551812",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T47",
+      "proposed_subtopic": "Pharmaceuticals",
+      "mapping_rationale": "Bangladesh pharmaceutical market discussion belongs to pharmaceutical industry. Undated current statistics are not accepted as current facts; no QA proposed.",
+      "evidence_text": "বর্তমানে বাংলাদেশে ওষুধ শিল্পের অভ্যন্তরীণ বাজার প্রায় ১৩ হাজার কোটি টাকার উপরে এবং আন্তর্জাতিক বাজার ৬৫০ কোটি টাকারও বেশি।",
+      "issues": [
+        "remapped_from_health",
+        "undated_current_statistics",
+        "requires_dated_source"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0a0e9c21d643",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T48",
+      "proposed_subtopic": "Basic science",
+      "mapping_rationale": "General definition and list of health-science disciplines fit basic science more closely than disease/clinic branches.",
+      "evidence_text": "স্বাস্থ্য বিজ্ঞান -  মানুষের স্বাস্থ্যসেবার জন্য বিজ্ঞানের যে প্রায়োগিক দিক সরবরাহ করা হয় তাকে স্বাস্থ্য বিজ্ঞান বলে।",
+      "issues": [
+        "remapped_from_general_health",
+        "health_source_not_expert_verified"
+      ],
+      "optional_question": "স্বাস্থ্য বিজ্ঞান বলতে কী বোঝায়?",
+      "optional_answer": "স্বাস্থ্য বিজ্ঞান -  মানুষের স্বাস্থ্যসেবার জন্য বিজ্ঞানের যে প্রায়োগিক দিক সরবরাহ করা হয় তাকে স্বাস্থ্য বিজ্ঞান বলে।"
+    },
+    {
+      "document_id": "WP-BN-06a5901a2b1c",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T19",
+      "proposed_subtopic": "Hospitals & clinics",
+      "mapping_rationale": "Railway hospital network is a Bangladesh healthcare institution; remap from emergency services to hospitals.",
+      "evidence_text": "বাংলাদেশ রেলওয়ে হাসপাতাল হলো বাংলাদেশের রেলওয়ে  কর্তৃপক্ষের অধীনে পরিচালিত একটি বিস্তৃত স্বাস্থ্যসেবা নেটওয়ার্ক।",
+      "issues": [
+        "remapped_from_emergency_services",
+        "current_service_details_unverified"
+      ],
+      "optional_question": "বাংলাদেশ রেলওয়ে হাসপাতাল কোন কর্তৃপক্ষের অধীনে পরিচালিত হয়?",
+      "optional_answer": "বাংলাদেশ রেলওয়ে হাসপাতাল হলো বাংলাদেশের রেলওয়ে  কর্তৃপক্ষের অধীনে পরিচালিত একটি বিস্তৃত স্বাস্থ্যসেবা নেটওয়ার্ক।"
+    },
+    {
+      "document_id": "WP-BN-2791f2bdf32e",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T20",
+      "proposed_subtopic": "Emergency services (999, ambulance)",
+      "mapping_rationale": "Introductory definition describes out-of-hospital ambulance emergency care. No local emergency number or treatment instruction is inferred.",
+      "evidence_text": "ইমারজেন্সি মেডিকেল সার্ভিস(EMS)তথা জরুরি চিকিৎসাসেবা,যাকে অ্যাম্বুলেন্স বা ভ্রাম্যমাণ স্বাস্থ্যসেবা হিসেবেও অভিহিত করা হয়, হল ঐসব সেবা যেগুলো মূলত হাসপাতালের বাইরে অ্যাম্বুলেন্স বা অনুরূপ গাড়িতে জরুরি অবস্থায় তাৎক্ষণিক অসুস্থতা বা আঘাতের চিকিৎসায় দেয়া হয়।",
+      "issues": [
+        "health_source_not_expert_verified"
+      ],
+      "optional_question": "জরুরি চিকিৎসাসেবা বা EMS সাধারণত কোথায় দেওয়া হয়?",
+      "optional_answer": "ইমারজেন্সি মেডিকেল সার্ভিস(EMS)তথা জরুরি চিকিৎসাসেবা,যাকে অ্যাম্বুলেন্স বা ভ্রাম্যমাণ স্বাস্থ্যসেবা হিসেবেও অভিহিত করা হয়, হল ঐসব সেবা যেগুলো মূলত হাসপাতালের বাইরে অ্যাম্বুলেন্স বা অনুরূপ গাড়িতে জরুরি অবস্থায় তাৎক্ষণিক অসুস্থতা বা আঘাতের চিকিৎসায় দেয়া হয়।"
+    }
+  ],
+  "missing_topics": [],
+  "summary": "10 source excerpts reviewed: 6 relevant with explicit remapping, 2 rejected, 2 uncertain. Five evidence-extractive QA suggestions; no factual/license verification or production promotion."
+}

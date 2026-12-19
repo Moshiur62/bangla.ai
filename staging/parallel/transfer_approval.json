@@ -1,0 +1,41 @@
+{
+  "approved": true,
+  "jobs": [
+    "job01",
+    "job02",
+    "job03",
+    "job05",
+    "job06",
+    "job07",
+    "job09",
+    "job10"
+  ],
+  "destinations": {
+    "opencode": "configured Nvidia provider",
+    "cline": "configured Nvidia provider",
+    "kilo": "Kilo Gateway"
+  },
+  "payload": "public Bengali Wikipedia excerpts, taxonomy and source URLs; at most 10 documents per agent",
+  "source": "Explicit user reply in current conversation",
+  "recorded_at": "2026-12-17T17:34:57.165050+00:00",
+  "continuation_authorization": {
+    "source": "User said koren immediately after proposed next step: finish first 40 editorial gate and review six remaining jobs T21–T50 using the established agents/providers.",
+    "recorded_at": "2026-12-17T17:48:21.936480+00:00",
+    "scope": "Prepared public Wikipedia excerpts/taxonomy/URLs in remaining six jobs, same previously authorized providers; no new private data or destination."
+  },
+  "remaining_batch_explicit_approval": {
+    "source": "Explicit user selected: yes send remaining batch to same three providers",
+    "opencode": [
+      "job05",
+      "job09"
+    ],
+    "cline": [
+      "job06",
+      "job10"
+    ],
+    "kilo": [
+      "job07"
+    ],
+    "payload": "public Wikipedia excerpts, taxonomy and source URLs"
+  }
+}

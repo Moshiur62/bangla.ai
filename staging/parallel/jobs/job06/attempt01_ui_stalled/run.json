@@ -1,0 +1,7 @@
+{
+  "job_id": "job06",
+  "agent": "cline",
+  "status": "running",
+  "execution": "VS Code Cline UI; existing Nvidia model",
+  "scope": "read job06 input/prompt; write job06 response only"
+}

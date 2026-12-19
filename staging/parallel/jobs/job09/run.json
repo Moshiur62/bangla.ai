@@ -1,0 +1,11 @@
+{
+  "job_id": "job09",
+  "agent": "opencode",
+  "status": "needs_attention",
+  "started_at": "2026-12-17T19:57:58.421175+00:00",
+  "timeout_seconds": 900,
+  "pid": 35586,
+  "exit_code": 1,
+  "error": "Agent exited unsuccessfully; inspect local logs",
+  "finished_at": "2026-12-17T20:03:20.057918+00:00"
+}

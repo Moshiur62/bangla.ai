@@ -1,0 +1,4 @@
+# BanglaBot dataset pipeline dependencies
+# The ingestion pipeline (scripts/ingest.py) uses only the Python standard library.
+# No external packages required for Phase 1 collection.
+# Future NLP/validation steps may add: langdetect, polyglot, sklearn, etc.

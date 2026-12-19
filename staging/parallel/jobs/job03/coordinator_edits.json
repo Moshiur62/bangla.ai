@@ -1,0 +1,48 @@
+{
+  "editor": "codex",
+  "reviewer_type": "automated",
+  "original_response": "response.agent_original.json",
+  "changes": [
+    {
+      "document_id": "WP-BN-0ad481b1df7e",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; The first sentence explicitly describes internet delivery of banking services; maps to internet banking."
+    },
+    {
+      "document_id": "WP-BN-0e7c0c031bc0",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Bangladesh river systems are relevant under geography, regardless of the wrong original digital-payments label. Counts conflict in the excerpt, so no numerical QA is proposed."
+    },
+    {
+      "document_id": "WP-BN-1a20eb261a9c",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Full agency introduction and stated tax-evasion investigation role directly support income-tax administration."
+    },
+    {
+      "document_id": "WP-BN-2fb9b309d330",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Indian-state profile has no established Bangladesh tax/customs or necessary assistant-scope connection in the excerpt."
+    },
+    {
+      "document_id": "WP-BN-02edfae1cf69",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; The excerpt explicitly describes a Bangladesh public maritime university; remap from entrepreneurship. Rankings/current institutional claims remain unverified."
+    },
+    {
+      "document_id": "WP-BN-074440f89958",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Bangladesh college is relevant to higher education, but the excerpt does not establish a precise listed branch confidently. Do not equate every college with a university; current affiliation needs verification."
+    },
+    {
+      "document_id": "WP-BN-04624a8afc2e",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Generic online freelance marketplace is useful to the assistant and explicitly matches online marketplaces; foreign incorporation alone is not grounds for rejection."
+    },
+    {
+      "document_id": "WP-BN-10658cc88f6d",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Consumer-rights observance is broadly relevant, but the excerpt does not establish the narrower e-commerce consumer-rights branch."
+    },
+    {
+      "document_id": "WP-BN-16405692e6f5",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Agricultural research institute is broadly relevant, but a specific cultivation/irrigation/seeds/credit/machinery branch should not be inferred from its name alone."
+    },
+    {
+      "document_id": "WP-BN-1e2e36446f1f",
+      "reason": "Reviewed incomplete/null mapping and insufficient keyword-only evidence against full input; Agricultural award is relevant broadly but lacks a matching listed agriculture subtopic; do not invent a branch or default to crop cultivation."
+    }
+  ],
+  "metadata_correction": "missing_topics means no input documents, not no PASS mappings; all five topics have input documents"
+}

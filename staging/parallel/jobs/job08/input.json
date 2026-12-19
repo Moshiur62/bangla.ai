@@ -1,0 +1,907 @@
+{
+  "job_id": "job08",
+  "assigned_agent": "codex",
+  "topic_ids": [
+    "T36",
+    "T37",
+    "T38",
+    "T39",
+    "T40"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-0bc701a78920",
+      "original_topic_id": "T36",
+      "text": "প্রতিবন্ধী অধিকার আন্দোলন একটি বিশ্বব্যাপী সামাজিক আন্দোলন যা প্রতিবন্ধী সকল মানুষের জন্য সমান সুযোগ এবং সমান অধিকার নিশ্চিত করতে চায়।\n\nএটি প্রতিবন্ধী অ্যাক্টিভিস্টদের সংগঠনের সমন্বয়ে গঠিত, যারা প্রতিবন্ধী অ্যাডভোকেট নামেও পরিচিত, সারা বিশ্বে একই ধরনের লক্ষ্য এবং দাবি নিয়ে কাজ করে, যেমন: স্থাপত্য, পরিবহন এবং শারীরিক পরিবেশে অ্যাক্সেসযোগ্যতা এবং নিরাপত্তা; স্বাধীন জীবনযাপন, কর্মসংস্থানের সমতা, শিক্ষা এবং বাসস্থানে সমান সুযোগ; এবং বৈষম্য, অপব্যবহার, অবহেলা এবং অন্যান্য অধিকার লঙ্ঘন থেকে স্বাধীনতা। প্রতিবন্ধী কর্মীরা প্রাতিষ্ঠানিক, শারীরিক এবং সামাজিক বাধাগুলি ভাঙতে কাজ করছে যা প্রতিবন্ধী ব্যক্তিদের অন্যান্য নাগরিকদের মতো তাদের জীবনযাপন করতে বাধা দেয়।\nঅক্ষমতার অধিকারগুলি জটিল কারণ বিভিন্ন সামাজিক-রাজনৈতিক, সাংস্কৃতিক এবং আইনি প্রেক্ষাপটে একজন প্রতিবন্ধী ব্যক্তি তাদের অধিকার লঙ্ঘন করতে পারে এমন একাধিক উপায় রয়েছে। উদাহরণস্বরূপ, একটি সাধারণ বাধা যা প্রতিবন্ধী ব্যক্তিরা কর্মসংস্থানের সাথে মোকাবিলা করে।\n\n\nঅক্ষমতা বাধা\n\nঅক্ষমতার সামাজিক মডেল পরামর্শ দেয় যে অক্ষমতা একজন ব্যক্তির প্রতিবন্ধকতার পরিবর্তে সমাজের সংগঠিত হওয়ার কারণে ঘটে। এই মডেলটি পরামর্শ দেয় যে সমাজে বাধাগুলি সক্ষমতা দ্বারা তৈরি করা হয়। বাধাগুলো দূর করা হলে প্রতিবন্ধীরা সমাজে স্বাধীন ও সমান হতে পারে। \nতিনটি প্রধান ধরনের বাধা রয়েছে:\n\nমনোভাবগত বাধা: এমন ব্যক্তিদের দ্বারা তৈরি করা হয় যারা প্রতিবন্ধী ব্যক্তিদের সাথে কোনোভাবে মেলামেশা করার সময় শুধুমাত্র অক্ষমতা দেখে। এই মনোভাবগত বাধাগুলিকে ধমক, বৈষম্য এবং ভয়ের মাধ্যমে প্রত্যক্ষ করা যেতে পারে। এই বাধাগুলির মধ্যে রয়েছে প্রতিবন্ধী ব্যক্তিদের কম প্রত্যাশা। নিম্ন এবং মধ্যম আয়ের দেশগুলিতে প্রতিবন্ধী ব্যক্তিদের প্রতি মনোভাব আরও চরম হতে পারে।\nপরিবেশগত বাধা: দুর্গম পরিবেশ, প্রাকৃতিক বা নির্মিত, অন্তর্ভুক্তির প্রতিবন্ধকতা তৈরি করে অক্ষমতা তৈরি করে।\nপ্রাতিষ্ঠানিক বাধা: অনেক আইন, নীতি, অনুশীলন বা কৌশল অন্তর্ভুক্ত করে যা প্রতিবন্ধী ব্যক্তিদের প্রতি বৈষম্য করে। উদাহরণস্ব",
+      "original_metadata": {
+        "id": "WP-BN-0bc701a78920",
+        "topic_id": "T36",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80%20%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8",
+        "revision_or_version": "2026-11-25T18:22:08Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-25T18:22:08Z",
+        "retrieved_at": "2026-12-17T12:19:03.529375+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80%20%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8 (page_id=1453684)",
+        "evidence_text_or_permitted_reference": "প্রতিবন্ধী অধিকার আন্দোলন একটি বিশ্বব্যাপী সামাজিক আন্দোলন যা প্রতিবন্ধী সকল মানুষের জন্য সমান সুযোগ এবং সমান অধিকার নিশ্চিত করতে চায়।\n\nএটি প্রতিবন্ধী অ্যাক্টিভিস্টদের সংগঠনের সমন্বয়ে গঠিত, যারা প্রতিবন্ধী অ্যাডভোকেট নামেও পরিচিত, সারা বিশ্বে একই ধরনের লক্ষ্য এবং দাবি নিয়ে কাজ করে, যেমন: স্থাপত্য, পরিবহন এবং শারীরিক পরিবেশে অ্যাক্সেসযোগ্যতা এবং নিরাপত্তা; স্বাধীন জীবনযাপন, কর্মসংস্থানের সমতা, শিক্ষা এবং বাসস্থানে সমান সুযোগ; এবং বৈষম্য, অপব্যবহার, অবহেলা এবং অন্যান্য অধিকার লঙ্ঘন থেকে স্বাধীন...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "প্রতিবন্ধী অধিকার আন্দোলন",
+        "split": "unassigned",
+        "content_hash": "0bc701a7892033a60bfb0782f8a404f38ca83965102af288dc83b114ca217f93",
+        "validated_at": "2026-12-17T13:12:52.252272+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-21dc55a2809e",
+      "original_topic_id": "T36",
+      "text": "নিধি গোয়েল (জন্ম: ২১শে সেপ্টেম্বর ১৯৮৫) একজন ভারতীয় প্রতিবন্ধী এবং লিঙ্গ অধিকার কর্মী। তিনি জাতিসংঘের নারী নির্বাহী পরিচালকের উপদেষ্টা গোষ্ঠীতে নিযুক্ত হয়েছেন। গোয়েল মুম্বাই -এর বেসরকারি সংস্থা রাইজিং ফ্লেমের প্রতিষ্ঠাতা এবং নির্বাহী পরিচালক। তিনি প্রতিবন্ধী নারী ও মেয়েদের যৌনতা, লিঙ্গ, স্বাস্থ্য এবং অধিকার নিয়ে কাজ করেন। তিনি একজন প্রতিষ্ঠিত কৌতুক অভিনেত্রী।\n\n\nজীবনের প্রারম্ভিক সময়।\nনিধি গোয়েল   মুম্বাইতে জন্মগ্রহণ করেন। এবং সেখানেই বড় হয়ে ওঠেন। ১৫ বছর বয়সে, তিনি একটি দুরারোগ্য,  অবক্ষয়জনিত চোখের রোগে আক্রান্ত হন। ফলতঃ তিনি অন্ধ হয়ে যান। প্রথমে তিনি গণমাধ্যমে তাঁর কর্মজীবন শুরু করেছিলেন। তারপর তিনি প্রতিবন্ধী ব্যক্তিদের অধিকার-বিষয়ে কাজ করতে শুরু করেন। চোখের অসুস্থতা  ধরা পড়ার আগে, গোয়েল একজন প্রতিকৃতি চিত্রশিল্পী হতে চেয়েছিলেন এবং ৪ বছর বয়স থেকেই তিনি ছবি আঁকতেন। তার বড় দাদা দৃষ্টি প্রতিবন্ধী ছিলেন,  কিন্তু  সফলভাবেই  জীবনযাপন করতেন। বড় দাদা কে দেখে গোয়েলের সাহায্য করবার ইচ্ছা সৃষ্টি হয়েছিল। তিনি অন্যান্য প্রতিবন্ধী মহিলাদের সাহায্য করতে অনুপ্রাণিত হয়েছিলেন।\n\n\nসক্রিয়তা এবং প্রচারণা\n\n\nপ্রতিবন্ধী নারীদের যৌন ও প্রজনন অধিকার\nগোয়েল , প্রতিবন্ধী নারী ও মেয়েদের যৌনতা, যৌন ও প্রজনন সম্পর্কিত অধিকার নিয়ে প্রচার করেন। প্রতিবন্ধী মহিলারা হয় অতি-যৌন অথবা অযৌন এই ধারণাটিকে গোয়েল আপত্তি করতে চেয়েছিলেন। গোয়েল বলেছেন যে, যখন তিনি প্রাথমিকভাবে যৌনতা নিয়ে কাজ শুরু করেছিলেন, তখন তিনি    তীব্র প্রতিক্রিয়া ও তিক্ত পরিস্থিতির সম্মুখীন হয়েছিলেন। লোকেরা এই কাজের গুরুত্ব নিয়ে প্রশ্ন তুলেছিল এবং এটিকে \"ছদ্ম-সক্রিয়তাবাদ\" এবং \"অভিজাত\" বলে অভিহিত করেছিল।\nগোয়েল মুম্বাইতে নারীবাদী যৌনতা এবং অক্ষমতা বিষয়ক অনুষ্ঠানের পরিচালক ছিলেন। এই অনুষ্ঠানটি উপস্থাপনা করেছিল পয়েন্ট অফ্ ভিউ নামে একটি অলাভজনক সংস্থা। \"পয়েন্ট অফ ভিউ\"-এ, গোয়েল \"sexualityanddisability.org\" ওয়েবসাইটটির সহ-লেখক ছিলেন। এই ওয়েবসাইটটি প্রতিবন্ধী মেয়েশিশু এবং মহিলাদের জন্য প্রতিবন্ধকতা, লিঙ্গ, যৌ",
+      "original_metadata": {
+        "id": "WP-BN-21dc55a2809e",
+        "topic_id": "T36",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%A7%E0%A6%BF%20%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2",
+        "revision_or_version": "2025-12-15T07:16:00Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-12-15T07:16:00Z",
+        "retrieved_at": "2026-12-17T12:19:17.216155+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%A7%E0%A6%BF%20%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B2 (page_id=1522111)",
+        "evidence_text_or_permitted_reference": "নিধি গোয়েল (জন্ম: ২১শে সেপ্টেম্বর ১৯৮৫) একজন ভারতীয় প্রতিবন্ধী এবং লিঙ্গ অধিকার কর্মী। তিনি জাতিসংঘের নারী নির্বাহী পরিচালকের উপদেষ্টা গোষ্ঠীতে নিযুক্ত হয়েছেন। গোয়েল মুম্বাই -এর বেসরকারি সংস্থা রাইজিং ফ্লেমের প্রতিষ্ঠাতা এবং নির্বাহী পরিচালক। তিনি প্রতিবন্ধী নারী ও মেয়েদের যৌনতা, লিঙ্গ, স্বাস্থ্য এবং অধিকার নিয়ে কাজ করেন। তিনি একজন প্রতিষ্ঠিত কৌতুক অভিনেত্রী।\n\n\nজীবনের প্রারম্ভিক সময়।\nনিধি গোয়েল   মুম্বাইতে জন্মগ্রহণ করেন। এবং সেখানেই বড় হয়ে ওঠেন। ১৫ বছর বয়সে, তিনি একটি দুরারোগ্য,  অবক...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "নিধি গোয়েল",
+        "split": "unassigned",
+        "content_hash": "21dc55a2809e0dd8eac16f55c82765836847583414215dc0543da81b0809d1dc",
+        "validated_at": "2026-12-17T13:12:52.391543+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-04ae9d09bdcb",
+      "original_topic_id": "T37",
+      "text": "সুন্দরবন এক্সপ্রেস (ট্রেন নম্বর ৭২৫/৭২৬) খুলনা এবং ঢাকা শহরের মাঝে চলাচলকারী একটি আন্তঃনগর ট্রেন। বাংলাদেশের ইতিহাসে প্রথম যাত্রীবাহী বাণিজ্যিক ট্রেন হিসেবে স্বপ্নের পদ্মা সেতু পাড়ি দেওয়া দেশের অন্যতম জনপ্রিয় ট্রেনটি ২০০৩ সালের ১৭ আগস্ট থেকে ঢাকা-খুলনা রেলপথে যাত্রীসেবা দিয়ে আসছে।\n\n\nট্রেনের রুট\n২০০৩ সালের ১৭ আগস্ট ঢাকা-খুলনা রেলপথে যাত্রা শুরু করে সুন্দরবন এক্সপ্রেস। তখন থেকে যমুনা সেতু হয়ে চলাচল করতো ট্রেনটি। দীর্ঘ ২০ বছর ধরে যমুনা সেতু হয়ে চলাচল করা ট্রেনটি ৮ জেলার মানুষের জনপ্রিয়তা অর্জন করেছে। যমুনা সেতু হয়ে দীর্ঘ ২০ বছর চলার পর ২০২৩ সালের ১লা নভেম্বর থেকে ট্রেনটি পদ্মা সেতু হয়ে চলাচল শুরু করেছে। বর্তমানে নতুন রুটেও ট্রেনটির জনপ্রিয়তা কমেনি, বরং বেড়েছে।\nপরিসংখ্যান বলছে,\nযমুনা সেতু দিয়ে ট্রেনটির ঢাকা থেকে খুলনা যেতে প্রায় ৯ ঘন্টা লাগতো, যেখানে পদ্মা সেতু দিয়ে ট্রেনটি সাড়ে ৭ ঘন্টায় ঢাকা থেকে খুলনা যেতে পারছে।\n\n\nট্রেনের নামকরণ\nবাংলাদেশের দক্ষিণ-পশ্চিমাঞ্চলে খুলনা, সাতক্ষীরা ও বাগেরহাট জেলায় অবস্থিত বিশ্বের বৃহত্তম ম্যানগ্রোভ বন \"সুন্দরবন\" এর নামানুসারে ট্রেনটির নামকরণ করা হয় সুুুন্দরবন এক্সপ্রেস।\n\n\nসময়সূচী\n(বাংলাদেশ রেলওয়ের সময়সূচী পরিবর্তনশীল। বাংলাদেশ রেলওয়ের অফিসিয়াল ওয়েবসাইটে  ওয়েব্যাক মেশিনে আর্কাইভকৃত ১৫ এপ্রিল ২০২০ তারিখে গিয়ে সর্বশেষ সময়সূচী যাচাই করার জন্য অনুরোধ করা হলো।)\n\n\nঢাকা টু খুলনা:\nসুন্দরবন এক্সপ্রেস ঢাকা কমলাপুর রেলওয়ে স্টেশনের শহরতলী প্লাটফর্ম থেকে প্রতিদিন সকাল ৮টায়  যাত্রা শুরু করে এবং খুলনায় পৌঁছায় দুপুর ৩টা ৪০ মিনিটে।\n\n\nখুলনা টু ঢাকা:\nঅপরদিকে, খুলনা থেকে প্রতিদিন রাত ৯টা ৪৫ মিনিটে যাত্রা শুরু করে, এবং ঢাকায় পৌঁছায় ভোর ৫টা ১০ মিনিটে। \nনিম্নে পদ্মা সেতু  রুটে চলাচল করার ক্ষেত্রে সময়সূচি কিছুটা পরিবর্তন করা হয়েছে।\n\n\nযাত্রাবিরতি\n৭২৫/৭২৬ নং সুন্দরবন এক্সপ্রেস ট্রেনটি ১ নভেম্বর ২০২৩ইং থেকে পদ্মা সেতু হয়ে চলাচল করে। আগে এই ট্রেনটি ঢাকা বিমানবন্দর - জয়দেবপুর জংশন - যমুনা সেতু - ঈশ্বরদী জংশন হয়ে  চলাচল করতো।\nবর্তমান র",
+      "original_metadata": {
+        "id": "WP-BN-04ae9d09bdcb",
+        "topic_id": "T37",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%20%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8",
+        "revision_or_version": "2026-09-03T15:27:57Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-09-03T15:27:57Z",
+        "retrieved_at": "2026-12-17T00:57:17.823850+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%20%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8 (page_id=719899)",
+        "evidence_text_or_permitted_reference": "সুন্দরবন এক্সপ্রেস (ট্রেন নম্বর ৭২৫/৭২৬) খুলনা এবং ঢাকা শহরের মাঝে চলাচলকারী একটি আন্তঃনগর ট্রেন। বাংলাদেশের ইতিহাসে প্রথম যাত্রীবাহী বাণিজ্যিক ট্রেন হিসেবে স্বপ্নের পদ্মা সেতু পাড়ি দেওয়া দেশের অন্যতম জনপ্রিয় ট্রেনটি ২০০৩ সালের ১৭ আগস্ট থেকে ঢাকা-খুলনা রেলপথে যাত্রীসেবা দিয়ে আসছে।\n\n\nট্রেনের রুট\n২০০৩ সালের ১৭ আগস্ট ঢাকা-খুলনা রেলপথে যাত্রা শুরু করে সুন্দরবন এক্সপ্রেস। তখন থেকে যমুনা সেতু হয়ে চলাচল করতো ট্রেনটি। দীর্ঘ ২০ বছর ধরে যমুনা সেতু হয়ে চলাচল করা ট্রেনটি ৮ জেলার মানুষের জনপ্রিয়তা অর্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "সুন্দরবন এক্সপ্রেস",
+        "split": "unassigned",
+        "content_hash": "04ae9d09bdcb54c7ca96fab2e71aba0dac1ac34cadbe81f2cc75a9623586e398",
+        "validated_at": "2026-12-17T13:12:52.227337+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-210c747698b4",
+      "original_topic_id": "T37",
+      "text": "সুন্দরবন বায়োস্ফিয়ার রিজার্ভ বা সুন্দরবন জীবমণ্ডল সংরক্ষণ হল ভারতের পশ্চিমবঙ্গ রাজ্যের একটি বায়োস্ফিয়ার রিজার্ভ, যা ইউনেস্কোর ম্যান অ্যান্ড দ্য বায়োস্ফিয়ার (এমএবি) কর্মসূচির তালিকার অন্তর্ভুক্ত রয়েছে। এটি ভারতের ১৮টি বায়োস্ফিয়ার রিজার্ভের মধ্যে একটি এবং আয়তনের দিক থেকে তৃতীয় বৃহত্তম। বায়োস্ফিয়ার রিজার্ভটি ১৯৮৯ খ্রিস্টাব্দে পশ্চিমবঙ্গের দক্ষিণ চব্বিশ পরগনা ও উত্তর চব্বিশ পরগনা জেলা জুড়ে বিস্তৃত সুন্দরবন এলাকা নিয়ে গঠন করা হয়।\nসুন্দরবন জীবমণ্ডল সংরক্ষণ তথা ভারতীয় সুন্দরবন এলাকার আয়তন ৯,৬৩০ বর্গকিলোমিটার (৩,৭২০ বর্গমাইল)। জীবমণ্ডল সংরক্ষণের অন্তর্গত সংরক্ষিত বনের পরিমাণ প্রায় ৪২৬০ বর্গ কিমি, যার মধ্যে ৫৫ শতাংশ ভূমি গাছপালা আচ্ছাদনের অধীনে এবং বাকি ৪৫ শতাংশ জলাশয়/আন্তঃ জোয়ার অঞ্চলের অধীনে রয়েছে। সংরক্ষিত বনাঞ্চলের প্রায় ৪০% বনাঞ্চলকে সংরক্ষিত এলাকার আওতায় আনা হয়েছে। জীবমণ্ডল সংরক্ষণের অন্তর্গত সংরক্ষিত এলাকাগুলি হল সুন্দরবন জাতীয় উদ্যান, সজনেখালি বন্যপ্রাণী অভয়ারণ্য, লোথিয়ান দ্বীপ বন্যপ্রাণী অভয়ারণ্য ও হ্যালিডে দ্বীপ বন্যপ্রাণী অভয়ারণ্য। সুন্দরবন বায়োস্ফিয়ার রিজার্ভ এলাকার মধ্যে সুন্দরবন টাইগার রিজার্ভ রয়েছে, যা মোট ২৫৫৮ বর্গ কিমি সংরক্ষিত বনাঞ্চল নিয়ে গঠিত।\n\n\nভূগোল\nসুন্দরবন জীবমণ্ডল সংরক্ষণ দক্ষিণ-পূর্ব পশ্চিমবঙ্গের দক্ষিণ চব্বিশ পরগনা ও উত্তর চব্বিশ পরগনা জেলায় ৯,৬৩০ বর্গকিলোমিটার (৩,৭২০ বর্গমাইল) এলাকা নিয়ে গঠিত, সেইসাথে ১০০টির বেশি ছোট বড় দ্বীপ রয়েছে। উত্তরে হাড়োয়া ও হাসনাবাদ ব্লক থেকে দক্ষিণে বঙ্গোপসাগর পর্যন্ত বিস্তৃত। জীবমণ্ডল সংরক্ষণের মধ্য দিয়ে অসংখ্য প্রশস্ত নদী রয়েছে, যেগুলি মূলত উত্তর থেকে দক্ষিণ দিকে প্রবাহিত হয়; সাগরের জল নদী খাদের মাধ্যমে জীবমণ্ডল সংরক্ষণের অভ্যন্তরে প্রবাহিত হয়। পূর্ব সীমানা হল হারিভাঙ্গা ও রায়মঙ্গল নদী। জীবমণ্ডল সংরক্ষণটির উত্তরভাগে জলাভূমি পরিলক্ষিত হয়, যেগুলি মূলত মিষ্টি জলে পরিপূর্ণ। পশ্চিমের সীমানা হুগলী নদী খাদ দ্বারা নির্ধারিত করা হয়।\n\n\nইতিহাস\n\n\nমানব ইতিহাস\nসুন্দরবন অঞ্চলে মৌর্য ও কুশান য",
+      "original_metadata": {
+        "id": "WP-BN-210c747698b4",
+        "topic_id": "T37",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%20%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%AE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A6%B2%20%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3",
+        "revision_or_version": "2026-11-21T09:51:11Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-21T09:51:11Z",
+        "retrieved_at": "2026-12-17T00:57:09.749322+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8%20%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%AE%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A6%B2%20%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3 (page_id=528415)",
+        "evidence_text_or_permitted_reference": "সুন্দরবন বায়োস্ফিয়ার রিজার্ভ বা সুন্দরবন জীবমণ্ডল সংরক্ষণ হল ভারতের পশ্চিমবঙ্গ রাজ্যের একটি বায়োস্ফিয়ার রিজার্ভ, যা ইউনেস্কোর ম্যান অ্যান্ড দ্য বায়োস্ফিয়ার (এমএবি) কর্মসূচির তালিকার অন্তর্ভুক্ত রয়েছে। এটি ভারতের ১৮টি বায়োস্ফিয়ার রিজার্ভের মধ্যে একটি এবং আয়তনের দিক থেকে তৃতীয় বৃহত্তম। বায়োস্ফিয়ার রিজার্ভটি ১৯৮৯ খ্রিস্টাব্দে পশ্চিমবঙ্গের দক্ষিণ চব্বিশ পরগনা ও উত্তর চব্বিশ পরগনা জেলা জুড়ে বিস্তৃত সুন্দরবন এলাকা নিয়ে গঠন করা হয়।\nসুন্দরবন জীবমণ্ডল সংরক্ষণ তথা ভারতীয় সুন্দরবন এলাকার আ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "সুন্দরবন জীবমণ্ডল সংরক্ষণ",
+        "split": "unassigned",
+        "content_hash": "210c747698b43ef9734be82afd6d67b94de4515b8e327effbfb4e6a2a3b0fae2",
+        "validated_at": "2026-12-17T13:12:52.385636+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-01a0f5d9494c",
+      "original_topic_id": "T38",
+      "text": "ওসমানী আন্তর্জাতিক বিমানবন্দর (আইএটিএ: ZYL, আইসিএও: VGSY) বাংলাদেশের একটি অন্যতম প্রধান এবং তৃতীয় বৃহত্তম আন্তর্জাতিক বিমানবন্দর। এটি দেশের উত্তর-পূর্ব কোণের বিভাগীয় শহর সিলেটে অবস্থিত। এটি মূল সিলেট শহর হতে উত্তর-পূর্ব দিকে ৫ মাইল (৮ কি.মি.) দূরে বড়শাল এলাকায় অবস্থিত। বিমানবন্দরটি বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ দ্বারা পরিচালিত হয় ও বাংলাদেশের জাতীয় এয়ারলাইন বিমান বাংলাদেশ এয়ারলাইন্স-এর জন্যও ব্যবহৃত হয়। বেসরকারি বিমান সংস্থা নভোএয়ার, এয়ার অ্যাস্ট্রা এবং ইউএস-বাংলা এয়ারলাইন্স সিলেট থেকে ঢাকায় অভ্যন্তরীণ ফ্লাইট পরিচালনা করে। বিমানবন্দর ব্যবহার করা যাত্রীদের অধিকাংশই প্রবাসী বাংলাদেশী এবং যুক্তরাজ্য বসবাস করা সিলেট বিভাগ-এর লোকজনের বংশধর।\n\n\nইতিহাস\n\nওসমানী আন্তর্জাতিক বিমানবন্দর বাংলাদেশের তৃতীয় বৃহত্তম ও বাংলাদেশের তিনটি আন্তর্জাতিক বিমানবন্দরের একটি। ২০০২ সালে  আন্তর্জাতিক বিমানবন্দর হিসাবে উদ্বোধনের পর এটি ১৯৭১ সালের স্বাধীনতা যুদ্ধের মহানায়ক জেনারেল ওসমানীর নামানুসারে নামকরণ করা হয়। তারপূর্বে এটির নাম ছিল সিলেট বিমানবন্দর। ওসমানী আন্তর্জাতিক বিমানবন্দর থেকে লন্ডন যুক্তরাজ্য ও দুবাইসহ বিভিন্ন দেশের সাথে সরাসরি বিমান চলাচল করে। তাছাড়াও দেশের অভ্যন্তরে ঢাকা - সিলেট, সিলেট-চট্টগ্রাম ইত্যাদি রুটেও বিমান চলাচল করে থাকে। খুব সাম্প্রতিক সিলেট- শিলচর ও সিলেট- কক্সবাজার রুটেও বিমান চলাচলের কথা রয়েছে।\n\n\nবিমান এবং গন্তব্যস্থল\nবিমান বাংলাদেশ এয়ারলাইন্স আবুধাবি, দোহা, দুবাই, লন্ডনের হিথ্রো ও জেদ্দা থেকে সিলেটে নিয়মিত ফ্লাইট পরিচালনা করে। এছাড়া অন্যান্য বেসরকারি বিমান সংস্থা অভ্যন্তরীণ ফ্লাইট পরিচালনা করে।\n\n\nকার্গো\n\n\nঘটনা-দুর্ঘটনা\n২২ ডিসেম্বর ১৯৯৭, একটি ফকার এফ২৮-৪০০০ মডেলের বিমান নিয়ে বিমান বাংলাদেশ এয়ারলাইন্সের ফ্লাইট বিজি-৬০৯ ৮৫ জন যাত্রী ও ৪ জন ক্রু নিয়ে ঢাকা থেকে সিলেট যাচ্ছিল। যা অবতরণ করার সময় ঘন কুয়াশার কারণে রানওয়ে পাদদেশ থেকে ৫.৬ কিলোমিটার দূরে একটি ধানক্ষেতে বিধ্বস্ত হয়। এতে ১৭ জন যাত্রী আহত হয়।\n৮ অক্টোবর ২০০৪, একটি ফকার এফ২৮-৪০০০ মডেল",
+      "original_metadata": {
+        "id": "WP-BN-01a0f5d9494c",
+        "topic_id": "T38",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95%20%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
+        "revision_or_version": "2026-10-21T17:24:27Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-10-21T17:24:27Z",
+        "retrieved_at": "2026-12-17T12:22:32.435604+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%93%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95%20%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0 (page_id=289825)",
+        "evidence_text_or_permitted_reference": "ওসমানী আন্তর্জাতিক বিমানবন্দর (আইএটিএ: ZYL, আইসিএও: VGSY) বাংলাদেশের একটি অন্যতম প্রধান এবং তৃতীয় বৃহত্তম আন্তর্জাতিক বিমানবন্দর। এটি দেশের উত্তর-পূর্ব কোণের বিভাগীয় শহর সিলেটে অবস্থিত। এটি মূল সিলেট শহর হতে উত্তর-পূর্ব দিকে ৫ মাইল (৮ কি.মি.) দূরে বড়শাল এলাকায় অবস্থিত। বিমানবন্দরটি বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ দ্বারা পরিচালিত হয় ও বাংলাদেশের জাতীয় এয়ারলাইন বিমান বাংলাদেশ এয়ারলাইন্স-এর জন্যও ব্যবহৃত হয়। বেসরকারি বিমান সংস্থা নভোএয়ার, এয়ার অ্যাস্ট্রা এবং ইউএস-বাংলা এয়ারলাইন্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ওসমানী আন্তর্জাতিক বিমানবন্দর",
+        "split": "unassigned",
+        "content_hash": "01a0f5d9494ccafbdc12e70d754513f8144087de6252ec4643da9ce48818e360",
+        "validated_at": "2026-12-17T13:12:52.211607+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-01fef3f0cd02",
+      "original_topic_id": "T38",
+      "text": "কুয়াংচৌ শহরের এর পরিবহন ব্যবস্থা বিশ্বের উন্নতমানের পরিবহন ব্যবস্থা যুক্ত শহর গুলির মধ্যে একটি। এই শহরের সড়ক ও মহাসড়ক, মেট্রো রেল বা সাবওয়ে জালের মত ছড়িয়ে রয়েছে শহর জুড়ে। শহরটিতে উড়ালপুল যান চলাচল দ্রুত করেছে।\n\n\nসড়ক পরিবহন\nশহরটিতে সড়ক পথের সুষ্ঠ ব্যবস্থা রয়েছে। শহরটিতে যান চলাচলের গতি বাড়ানোর জন্য বেশির ভাগ সড়ক গুলিকে দ্বি-মুখী যান চলাচলের উপযুক্ত করে তোলা হয়েছে। শহরটির সঙ্গে পার্শ্ববর্তী বা শহরের উপকন্ঠের সঙ্গে যোগাযোগের জন্য রয়েছে এক্সপ্রেসওয়ে রয়েছে। শহরটি জাতীয় সড়ক দ্বারা কুনমিং, বেইজিং, সাংহাই, সিনজিং প্রভৃতি শহরের সঙ্গে যুক্ত।\n\n\nবাস\nশহরটিতে দ্রতগতির বাস বা বাস র্যাপিট ট্রান্সপোট সিস্টেম রয়েছে। এই ব্যবস্থাটি দেশের মধ্যে দ্বিতীয় বৃহত্তম।\n\n\nরেল পরিবহন\nকুয়াংচৌ শহরটি রেলপথের দ্বারা বিভিন্ন শহরের সঙ্গে যুক্ত। এই শহর থেকে কুয়াংচৌ-বেজিং রেলপথ, কুয়াংচৌ-কুনমিং রেলপথ, কুয়াংচৌ-সিনজিং রেলপথ দ্বারা দেশের বড় শহর গুলির সঙ্গে যুক্ত]]। এছাড়া এই শহর থেকে য়ুনহাই-কুয়াংচৌ উচ্চগতির রেলপথ রয়েছে।\n\n\nউচ্চগতির রেল\nচীন দেশে দুরুত্ব পূর্ন শহর গুলির মধ্যে উচ্চগতির রেলপথ গড়ার প্রকল্প নেওয়া হয়েছে। এই প্রকল্পে কুয়াংচৌ শহরের সঙ্গে যুনহাই শহর হয়ে বেইজিং পর্যন্ত রেলপথ গড়া হবে।\n\n\nসাবওয়ে\nগুয়ানজু শহরটিতে একটি মেট্রো রেল ব্যবস্থা চালু আছে। এটি কুয়াংচৌ মেট্রো নামে পরিচিত। এটি দেশের চতুর্থ মেট্যো ব্যবস্তা। শহরটিতে মোট ২৬৬ কিলোমিটার মেট্রো রেলপথ রয়েছে। ২০২০ সালের মধ্যে ৫০০ কিলোমিটার মেট্রো রেলপথ নির্মাণের প্রকল্প নেওয়া হয়েছে।\n\n\nবিমান পরিবহন\nকুয়াংচৌ শহরের বিমান পরিবহনের জন্য একটি আন্তর্ছাতিক বিমান রয়েছে। এই আন্তর্জাতিক বিমানবন্দরটি বাইয়ুন আন্তর্জাতিক বিমানবন্দর নামে পরিচিত। বিমানবন্দরটি ২০০৪ সালে চালু হয়। এর আগের পুরানো বাইয়ুন আন্তর্জাতিক বিমানবন্দরটি কুয়াংচৌ শহরের কেন্দ্র স্থলের কাছে অবস্থিত। বর্তমানে বিমানবন্দরের দ্বিতীয়  প্রান্তিক বা টার্মিনাল এর নির্মাণ চলছে।\n\n\nজলপথ ও বন্দর\nএই শহরের মধ্য দিয়ে বয়ে গেছে পার্ল নদী। এই নদীকে কেন্দ্র করে গড়ে উঠেছে জলপথে যাত্",
+      "original_metadata": {
+        "id": "WP-BN-01fef3f0cd02",
+        "topic_id": "T38",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%82%E0%A6%9A%E0%A7%8C%20%E0%A6%B6%E0%A6%B9%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE",
+        "revision_or_version": "2022-07-10T17:07:35Z",
+        "source_published_at": null,
+        "source_updated_at": "2022-07-10T17:07:35Z",
+        "retrieved_at": "2026-12-17T12:21:27.878778+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%82%E0%A6%9A%E0%A7%8C%20%E0%A6%B6%E0%A6%B9%E0%A6%B0%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B9%E0%A6%A8%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE (page_id=527851)",
+        "evidence_text_or_permitted_reference": "কুয়াংচৌ শহরের এর পরিবহন ব্যবস্থা বিশ্বের উন্নতমানের পরিবহন ব্যবস্থা যুক্ত শহর গুলির মধ্যে একটি। এই শহরের সড়ক ও মহাসড়ক, মেট্রো রেল বা সাবওয়ে জালের মত ছড়িয়ে রয়েছে শহর জুড়ে। শহরটিতে উড়ালপুল যান চলাচল দ্রুত করেছে।\n\n\nসড়ক পরিবহন\nশহরটিতে সড়ক পথের সুষ্ঠ ব্যবস্থা রয়েছে। শহরটিতে যান চলাচলের গতি বাড়ানোর জন্য বেশির ভাগ সড়ক গুলিকে দ্বি-মুখী যান চলাচলের উপযুক্ত করে তোলা হয়েছে। শহরটির সঙ্গে পার্শ্ববর্তী বা শহরের উপকন্ঠের সঙ্গে যোগাযোগের জন্য রয়েছে এক্সপ্রেসওয়ে রয়েছে। শহরটি জাতীয় সড়ক দ্বারা ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "কুয়াংচৌ শহরের পরিবহন ব্যবস্থা",
+        "split": "unassigned",
+        "content_hash": "01fef3f0cd02f812356fdda910381e92f33894e1c36184b7c8e3c363fa88889b",
+        "validated_at": "2026-12-17T13:12:52.212370+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0842a6c0ffc8",
+      "original_topic_id": "T39",
+      "text": "ইসলামী অর্থনীতির আধুনিক রূপায়ণ আবুল ফাতাহ মুহাম্মদ ইয়াহইয়ার রচিত ইসলামি অর্থনীতি বিষয়ক একটি বই। তিনি ২০০১ সালে বইটি রচনা করেন। তখন থেকে এটি বেফাকুল মাদারিসিল আরাবিয়া বাংলাদেশের স্নাতক শ্রেণির পাঠ্যবই হিসেবে অন্তর্ভুক্ত রয়েছে।\n\n\nবিষয়বস্তু\nএই বইটির আলোচ্য বিষয়সমূহ ১৩টি অধ্যায়ে ভাগ করা হয়েছে। অধ্যায় ভিত্তিক আলোচ্য বিষয়সমূহ:\n\n\nপ্রথম অধ্যায়\nঅর্থনীতির সংজ্ঞা: অর্থনীতির আভিধানিক ও পারিভাষিক সংজ্ঞা, অর্থনীতির আলোচ্য বিষয়, অর্থনীতির উদ্দেশ্য, অর্থনীতি পাঠের প্রয়োজনীয়তা/অর্থনীতির গুরুত্ব, যেসব মৌলিক সমস্যার কারণে মানুষের অর্থনীতি জানা প্রয়োজন, অর্থনীতির ক্রমবিকাশের ইতিহাস, বর্তমান পৃথিবীতে প্রচলিত অর্থনৈতিক মতবাদসমূহ, মতবাদ সমূহের সার কথা, পুঁজিবাদ সম্পর্কে পর্যালোচনা, সমাজতান্ত্রিক অর্থব্যবস্থা সম্পর্কে পর্যালোচনা, একটি সুষ্ঠু অর্থনীতির জন্য অপরিহার্য বিষয়।\n\n\nদ্বিতীয় অধ্যায়\nসম্পদ ও তার প্রকারভেদ: সম্পদের আভিধানিক ও পারিভাষিক সংজ্ঞা, সম্পদের বৈশিষ্ট্য, সম্পদের প্রকারভেদ, প্রাকৃতিক সম্পদের বিভাজন, সকল সম্পদই মানুষের কল্যাণে মহান আল্লাহ তাআলার অফুরন্ত দান।\n\n\nতৃতীয় অধ্যায়\nধন-সম্পদের ব্যাপারে ইসলামী অর্থনীতির কতিপয় বুনিয়াদী দৃষ্টিভঙ্গি: অর্থসম্পদ সম্পর্কে দৃষ্টিভঙ্গির পরিশুদ্ধিকরণ, দৃষ্টিভঙ্গিসমূহের সুফল, জীবনোপকরণে সকল মানুষের সমতার নীতি, জীবনোপকরণে মর্যাদাগত পার্থক্য, সম্পদ উপার্জন ও ব্যয়ের ক্ষেত্রে হালাল-হারামের সীমা মেনে চলা, অর্থ সম্পদ কুক্ষিগত করে না রাখার নীতি, মূলধন ও শ্রমে ভারসাম্য বজায় রাখার নীতি শ্রমিকের মর্যাদা ও অধিকার সম্পর্কে ইসলামের দৃষ্টিভঙ্গি, ক্ষতিকর অর্থব্যবস্থার প্রতিরোধ।\n\n\nচতুর্থ অধ্যায়\nসম্পদের মালিকানা ও তার প্রকারভেদ: মালিকানা শব্দের আভিধানিক ও পারিভাষিক সংজ্ঞা, মালিকানার প্রকারভেদ, সার্বজনীন বা আন্তর্জাতিক মালিকানা, রাষ্ট্রীয় মালিকানা, ব্যক্তি মালিকানা, ব্যক্তি মালিকানার উপর সরকারী হস্তক্ষেপ ও মালিকানা সীমিতকরণের অধিকার, ইসলামী রাষ্ট্রে ব্যক্তি মালিকানার উপর হস্তক্ষেপ বা তার সীমিতকরণ কখন বৈধ হবে?\n\n\nপঞ্চম অধ্যায়\nকতিপয় অর্থনৈতিক পর",
+      "original_metadata": {
+        "id": "WP-BN-0842a6c0ffc8",
+        "topic_id": "T39",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%B0%20%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95%20%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A3",
+        "revision_or_version": "2026-08-20T15:23:40Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-20T15:23:40Z",
+        "retrieved_at": "2026-12-17T12:24:14.265851+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%B0%20%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95%20%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A3 (page_id=1113423)",
+        "evidence_text_or_permitted_reference": "ইসলামী অর্থনীতির আধুনিক রূপায়ণ আবুল ফাতাহ মুহাম্মদ ইয়াহইয়ার রচিত ইসলামি অর্থনীতি বিষয়ক একটি বই। তিনি ২০০১ সালে বইটি রচনা করেন। তখন থেকে এটি বেফাকুল মাদারিসিল আরাবিয়া বাংলাদেশের স্নাতক শ্রেণির পাঠ্যবই হিসেবে অন্তর্ভুক্ত রয়েছে।\n\n\nবিষয়বস্তু\nএই বইটির আলোচ্য বিষয়সমূহ ১৩টি অধ্যায়ে ভাগ করা হয়েছে। অধ্যায় ভিত্তিক আলোচ্য বিষয়সমূহ:\n\n\nপ্রথম অধ্যায়\nঅর্থনীতির সংজ্ঞা: অর্থনীতির আভিধানিক ও পারিভাষিক সংজ্ঞা, অর্থনীতির আলোচ্য বিষয়, অর্থনীতির উদ্দেশ্য, অর্থনীতি পাঠের প্রয়োজনীয়তা/অর্থনীতির গুরুত্ব, ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ইসলামী অর্থনীতির আধুনিক রূপায়ণ",
+        "split": "unassigned",
+        "content_hash": "0842a6c0ffc886ad76529a2024c670b20587c86c14128d725c288f2aaef0cb45",
+        "validated_at": "2026-12-17T13:12:52.238732+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0a73209fabde",
+      "original_topic_id": "T39",
+      "text": "বি এস জরিপ (BS জরিপ) বাংলাদেশের একটি আধুনিক ভূমি জরিপ পদ্ধতি, যার পূর্ণরূপ হলো বাংলাদেশ সার্ভে। এটি ভূমি মালিকানা ও দখল নির্ধারণে ব্যবহৃত হয় এবং দেশের ভূমি ব্যবস্থাপনা উন্নয়নের অংশ হিসেবে পরিচালিত হচ্ছে। বর্তমান জরিপটি অনেকাংশে ডিজিটাল ও প্রযুক্তিনির্ভর হওয়ায় একে স্মার্ট ভূমি সেবার আওতাধীন একটি আধুনিক উদ্যোগ হিসেবে বিবেচনা করা হয়।\n\n\nইতিহাস\nবিএস জরিপের সূচনা ঘটে ১৯৫০ সালের জমিদারি অধিগ্রহণ ও প্রজাস্বত্ব আইন অনুযায়ী। এটি ছিল আগের আর এস জরিপ এবং  এস এ জরিপের পরবর্তী সংশোধনী জরিপ, যা ভূমি মালিকানা ও দখলের রেকর্ড সংশোধনের উদ্দেশ্যে পরিচালিত হয়েছিল।\n১৯৯৮ সালে বাংলাদেশ সরকার ভূমি ব্যবস্থাপনায় আধুনিকায়নের লক্ষ্যে একটি নতুন জরিপ কার্যক্রম শুরু করে, যেটিকে বি আর এস খতিয়ান বা সিটি জরিপ নামে অভিহিত করা হয়। এটি এখন দেশের প্রায় সব স্থানে পর্যায়ক্রমে। শেষ হয়েছে।\nবিশেষভাবে, রাজধানী ঢাকা মহানগরীতে বি আর এস জরিপকে সিটি জরিপ নামে অভিহিত করা হয়, যা ঢাকা মহানগর জরিপ নামেও পরিচিত।\nতবে এই জরিপ দেশের সব জেলা ও উপজেলায় সম্পূর্ণভাবে পরিচালিত হয়নি। এটি রাজধানী ঢাকাসহ দেশের কিছু নির্দিষ্ট এলাকায় বাস্তবায়িত হয়েছে।\n\n\nআরও দেখুন\nআর এস জরিপ\nএস.এ জরিপ\nসি.এস. জরিপ\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-0a73209fabde",
+        "topic_id": "T39",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%20%E0%A6%8F%E0%A6%B8%20%E0%A6%9C%E0%A6%B0%E0%A6%BF%E0%A6%AA",
+        "revision_or_version": "2026-05-30T19:43:30Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-05-30T19:43:30Z",
+        "retrieved_at": "2026-12-17T12:24:11.338899+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%20%E0%A6%8F%E0%A6%B8%20%E0%A6%9C%E0%A6%B0%E0%A6%BF%E0%A6%AA (page_id=1524137)",
+        "evidence_text_or_permitted_reference": "বি এস জরিপ (BS জরিপ) বাংলাদেশের একটি আধুনিক ভূমি জরিপ পদ্ধতি, যার পূর্ণরূপ হলো বাংলাদেশ সার্ভে। এটি ভূমি মালিকানা ও দখল নির্ধারণে ব্যবহৃত হয় এবং দেশের ভূমি ব্যবস্থাপনা উন্নয়নের অংশ হিসেবে পরিচালিত হচ্ছে। বর্তমান জরিপটি অনেকাংশে ডিজিটাল ও প্রযুক্তিনির্ভর হওয়ায় একে স্মার্ট ভূমি সেবার আওতাধীন একটি আধুনিক উদ্যোগ হিসেবে বিবেচনা করা হয়।\n\n\nইতিহাস\nবিএস জরিপের সূচনা ঘটে ১৯৫০ সালের জমিদারি অধিগ্রহণ ও প্রজাস্বত্ব আইন অনুযায়ী। এটি ছিল আগের আর এস জরিপ এবং  এস এ জরিপের পরবর্তী সংশোধনী জরিপ, যা ভূমি মালি...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বি এস জরিপ",
+        "split": "unassigned",
+        "content_hash": "0a73209fabded5130ec53bcfd6af325d1360e4dc78df3089bc533b2beadf499a",
+        "validated_at": "2026-12-17T13:12:52.246150+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-07a132bc63fd",
+      "original_topic_id": "T40",
+      "text": "বিদ্যুৎ দেব সিং জামওয়াল (হিন্দী: विद्युत देव सिंह जामवाल ৱিদ্যুত দেৱ সিংহ জামৱাল, জন্ম: ১০ ডিসেম্বর ১৯৮০) একজন ভারতীয় অভিনেতা, মার্শাল আর্টিস্ট এবং চলচ্চিত্র প্রযোজক।  তিনি একজন কালারিপায়াত্তুর অনুশীলনকারীও । তিনি সাধারণত বলিউডে কাজ করেন। কমান্ডো চলচ্চিত্র সিরিজে তার ভূমিকার জন্য সর্বাধিক পরিচিত। তিনি একটি ফিল্মফেয়ার পুরস্কার সহ বেশ কয়েকটি পুরস্কার পেয়েছেন ।\nতিনি ২০১১ সালে শক্তি দিয়ে তেলুগু, ফোর্স (২০১১) দিয়ে হিন্দি এবং বিল্লা ২ (২০১২) এর সাথে তামিলে নেতিবাচক ভূমিকায় অভিষেক করেন। তার প্রথম প্রধান ভূমিকা ছিল সফল চলচ্চিত্র কমান্ডোতে (২০১৩) । তিনি আনজান, থুপ্পাক্কি, বাদশাহো, কমান্ডো ২, জঙ্গলি, ইয়ারা, কমান্ডো ৩ এবং সনক সহ বিভিন্ন চলচ্চিত্রে অভিনয় করেছেন ।\n\n\nপ্রাথমিক জীবন\nবিদ্যুৎ জামওয়াল ভারতের জম্মু ও কাশ্মীরে জন্মগ্রহণ করেন । তিনি বাবা একজন সেনা অফিসার। তার পিতার বদলিযোগ্য চাকরির কারণে ভারতের বিভিন্ন অংশে বসবাস করতেন। কেরালার পালাক্কাদে একটি আশ্রমে কালারিপায়াত্তু প্রশিক্ষণ নিয়েছেন যা তার মা দ্বারা পরিচালিত হয়েছিল। তিনি বিভিন্ন রূপে মার্শাল আর্টিস্টদের সাথে প্রশিক্ষণ নিয়ে অনেক দেশে ভ্রমণ করেছিলেন, যার মধ্যে কেউ কেউ কালারিপায়াত্তুতে তাদের ভিত্তি খুঁজে পান। জামওয়াল ২৫টিরও বেশি দেশ ভ্রমণ করেছেন, যেখানে তিনি লাইভ অ্যাকশন অনুষ্ঠানে অভিনয় করেছেন।\n\n\nব্যক্তিগত জীবন\nজামওয়াল একজন নিরামিষাশী এবং একজন রক ক্লাইম্বার।\n২০২১ সালে ১ সেপ্টেম্বর বিদ্যুত জামওয়াল ফ্যাশন ডিজাইনার নন্দিতা মাহতানির সাথে তার বাগদান ঘোষণা করেছিলেন । ২০২৩ সালে, জামওয়াল এবং মাহতানি তাদের বাগদান ভেঙে দেন।\n\n\nমিডিয়ায়\n\nবিদ্যুৎ জামওয়াল বেশ কয়েকটি জনপ্রিয় ম্যাগাজিনের তালিকারও অংশ হয়েছে। তিনি টাইমস অব ইন্ডিয়ার ২০১২ এবং ২০১৩ সালে ভারতের শীর্ষ ১০ সর্বাধিক আকাঙ্ক্ষিত পুরুষের তালিকায় স্থান পান। মেনস হেল্থ তাকে ২০১১ এবং ২০১২ সালে যথাক্রমে সেরা শরীরের তালিকা এবং শীর্ষ ৫ যোগ্যতম পুরুষ হিসাবে ঘোষণা করে। ২০১২ সালে, পিপল ম্যাগাজিন ইন্ডিয়া তাকে দ্য সেক্সিস্ট ম্যান অ্যালাইভের তালিকায় তালিকাভুক্ত করে। ২০১৪",
+      "original_metadata": {
+        "id": "WP-BN-07a132bc63fd",
+        "topic_id": "T40",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E%20%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2",
+        "revision_or_version": "2026-11-18T12:00:04Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-18T12:00:04Z",
+        "retrieved_at": "2026-12-17T12:30:19.587951+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%81%E0%A7%8E%20%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2 (page_id=766646)",
+        "evidence_text_or_permitted_reference": "বিদ্যুৎ দেব সিং জামওয়াল (হিন্দী: विद्युत देव सिंह जामवाल ৱিদ্যুত দেৱ সিংহ জামৱাল, জন্ম: ১০ ডিসেম্বর ১৯৮০) একজন ভারতীয় অভিনেতা, মার্শাল আর্টিস্ট এবং চলচ্চিত্র প্রযোজক।  তিনি একজন কালারিপায়াত্তুর অনুশীলনকারীও । তিনি সাধারণত বলিউডে কাজ করেন। কমান্ডো চলচ্চিত্র সিরিজে তার ভূমিকার জন্য সর্বাধিক পরিচিত। তিনি একটি ফিল্মফেয়ার পুরস্কার সহ বেশ কয়েকটি পুরস্কার পেয়েছেন ।\nতিনি ২০১১ সালে শক্তি দিয়ে তেলুগু, ফোর্স (২০১১) দিয়ে হিন্দি এবং বিল্লা ২ (২০১২) এর সাথে তামিলে নেতিবাচক ভূমিকায় অভিষেক করেন। তার প্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+0935"
+        ],
+        "split_group": "বিদ্যুৎ জামওয়াল",
+        "split": "unassigned",
+        "content_hash": "07a132bc63fd9cd27c7ebff6bfe2863eb28e289a90aa82bf9073135ad5b39dd8",
+        "validated_at": "2026-12-17T13:12:52.234545+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-0d6e69b65ddb",
+      "original_topic_id": "T40",
+      "text": "হিন্দুস্তান পেট্রোলিয়াম কর্পোরেশন লিমিটেড (এইচপিসিএল) একটি সরকারি খাতের ভারতীয় খনিজ তেল ও গ্যাস সংস্থা। এটি ওএনজিসি-এর একটি সহায়ক সংস্থা, যার সদর মহারাষ্ট্রের দপ্তর মুম্বইয়ে অবস্থিত। সংস্থাটি শক্তিশালী বিপণন অবকাঠামো ও পাবলিক সেক্টর অবকাঠামোর  (পিএসইউ) মধ্যে ভারতের ২৫% বাজার ধরে রেখেছে। এর অভিভাবক সংস্থা হল ওএনজিসি, যা সংস্থার একটি ৫১.১১% অংশীদার ধরে রেখেছে। ২০১৬ সালের হিসাবে বিশ্বের বৃহত্তম কর্পোরেশনগুলির ফরচুন গ্লোবাল ৫০০ তালিকায় সংস্থাটি ৩৬৭তম স্থান অর্জন করে। এইচপিসিএল ২০১৯ সালের মার্চ মাসে নিফটি ৫০ আইএনডিএক্স থেকে সরানো হয়। ২০১৯ সালের ২৪ অক্টোবর সংস্থাটি মহারত্ন পিএসইউ'তে পরিণত হয়।\n\n\nইতিহাস\nএসো (ভারতে অধিগ্রহণের অধিগ্রহণ) আইন ১৯৭৪ দ্বারা পূর্ববর্তী এসো স্ট্যান্ডার্ড ও লুব ইন্ডিয়া লিমিটেডের অধিগ্রহণ ও সংহতকরণের পরে ১৯৭৪ সালে এইচপিসিএল-এর মধ্যে অন্তর্ভুক্ত করা হয়। ক্যালটেক্স অয়েল রিফাইনিং (ইন্ডিয়া) লিমিটেড (সিওআরআইএল) ১৯৭৬  সালে ভারত সরকার গ্রহণ করে এবং ১৯৭৮ সালে করিল-এইচপিসিএল একত্রীকরণ আদেশ, ১৯৭৮ অনুযায়ী এইচপিসিএল-এ একীভূত হয়। কোসান গ্যাস সংস্থা ১৯৯৭৯ সালে কোসান কোম্পানি অধিগ্রহণ আইন, ১৯৭৯ অনুযায়ী এইচপিসিএল-এ একীভূত হয়।\n২০০৩ সালে, কেন্দ্রের জনস্বার্থ মামলা মোকদ্দমার (সিপিআইএল) আবেদনের প্রেক্ষিতে ভারতের সুপ্রিম কোর্ট সংসদের অনুমোদন ছাড়াই কেন্দ্রীয় সরকারকে হিন্দুস্তান পেট্রোলিয়াম এবং ভারত পেট্রোলিয়ামকে বেসরকারীকরণ থেকে বিরত রাখে। সিপিআইএল-এর পরামর্শদাতা, রাজিন্দর সাচার ও প্রশান্ত ভূষণ বলেন যে সংস্থাগুলির বিযুক্ত হওয়ার একমাত্র উপায় হল ১৯৭০-এর দশকে তাদের জাতীয়করণ করা আইন বাতিল বা সংশোধন করা। ফলস্বরূপ, যে কোনও বেসরকারিকরণের জন্য সরকারকে উভয় সংসদের উভয় কক্ষে সংখ্যাগরিষ্ঠতার প্রয়োজন হবে।\n\n\nশোধনাগার\n\nভারতে এইচপিসিএল-এর বেশ কয়েকটি শোধনাগার রয়েছে। কিছু  শোধনাগারের বিবরণ নীচে তালিকাভুক্ত করা হয়েছে:\n\nমুম্বই তেল শোধনাগার: ৭.৫ মিলিয়ন মেট্রিক টন (এমএমটি)\nবিশাখাপত্তনম তেল শোধনাগার: বিশাখাপত্তনমে ৮.৩ এমএমটি\nম্যাঙ্গালোর তেল শোধনাগার: কর্ণাটকের মঙ্গালোরে ",
+      "original_metadata": {
+        "id": "WP-BN-0d6e69b65ddb",
+        "topic_id": "T40",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%20%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE",
+        "revision_or_version": "2026-12-12T11:42:37Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-12T11:42:37Z",
+        "retrieved_at": "2026-12-17T12:29:07.559905+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%81%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%20%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AE (page_id=1003829)",
+        "evidence_text_or_permitted_reference": "হিন্দুস্তান পেট্রোলিয়াম কর্পোরেশন লিমিটেড (এইচপিসিএল) একটি সরকারি খাতের ভারতীয় খনিজ তেল ও গ্যাস সংস্থা। এটি ওএনজিসি-এর একটি সহায়ক সংস্থা, যার সদর মহারাষ্ট্রের দপ্তর মুম্বইয়ে অবস্থিত। সংস্থাটি শক্তিশালী বিপণন অবকাঠামো ও পাবলিক সেক্টর অবকাঠামোর  (পিএসইউ) মধ্যে ভারতের ২৫% বাজার ধরে রেখেছে। এর অভিভাবক সংস্থা হল ওএনজিসি, যা সংস্থার একটি ৫১.১১% অংশীদার ধরে রেখেছে। ২০১৬ সালের হিসাবে বিশ্বের বৃহত্তম কর্পোরেশনগুলির ফরচুন গ্লোবাল ৫০০ তালিকায় সংস্থাটি ৩৬৭তম স্থান অর্জন করে। এইচপিসিএল ২০১৯ সালের মার্চ ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "হিন্দুস্তান পেট্রোলিয়াম",
+        "split": "unassigned",
+        "content_hash": "0d6e69b65ddb481f81465e835f66048c1f3c980ffe0a7c9d77895fbb9fe802ed",
+        "validated_at": "2026-12-17T13:12:52.270725+00:00"
+      },
+      "inherited_split": "train"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "first_wave_jobs": 4,
+  "documents_reviewed": 40,
+  "review_outcomes": {
+    "PASS": 22,
+    "FAIL": 11,
+    "UNCERTAIN": 7
+  },
+  "optional_qa_suggestions": 15,
+  "coordinator_corrected_records": 15,
+  "remaining_jobs": [
+    "job05",
+    "job06",
+    "job07",
+    "job08",
+    "job09",
+    "job10"
+  ],
+  "editorial_and_factual_release": "pending",
+  "training_records_promoted": 0
+}

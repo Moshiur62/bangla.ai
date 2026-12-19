@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-17T20:03:11.953339+00:00",
+  "scope": "bounded 96-document pilot, not full corpus review",
+  "complete": false,
+  "status": "incomplete_editorial_pilot",
+  "completed_jobs": [
+    "job01",
+    "job02",
+    "job03",
+    "job04",
+    "job05",
+    "job06",
+    "job07",
+    "job08",
+    "job10"
+  ],
+  "missing_jobs": [
+    "job09"
+  ],
+  "reviewed_documents": 86,
+  "expected_documents": 96,
+  "source_decisions": {
+    "ACCEPT": 56,
+    "REJECT": 20,
+    "UNCERTAIN": 10
+  },
+  "accepted_sources": 56,
+  "accepted_qa": 31,
+  "rejected_or_uncertain_records": 33,
+  "training_eligible_records": 0,
+  "license_status": "needs_review",
+  "factual_verification": "pending",
+  "release_status": "not_training_ready",
+  "protected_release_files": 1169,
+  "input_fingerprints": {
+    "job01": {
+      "input.json": "1ab3ad87ce2334686f1f8f0cb55b9e5e2ec08c50603c37aa4f66df4ba589f254",
+      "response.json": "8cf820558937a8b6fad0da54f288b3909a5794f89397a11bb208892d1212afe8",
+      "results.jsonl": "21c77692245763daed52820f633bef7bd3a18e36cf250e0041e27f47630edf78",
+      "editorial_review.jsonl": "10782530570d5bba6d21d7b9976b67cabb7331dbf27ef593727839860bdc7049"
+    },
+    "job02": {
+      "input.json": "60edeab656cdf12400522257e01f79e4be1f0d62207c04e2ed7bdda7aef014ae",
+      "response.json": "812e2eede86d9fc4c432f4bacb2da9fa564ba9f94c90e977539f5430d5659210",
+      "results.jsonl": "ba9c3de425f9044c227da126faeb4d26131d3c2a87b559d4f44ec24f421c2335",
+      "editorial_review.jsonl": "a605483c54b19dbabd0be99e8dd8a1df333f0beb51eda28ead3daf4535838f59"
+    },
+    "job03": {
+      "input.json": "99ed2096ce6eeb23aae158b787f78bc18c965f3e2535e25f4225e29a7bf26e01",
+      "response.json": "865210e1abf215528f5150522098132a2a50bb18e039b7a471461b4d38f72377",
+      "results.jsonl": "a44447c405f8b1af80f6f904ec2acbf30723d6740ad34c30d906d9f6c05dfe04",
+      "editorial_review.jsonl": "9fa9cd1ac201461ee0063958023db2c488ac96bc1887bbd932c1335ba2bd31d2"
+    },
+    "job04": {
+      "input.json": "d550b0fd48bee64ddb33ec509aa21e733df375586e2c92f1b036bd7d74e54db5",
+      "response.json": "cd55a82f1ea4db74cfe74cefbf067f66fadde2efbf35d2a3df6fb120b796c121",
+      "results.jsonl": "15b6e334ae285b51e94943670db724136f88d84f70a2f4903fb81af2a3d31fe4",
+      "editorial_review.jsonl": "a23f8f008d45e00bd823729eaafd77e7395f7c197e0494d0273d2d7d17e0cebf"
+    },
+    "job05": {
+      "input.json": "7b7cdf09eb8b0058f7e4d3eee202f207898808685dce4d65c915240bd8fa3fa0",
+      "response.json": "580a931ddfc17fbb97d88fd3d5456bc19f4eb5015df07e0db7fc622a089f7bf6",
+      "results.jsonl": "8287b3c1c98af80db5e152877670c016663299976e004c1b4e0cbfbff5fc5f20",
+      "editorial_review.jsonl": "dc0be6a34a03493c68d08e140acc79696ad9393e66c6e89d59a02cfb723f5c98"
+    },
+    "job06": {
+      "input.json": "ec5a3ca832cb3e572f2f2084de2254ba865391624dce02f3ce26a67d56540325",
+      "response.json": "db8ddd0e0fffed9e88fedbbbd63ee84391f45c091e24fcd553e81a09ed5145f1",
+      "results.jsonl": "60ad18dcfcb3d1016069caa8b282e67a14f8f01c8e77249eaf8a41ec6c4d10c6",
+      "editorial_review.jsonl": "a1a12cfb29284c25b6c745539ec32ad0ec449fa23b63c0c61735ee8ccb6dc7b8"
+    },
+    "job07": {
+      "input.json": "c116876dd82f08b23a849824dcad84bbf18afbbe5a83ac30cf331bbb4f2ba09d",
+      "response.json": "c8a4257752087e9d45a853287050c9577175d22d1933ad073bb7b7d392f5a8e9",
+      "results.jsonl": "3603db0e2b0bf80151093e232621a6514b2d36e21930b71d2ad62530ff1785ec",
+      "editorial_review.jsonl": "d19c0611107bf1c194997e7e8d53e032657a8b2140a0eb6b21299aadc32f374a"
+    },
+    "job08": {
+      "input.json": "012b0eeea51e91a954d46975b7f39b67bbfb19e4b9ba9b0774b2c93a85798859",
+      "response.json": "189eb6201782bfa39f3ec8748a40cd36b86f74a06371e02feefdd0f2100481e3",
+      "results.jsonl": "3c33d5998315f6f84b4b1394377fecb9ad3720c44ae6c5429d2d3b9a979b0ee1",
+      "editorial_review.jsonl": "c5b9f46ac10a85e0499b9ab62779f778dfa8e07e136cced7cfe09ce23ef5edfd"
+    },
+    "job10": {
+      "input.json": "90f4e6096f62c12a787d123b1bdb898efb03b6a3d69f9649f9ac512e5ed33f5c",
+      "response.json": "9ce7896d3d537654bef5f8f328a0bedb9484f958743bcba16943e961d00649ad",
+      "results.jsonl": "f874c4da548e7be4fc3482b8959238ea8da8bad36f855186c38fbedc8a27e1bc",
+      "editorial_review.jsonl": "9d40a9dff24f88b50946ad95bc4c83e2a91fbdfbf43431bdb5f22dd8987bfbe5"
+    }
+  },
+  "manifest_sha256": "b3637012cf7f2e9287084ffe90f082a89094660c1706283d228656fe2bdac825",
+  "output_fingerprints": {
+    "editorial_accepted_sources.jsonl": "be5ddb15074fefeef6b402a3c9b58f77cfe1ab830063fd60444efe1cbf6fbb74",
+    "editorial_accepted_qa.jsonl": "e5b877b7ef0453e8fe56827e854be2605fc2059400d7bd20401e4332b267d407",
+    "editorial_rejected_or_uncertain.jsonl": "e7de327d0eec13b01b1929a9cf8e2985907ed80167cc6bddb882a0ac0098f60d"
+  }
+}

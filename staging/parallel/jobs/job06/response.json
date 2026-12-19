@@ -1,0 +1,118 @@
+{
+  "job_id": "job06",
+  "reviewer_agent": "cline",
+  "records": [
+    {
+      "document_id": "WP-BN-03cd67f0d56b",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T26",
+      "proposed_subtopic": "Merit-based scholarships",
+      "mapping_rationale": "Describes Medhabi housing/scholarship project for Jagannath University students with tiered scholarship rates (100%, 75%, 50%, 25%) based on merit and financial need — directly fits Bangladesh merit-based scholarships.",
+      "evidence_text": "ফলাফল ও আর্থিক অবস্থার ভিত্তিতে শিক্ষার্থীদের ১০০, ৭৫, ৫০ ও ২৫ শতাংশ হারে বৃত্তির ব্যবস্থা রাখা হয়।",
+      "issues": [],
+      "optional_question": "মেধাবী প্রকল্পে শিক্ষার্থীদের বৃত্তির হার কীভাবে নির্ধারণ করা হয়?",
+      "optional_answer": "ফলাফল ও আর্থিক অবস্থার ভিত্তিতে শিক্ষার্থীদের ১০০, ৭৫, ৫০ ও ২৫ শতাংশ হারে বৃত্তির ব্যবস্থা রাখা হয়।"
+    },
+    {
+      "document_id": "WP-BN-0b541c1c20c9",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Pure Euclidean geometry article defining circle (বৃত্ত) — no scholarship content; wrong topic assignment.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1b6fec3ad757",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Singapore National Jobs Council — foreign entity, not Bangladesh careers.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1ca590d8d45a",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T27",
+      "proposed_subtopic": "Government jobs (B PSC, BCS)",
+      "mapping_rationale": "Biography of a Bangladeshi civil servant who joined East Pakistan Civil Service (1969) and held senior roles (SDO, Additional District Magistrate, Deputy Secretary in multiple ministries, DG Islamic Foundation) — fits government jobs career path.",
+      "evidence_text": "পরে ১৯৬৯ সালে ইস্ট পাকিস্তান সিভিল সার্ভিসে যোগদান করেন। দেওয়ান নুরুল আনোয়ার তাঁর সুদীর্ঘ কর্মজীবনে পাবনা সদর মহকুমার এসডিও, পাবনার অতিরিক্ত জেলা ম্যাজিস্ট্রেট, শ্রম ও কর্মসংস্থান মন্ত্রণালয়,প্রতিস্থাপন মন্ত্রণালয় এবং ধর্ম বিষয়ক মন্ত্রনালয়ের উপসচিব ও দুর্নীতি দমন ব্যুরোর পরিচালক হিসেবে দায়িত্ব পালন করেন।",
+      "issues": [],
+      "optional_question": "দেওয়ান নুরুল আনোয়ার হোসেন চৌধুরী কবে ইস্ট পাকিস্তান সিভিল সার্ভিসে যোগদান করেন?",
+      "optional_answer": "১৯৬৯ সালে ইস্ট পাকিস্তান সিভিল সার্ভিসে যোগদান করেন।"
+    },
+    {
+      "document_id": "WP-BN-0347722d613c",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T28",
+      "proposed_subtopic": "Trade unions",
+      "mapping_rationale": "Profile of Aminul Islam, Bangladeshi garment labor organizer killed in 2012; led minimum wage protests, arrested, tortured — core labor rights case.",
+      "evidence_text": "প্রাক্তন পোশাক শ্রমিক ইসলাম আশুলিয়া ও সাভার চ্যাপ্টার্স বাংলাদেশ গার্মেন্টস অ্যান্ড ইন্ডাস্ট্রিয়াল ওয়ার্কার্স ফেডারেশনের এবং বাংলাদেশ শ্রমিক সংহতির কেন্দ্রের নেতা ছিলেন, যা কাজের অবস্থার উন্নতি ও উচ্চ বেতনের পক্ষে ছিলেন।",
+      "issues": [],
+      "optional_question": "আমিনুল ইসলাম কোন কোন শ্রম সংগঠনের নেতা ছিলেন এবং তারা কীসের পক্ষে ছিলেন?",
+      "optional_answer": "বাংলাদেশ গার্মেন্টস অ্যান্ড ইন্ডাস্ট্রিয়াল ওয়ার্কার্স ফেডারেশনের এবং বাংলাদেশ শ্রমিক সংহতির কেন্দ্রের নেতা ছিলেন, যা কাজের অবস্থার উন্নতি ও উচ্চ বেতনের পক্ষে ছিলেন।"
+    },
+    {
+      "document_id": "WP-BN-0f016dfd0f3d",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Tony Blair biography — British PM, unrelated to Bangladesh labour rights.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0923acd0cd71",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Baul Kamal Uddin — mystic poet, language soldier, liberation war organizer; focus on culture/history, not migration/overseas employment.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-110163a8ab48",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Brunei passport visa-free access — foreign document, not Bangladesh migration.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-06423cd67d68",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T30",
+      "proposed_subtopic": "Bangla alphabet & script",
+      "mapping_rationale": "Defines Bengali vowels (স্বরবর্ণ), states total 11 vowels — core alphabet/grammar content.",
+      "evidence_text": "বাংলা ভাষায় স্বরবর্ণের সংখ্যা মোট ১১টি।",
+      "issues": [],
+      "optional_question": "বাংলা ভাষায় মোট কতটি স্বরবর্ণ রয়েছে?",
+      "optional_answer": "১১টি"
+    },
+    {
+      "document_id": "WP-BN-06d37c2b52da",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T30",
+      "proposed_subtopic": "Spelling & orthography",
+      "mapping_rationale": "Historical account of vowel 'ৡ' (dirgha li) removed from alphabet by Vidyasagar — orthography reform evidence.",
+      "evidence_text": "ঈশ্বরচন্দ্র বিদ্যাসাগর এই সংখ্যা কমিয়ে ১২টিতে আনেন। তিনি তার বর্ণপরিচয় বইয়ের ভূমিকায় লিখেন: “বহূকালাবধি বর্ণমালা ষোল স্বর ও চৌত্রিশ ব্যঞ্জন এই পঞ্চাশ অক্ষরে পরিগণিত ছিল। কিন্তু বাঙ্গালা ভাষায় দীর্ঘ ৠ-কার ও দীর্ঘ ৡ-কারের প্রয়োজন নাই। এই নিমিত্ত ঐ দুই বর্ণ পরিত্যক্ত হইয়াছে।”",
+      "issues": [],
+      "optional_question": "ঈশ্বরচন্দ্র বিদ্যাসাগরের বর্ণপরিচয় অনুযায়ী কোন দুইটি বর্ণ পরিত্যক্ত হয়েছে এবং কেন?",
+      "optional_answer": "দীর্ঘ ৠ-কার ও দীর্ঘ ৡ-কারের প্রয়োজন নাই। এই নিমিত্ত ঐ দুই বর্ণ পরিত্যক্ত হইয়াছে।"
+    }
+  ],
+  "missing_topics": [],
+  "summary": "Reviewed 10 documents across T26–T30. 5 PASS (1 T26 scholarships, 1 T27 government careers, 1 T28 labor rights, 2 T30 Bengali grammar), 5 FAIL (off-topic: geometry, Singapore jobs, Tony Blair, Baul poet, Brunei passport). All assigned topics have at least one document; no missing_topics."
+}

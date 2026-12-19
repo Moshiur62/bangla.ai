@@ -1,0 +1,916 @@
+{
+  "job_id": "job09",
+  "assigned_agent": "opencode",
+  "topic_ids": [
+    "T41",
+    "T42",
+    "T43",
+    "T44",
+    "T45"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-067bb451ef0e",
+      "original_topic_id": "T41",
+      "text": "কোমল পানীয় (ইংরেজি: soft drink) হচ্ছে এক প্রকার মাদকবিহীন তরল পানীয়বিশেষ। এতে সচরাচর দ্রবীভূত অবস্থায় কার্বনসমৃদ্ধ জল, মিষ্টিজাতীয় পদার্থসহ সুগন্ধযুক্ত পদার্থের উপাদান সন্নিবেশিত থাকে। এছাড়াও, ক্যাফেইন, ফলের রস কিংবা উভয়ই কোমল পানীয়ে দ্রবীভূত অবস্থা থাকে। কোমল পানীয়কে অনেকে সোডা, পপ, কোক, সোডা পপ, ফিজি ড্রিঙ্ক, টনিক বা কার্বনেটেড বেভারেজ নামে ডেকে থাকেন।\nবিশুদ্ধ ফলের রস, উচ্চ তাপে প্রস্তুতকৃত হট চকোলেট, চা, কফি, দুধ এবং দুগ্ধজাত পানীয় কোমল পানীয় হিসেবে বিবেচিত হয় না। তরল পানীয় গ্যাটোরেড এবং পাওয়ারেড কোমল পানীয়ের সংজ্ঞায় পড়লেও তা খেলাধূলায় ব্যবহৃত আদর্শ পানীয়রূপে বিবেচ্য। রেড বুলও এ সংজ্ঞায় পড়ে; কিন্তু তা সাধারণতঃ এনার্জি ড্রিঙ্ক নামে পরিচিত।\nহার্ড ড্রিঙ্ক হিসেবে পরিচিত ও নেশাযুক্ত পানীয়ের বিপরীতে কোমল পানীয় সংক্ষেপে সফট্ নামে পরিচিত। এতে স্বল্প পরিমাণে ইথানল অ্যালকোহলের উপস্থিতি বর্তমানকালে লক্ষ্য করা যায় কিংবা থাকতে পারে। কিন্তু মাদকমুক্ত পানীয়রূপে পরিচিতির জন্য অ্যালকোহলের মাত্রা অবশ্যই পানীয়ে ব্যবহৃত সর্বমোট উপাদানের ০.৫% শতাংশের কম হতে হবে।\nবিশ্বব্যাপী ব্যাপকভাবে বিক্রীত এবং জনপ্রিয় সুগন্ধযুক্ত পানীয় হিসেবে - কোকাকোলা, পেপসি, চেরী, লেমন-লাইম, রুট বিয়ার, অরেঞ্জ, গ্রেপ, ভ্যানিলা, জিঞ্জার এল, ফ্রুট পাঞ্চ এবং স্পার্কলিং লেমোন্যাড অন্যতম।\nঅল্প ঠাণ্ডা কিংবা কক্ষের উপযোগী তাপমাত্রায় কোমল পানীয় পরিবেশন করা হয়। অনেকক্ষেত্রে গরম করেও পরিবেশন করা হয়ে থাকে।\n'কুমিস' শব্দটি লিও তলস্তয়ের 'ইলিয়াস' গল্পে পাওয়া যায়। এটি একটি ঠাণ্ডা পাণীয়। ভেড়ার দুধ থেকে তৈরি হওয়া এই পাণীয় স্বাস্থ‍্যকর।\n\n\nইতিহাস\n১৭শ শতকে পশ্চিমা বিশ্বে কোমল পানীয়ের প্রথম বাজারজাতকরণ লক্ষ্য করা যায়। তখন, জল এবং লেবুর শরবতে মধুর সংমিশ্রণ ঘটিয়ে কোমল পানীয় তৈরী করা হতো। ১৬৭৬ সালে প্যারিসের কম্প্যাগনি দেস লিমোনাডিয়ার্স কোমল পানীয়ের একচেটিয়া ব্যবসার দায়িত্বে নিয়োজিত ছিল। বিক্রেতারা পিঠে লেবুর শরবতের পাত্র বহন করে তৃষ্ণার্ত প্যারীসবাসীদেরকে কাপের মাধ্যমে পরিবেশন করে তাদের তৃষ্",
+      "original_metadata": {
+        "id": "WP-BN-067bb451ef0e",
+        "topic_id": "T41",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%8B%E0%A6%AE%E0%A6%B2%20%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC",
+        "revision_or_version": "2026-12-09T04:46:18Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-09T04:46:18Z",
+        "retrieved_at": "2026-12-17T12:31:15.830962+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%95%E0%A7%8B%E0%A6%AE%E0%A6%B2%20%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC (page_id=265874)",
+        "evidence_text_or_permitted_reference": "কোমল পানীয় (ইংরেজি: soft drink) হচ্ছে এক প্রকার মাদকবিহীন তরল পানীয়বিশেষ। এতে সচরাচর দ্রবীভূত অবস্থায় কার্বনসমৃদ্ধ জল, মিষ্টিজাতীয় পদার্থসহ সুগন্ধযুক্ত পদার্থের উপাদান সন্নিবেশিত থাকে। এছাড়াও, ক্যাফেইন, ফলের রস কিংবা উভয়ই কোমল পানীয়ে দ্রবীভূত অবস্থা থাকে। কোমল পানীয়কে অনেকে সোডা, পপ, কোক, সোডা পপ, ফিজি ড্রিঙ্ক, টনিক বা কার্বনেটেড বেভারেজ নামে ডেকে থাকেন।\nবিশুদ্ধ ফলের রস, উচ্চ তাপে প্রস্তুতকৃত হট চকোলেট, চা, কফি, দুধ এবং দুগ্ধজাত পানীয় কোমল পানীয় হিসেবে বিবেচিত হয় না। তরল পানীয় গ্যাটো...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "কোমল পানীয়",
+        "split": "unassigned",
+        "content_hash": "067bb451ef0ef00dab4dec828118c5688d360aa7d3a9c73341b23bda0a9dca3b",
+        "validated_at": "2026-12-17T13:12:52.230922+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-0fe42e9d50ff",
+      "original_topic_id": "T41",
+      "text": "প্লাস্টিক ডিসক্লোজার প্রজেক্ট (পিডিপি) হল এমন একটি প্রকল্প যা পণ্য ও মোড়কজাতকরণে প্লাস্টিকের ব্যবহার বৃদ্ধির পরিবেশগত প্রভাব হ্রাসে কাজ করে। কার্বন ডিসক্লোজার প্রজেক্টের মতোই; পিডিপি প্লাস্টিক পণ্য তৈরি, ব্যবহার এবং নিষ্পত্তিতে কর্পোরেট, সম্প্রদায় এবং ব্যক্তিগত জবাবদিহিতা উন্নত করতে পরিমাপ, প্রকাশ এবং ব্যবস্থাপনাকে উৎসাহিত করে।\n\n\nফাউন্ডেশন\n২০১০ সালে ক্লিনটন গ্লোবাল ইনিশিয়েটিভের উদ্বোধনী পূর্ণাঙ্গ অধিবেশনে পিডিপি একটি প্রতিরোধমূলক প্রকল্প হিসাবে ঘোষণা করা হয়েছিল যা বিশ্বব্যাপী প্লাস্টিক বর্জ্য সমস্যা সমাধানে সহায়তা করতে পারে। পিডিপি ওশান রিকভারি অ্যালায়েন্সের একটি প্রকল্প।\n\n\nলক্ষ্য\nএমন একটি বিশ্ব তৈরি করুন যেখানে প্লাস্টিক ব্যবহার করা যেতে পারে, কিন্তু যেখানে ফলস্বরূপ কোনও পরিবেশগত প্রভাব নেই\nউন্নত ব্যবস্থাপনার জন্য বার্ষিক প্রতিবেদন এবং উৎপাদন বা বর্জ্য সৃষ্টির পরিমাপ ব্যবহার করুন\nপ্লাস্টিক ব্যবহারের পাশাপাশি টেকসই ব্যবসায়িক অনুশীলনকে উৎসাহিত করুন\nপ্লাস্টিক পণ্য ও প্যাকেজিংয়ের জন্য উন্নত নকশা এবং উদ্ভাবনী সমাধানকে অনুপ্রাণিত করুন\n\n\nকিভাবে এটা কাজ করে\nপিডিপি ব্যবসায়িদের প্লাস্টিক বর্জ্য পরিমাপ, পরিচালনা, হ্রাস এবং এ কাজে উপকৃত করতে বলে, এমন একটি বিশ্ব তৈরি করতে উৎসাহিত করে যেখানে প্লাস্টিক পরিবেশকে নেতিবাচকভাবে প্রভাবিত না করে ভোক্তাদের এবং ব্যবসার উপকার করে। পিডিপি এই নীতির উপর ভিত্তি করে যে; প্লাস্টিক ব্যবহার, পুনঃব্যবহার ও পুনর্ব্যবহারে কার্যকারিতা কার্যকরভাবে পরিচালনা এবং উন্নত করতে ব্যবসাগুলিকে প্রথমে তাদের প্লাস্টিকের পরিমাণ নির্ধারণ করতে হবে। সামাজিকভাবে সচেতন বিনিয়োগকারী ও কমিউনিটি স্টেকহোল্ডারদের পক্ষ থেকে পণ্য অথবা পরিষেবার জন্য প্লাস্টিক ব্যবহার করে এমন সংস্থাগুলিকে বার্ষিক হিসাব প্রকাশের অনুরোধ পাঠানো হয়।\nপিডিপি-এর লক্ষ্য হল ডিজাইন ও উদ্ভাবনের সুবিধার্থে সম্ভাব্য কোম্পানিগুলির সাথে সমাধান প্রদানকারীদের সংযোগ করা। পিডিপিতে অংশগ্রহণ করার জন্য ও তাদের প্লাস্টিকের পদচিহ্ন কমাতে প্রতিশ্রুতিবদ্ধ হওয়ার জন্য সমস্ত ধরণের সংস্থাকে আমন্ত্রণ জানানো হয়েছে।\n\n\n",
+      "original_metadata": {
+        "id": "WP-BN-0fe42e9d50ff",
+        "topic_id": "T41",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95%20%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%9C%E0%A6%BE%E0%A6%B0%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F",
+        "revision_or_version": "2026-11-17T02:11:46Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-17T02:11:46Z",
+        "retrieved_at": "2026-12-17T12:32:23.383694+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95%20%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%9C%E0%A6%BE%E0%A6%B0%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F (page_id=1360142)",
+        "evidence_text_or_permitted_reference": "প্লাস্টিক ডিসক্লোজার প্রজেক্ট (পিডিপি) হল এমন একটি প্রকল্প যা পণ্য ও মোড়কজাতকরণে প্লাস্টিকের ব্যবহার বৃদ্ধির পরিবেশগত প্রভাব হ্রাসে কাজ করে। কার্বন ডিসক্লোজার প্রজেক্টের মতোই; পিডিপি প্লাস্টিক পণ্য তৈরি, ব্যবহার এবং নিষ্পত্তিতে কর্পোরেট, সম্প্রদায় এবং ব্যক্তিগত জবাবদিহিতা উন্নত করতে পরিমাপ, প্রকাশ এবং ব্যবস্থাপনাকে উৎসাহিত করে।\n\n\nফাউন্ডেশন\n২০১০ সালে ক্লিনটন গ্লোবাল ইনিশিয়েটিভের উদ্বোধনী পূর্ণাঙ্গ অধিবেশনে পিডিপি একটি প্রতিরোধমূলক প্রকল্প হিসাবে ঘোষণা করা হয়েছিল যা বিশ্বব্যাপী প্লাস্টিক বর্জ্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "প্লাস্টিক ডিসক্লোজার প্রজেক্ট",
+        "split": "unassigned",
+        "content_hash": "0fe42e9d50ff8a2e10912598802fd295ceffd1bb526964db61f96d6e1f941cee",
+        "validated_at": "2026-12-17T13:12:52.305640+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-18391b359697",
+      "original_topic_id": "T42",
+      "text": "বায়ুদূষণ মানে হলো বায়ুতে এমন পদার্থ থাকা, যা মানুষ, অন্য জীবিত প্রাণী বা পরিবেশের ক্ষতি করে। এই দূষিত পদার্থ গ্যাস হতে পারে, যেমন ওজোন বা নাইট্রোজেন অক্সাইড। আবার ছোট কণা, যেমন ধুলো-বালিও বায়ু দূষণের কারণ হতে পারে। বাইরের বায়ু এবং ঘরের ভেতরের বায়ু–দুটোই দূষিত হতে পারে। বাইরের বায়ু দূষণ হয় বিদ্যুৎ ও পরিবহনের জন্য জীবাশ্ম জ্বালানি পোড়ানো থেকে। এছাড়া দাবানল, কিছু শিল্প প্রক্রিয়া, বর্জ্য ব্যবস্থাপনা, ভাঙা-গড়ার কাজ ও কৃষিকাজ থেকেও এটি হয়। ঘরের ভেতরের বায়ু দূষণ সাধারণত রান্না ও ঘর গরম করার জন্য কাঠ বা কৃষি বর্জ্য পোড়ানোর ফলে হয়। ধুলিঝড় ও আগ্নেয়গিরির অগ্ন্যুৎপাতও বায়ু দূষণের আরেকটি উৎস। স্থানীয় বায়ু দূষণের অনেক উৎস, বিশেষত জীবাশ্ম জ্বালানি পোড়ানো, একই সঙ্গে গ্রিনহাউস গ্যাসও ছাড়ে, যা বৈশ্বিক উষ্ণায়নের কারণ হয়। তবে কখনো কখনো বায়ু দূষণ স্থানীয়ভাবে তাপমাত্রা কমাতেও পারে। \nবায়ু দূষণে প্রতি বছর ৭০ থেকে ৮০ লক্ষ মানুষ মারা যায়। এটি অনেক রোগের একটি বড় ঝুঁকির কারণ। এসব রোগের মধ্যে আছে স্ট্রোক, হৃদরোগ, দীর্ঘস্থায়ী প্রতিবন্ধক ফুসফুসীয় রোগ (সিওপিডি), হাঁপানি, করোনাভাইরাস ও ফুসফুসের ক্যানসার। ঘরের ভেতরের ও বাইরের, দুই ধরনের বায়ু দূষণের ক্ষেত্রেই কণা পদার্থ সবচেয়ে বেশি ক্ষতিকর। ওজোন ফসলের ক্ষতি করে, আর অ্যাসিড বৃষ্টির কারণ হওয়া দূষণ বনভূমির ক্ষতি করে। বিশ্বব্যাংক হিসাব করে দেখেছে, বায়ু দূষণের কারণে অকালমৃত্যু ও উৎপাদনশীলতার ক্ষতি (শ্রম ক্ষতি) মিলিয়ে বিশ্ব অর্থনীতির বছরে ৮ ট্রিলিয়ন মার্কিন ডলারেরও বেশি খরচ হয়। \nবিভিন্ন প্রযুক্তি ও পদ্ধতি বায়ু দূষণ কমাতে পারে। এর মধ্যে প্রধান হলো পরিচ্ছন্ন রান্নার চুলা, অগ্নি সুরক্ষা, ভালো বর্জ্য ব্যবস্থাপনা, ধুলো নিয়ন্ত্রণ, শিল্প স্ক্রাবার, বৈদ্যুতিক যানবাহন ও নবায়নযোগ্য শক্তি। অনেক দেশ জাতীয় বায়ুর মান আইন চালু করেছে, যেমন ব্রিটেনের ১৯৫৬ সালের ক্লিন এয়ার অ্যাক্ট এবং ১৯৬৩ সালের মার্কিন ক্লিন এয়ার অ্যাক্ট। তবে আন্তর্জাতিক পর্যায়ের চেষ্টার ফল মিশ্র। মন্ট্রিল প্রোটোকল ক্ষতিকর ওজোন-ক্ষয়কারী রাসায়নিক প্রায় পুরোপুরি ব",
+      "original_metadata": {
+        "id": "WP-BN-18391b359697",
+        "topic_id": "T42",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81%E0%A6%A6%E0%A7%82%E0%A6%B7%E0%A6%A3",
+        "revision_or_version": "2026-11-18T06:17:16Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-18T06:17:16Z",
+        "retrieved_at": "2026-12-17T12:36:14.334070+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%81%E0%A6%A6%E0%A7%82%E0%A6%B7%E0%A6%A3 (page_id=83364)",
+        "evidence_text_or_permitted_reference": "বায়ুদূষণ মানে হলো বায়ুতে এমন পদার্থ থাকা, যা মানুষ, অন্য জীবিত প্রাণী বা পরিবেশের ক্ষতি করে। এই দূষিত পদার্থ গ্যাস হতে পারে, যেমন ওজোন বা নাইট্রোজেন অক্সাইড। আবার ছোট কণা, যেমন ধুলো-বালিও বায়ু দূষণের কারণ হতে পারে। বাইরের বায়ু এবং ঘরের ভেতরের বায়ু–দুটোই দূষিত হতে পারে। বাইরের বায়ু দূষণ হয় বিদ্যুৎ ও পরিবহনের জন্য জীবাশ্ম জ্বালানি পোড়ানো থেকে। এছাড়া দাবানল, কিছু শিল্প প্রক্রিয়া, বর্জ্য ব্যবস্থাপনা, ভাঙা-গড়ার কাজ ও কৃষিকাজ থেকেও এটি হয়। ঘরের ভেতরের বায়ু দূষণ সাধারণত রান্না ও ঘর গরম করা...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+03BC"
+        ],
+        "split_group": "বায়ুদূষণ",
+        "split": "unassigned",
+        "content_hash": "18391b359697658aaa0f898bda78522d857a0d6b7f5f1b4bf810fdd5ddfc78ca",
+        "validated_at": "2026-12-17T13:12:52.339991+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-1c97c9c25d24",
+      "original_topic_id": "T42",
+      "text": "একটি পোষা প্রাণী বা সঙ্গী প্রাণী হলো এমন একটি প্রাণী, যাকে মূলত মানুষের সঙ্গ দেওয়ার জন্য পালন করা হয়; কর্মজীবী প্রাণী, গবাদি পশু বা পরীক্ষাগার প্রাণী হিসেবে নয়। জনপ্রিয় পোষা প্রাণীদের সাধারণত আকর্ষণীয় বা সুন্দর চেহারা, বুদ্ধিমত্তা এবং মানুষের সঙ্গে সহজে সম্পর্ক স্থাপনযোগ্য স্বভাবের জন্য পছন্দ করা হয়। তবে কিছু প্রাণী পরোপকারী মনোভাব থেকেও পোষা হিসেবে গ্রহণ করা হতে পারে, যেমন পথভ্রষ্ট বা পরিত্যক্ত প্রাণী; সেসব ক্ষেত্রে এসব বৈশিষ্ট্য না থাকলেও মালিক প্রাণীটিকে গ্রহণ করতে পারেন।\nসবচেয়ে জনপ্রিয় দুটি পোষা প্রাণী হলো কুকুর ও বিড়াল। এছাড়া সাধারণত পালন করা হয় খরগোশ, বেজি; শূকর; তীক্ষ্ণদন্তী প্রাণী যেমন জারবিল, হ্যামস্টার, চিনচিলা, ইঁদুর, মূষিক ও গিনিপিগ; পাখি যেমন তোতা, গীতপাখি ও গৃহপালিত পাখি; সরীসৃপ যেমন কচ্ছপ, টিকটিকি, সাপ ও ইগুয়ানা; জলজ পোষা প্রাণী যেমন মাছ, মিঠাপানির শামুক ও লবণাক্ত পানির শামুক; উভচর যেমন ব্যাঙ ও স্যালাম্যান্ডার; এবং সন্ধিপদী পোষা প্রাণী যেমন ট্যারান্টুলা ও হার্মিট কাঁকড়া। ছোট আকারের পোষা প্রাণীর মধ্যে তীক্ষ্ণদন্তী প্রাণী রয়েছে, অন্যদিকে অশ্ব ও গবাদি পশু শ্রেণির প্রাণীগুলো সবচেয়ে বড় আকারের সঙ্গী প্রাণীর অন্তর্ভুক্ত।\nপোষা প্রাণী তাদের মালিক বা অভিভাবকদের শারীরিক ও মানসিক—উভয় ধরনের উপকার করে। কুকুরকে হাঁটাতে নিয়ে যাওয়া মানুষ ও কুকুর উভয়ের জন্য ব্যায়াম, নির্মল বাতাস এবং সামাজিক মিথস্ক্রিয়ার সুযোগ সৃষ্টি করতে পারে। একা বসবাসকারী মানুষ বা বয়স্ক ব্যক্তিদের, যাদের অন্য মানুষের সঙ্গে পর্যাপ্ত সামাজিক যোগাযোগ নেই, পোষা প্রাণী সঙ্গ দিতে পারে। চিকিৎসাক্ষেত্রে অনুমোদিত এক ধরনের থেরাপি প্রাণী রয়েছে, যাদের হাসপাতালে থাকা শিশু বা নার্সিং হোমে বসবাসকারী বয়স্ক ব্যক্তিদের মতো আবদ্ধ অবস্থায় থাকা মানুষের সঙ্গে দেখা করাতে নেওয়া হয়। পোষা প্রাণীভিত্তিক থেরাপিতে প্রশিক্ষিত প্রাণী ও তাদের পরিচালনাকারীদের ব্যবহার করে রোগীদের নির্দিষ্ট শারীরিক, সামাজিক, জ্ঞানীয় বা মানসিক লক্ষ্য অর্জনে সহায়তা করা হয়।\nমানুষ সাধারণত সঙ্গ পাওয়া, বাড়ি বা সম্পত্তি রক্ষা করা",
+      "original_metadata": {
+        "id": "WP-BN-1c97c9c25d24",
+        "topic_id": "T42",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8B%E0%A6%B7%E0%A6%BE%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80",
+        "revision_or_version": "2026-12-05T05:38:26Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-05T05:38:26Z",
+        "retrieved_at": "2026-12-17T12:34:33.459309+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AA%E0%A7%8B%E0%A6%B7%E0%A6%BE%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A3%E0%A7%80 (page_id=1662932)",
+        "evidence_text_or_permitted_reference": "একটি পোষা প্রাণী বা সঙ্গী প্রাণী হলো এমন একটি প্রাণী, যাকে মূলত মানুষের সঙ্গ দেওয়ার জন্য পালন করা হয়; কর্মজীবী প্রাণী, গবাদি পশু বা পরীক্ষাগার প্রাণী হিসেবে নয়। জনপ্রিয় পোষা প্রাণীদের সাধারণত আকর্ষণীয় বা সুন্দর চেহারা, বুদ্ধিমত্তা এবং মানুষের সঙ্গে সহজে সম্পর্ক স্থাপনযোগ্য স্বভাবের জন্য পছন্দ করা হয়। তবে কিছু প্রাণী পরোপকারী মনোভাব থেকেও পোষা হিসেবে গ্রহণ করা হতে পারে, যেমন পথভ্রষ্ট বা পরিত্যক্ত প্রাণী; সেসব ক্ষেত্রে এসব বৈশিষ্ট্য না থাকলেও মালিক প্রাণীটিকে গ্রহণ করতে পারেন।\nসবচেয়ে জনপ্রি...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200C"
+        ],
+        "split_group": "পোষা প্রাণী",
+        "split": "unassigned",
+        "content_hash": "1c97c9c25d245ab34a807ae5f3415499edfd03625f11991cb2c7e556a0ba3156",
+        "validated_at": "2026-12-17T13:12:52.362362+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-2dae7dd7e5b4",
+      "original_topic_id": "T43",
+      "text": "হরগৌরী বা গঙ্গাযমুনা বাঙালি হিন্দু রন্ধনশৈলীর অন্তর্গত একটি ঐতিহ্যবাহী মাছের পদ যেখানে মাছের এক পাশটা হয় ঝাল ও অন্য পাশটা টক। ঝাল ও টক দুইয়ের সমাহার থাকায় এই পদটিকে অনেক সময় টক-ঝালও বলে। হরগৌরী যে কোন মাছেরই হতে পারে, তবে রুই, বোয়াল, চিতল, ইলিশ, রাইখর ও কই মাছের হরগৌরী বিশেষ জনপ্রিয়। বাংলার বিভিন্ন জমিদার বাড়ী ও বনেদী বাড়ীতে জামাইষষ্ঠী, দুর্গাপুজা ও অন্যান্য বিশেষ অনুষ্ঠানে এই পদটি রান্না হত।\n\n\nনামকরণ ও ইতিহাস\n\nহরগৌরী বা গঙ্গাযমুনা পদটি ঠিক কবে প্রচলন হয়েছিল তা জানা যায় না। এই পদে মাছটি যেহেতু একই অঙ্গে দুইটি রূপ ধারণ করে তাই একে হরগৌরী বা গঙ্গাযমুনা বলা হয়। অতীতে জামাইষষ্ঠীর অন্যতম মাছের পদ হত কইয়ের হরগৌরী। কৃষ্ণনগরের রাজবাড়ীতে বহুযুগ পর্যন্ত জামাইষষ্ঠীর পালনের প্রথা ছিল। জামাইষষ্ঠীর ভোজে অন্যতম পদ থাকত কই মাছের হরগৌরী। আন্দুল রাজবাড়ীতে প্রচলিত ছিল রুই মাছের হরগৌরী। বালুরঘাটে পুজোর সময় রাইখর মাছের টক-ঝাল ভীষণ জনপ্রিয় ছিল।\n\n\nউপাদান ও প্রণালী\n\nহরগৌরীর প্রধান উপাদান মাছ, তবে কই মাছ অগ্রগণ্য। রাইখর মাছের হরগৌরী রান্না করতে গেলে অন্ততপক্ষে সাত-আট ইঞ্চি লম্বা মাছ হলে ভাল। হরগৌরীতে মশলা হিসেবে ব্যবহার হয় সর্ষে, জিরে, কাঁচা লঙ্কা, শুকনো লঙ্কা গুঁড়ো, হলুদ, পেঁয়াজ, আদা, রসুন, তেঁতুল, চিনি ও নুন। প্রথমে কই মাছগুলো ধুয়ে পরিষ্কার করে নুন, হলুদ ও রসুন বাঁটা দিয়ে মেরিনেট করে নেওয়া হয়। তারপর মাছগুলিকে তেলে ভেজে নেওয়া হয়। এরপর সর্ষে বাঁটা, কাঁচা লঙ্কা বাঁটা, আদা বাঁটা হলুদ কষিয়ে নেওয়া হয়। তারপর তাতে জল দিয়ে মাছগুলো ছেড়ে আরও খানিকটা কষানো হয়। তবে মাছগুলি উল্টানো হয় না। এতে মাছের এক পাশটা ঝাল হয়। অন্য পাশের জন্য একটি পাত্রে পেঁয়াজ বাঁটা, আদা বাঁটা, শুকনো লঙ্কা গুঁড়ো, হলুদ জল দিয়ে কষিয়ে নেওয়া হয়। তারপর তাতে তেঁতুলের রস ও চিনি দেওয়া হয়। খানিক পরে মাখা মাখা হলে তা তুলে প্রথম পাত্রে মাছের উপর ছড়িয়ে দেওয়া হয়। তারপর মাখা মাখা হলে নামিয়ে নেওয়া হয়। এতে নিচের পাশটা হয় ঝাল ও উপরটা টক।\n\n\nআরও দেখুন\nঅম্বল\nঝোল\nঝাল\nশুক্তো\nবাঙালি রন্ধনশৈলী\nমিশ্র রন্ধনশৈলী",
+      "original_metadata": {
+        "id": "WP-BN-2dae7dd7e5b4",
+        "topic_id": "T43",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B0%E0%A6%97%E0%A7%8C%E0%A6%B0%E0%A7%80",
+        "revision_or_version": "2026-01-07T05:24:15Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-01-07T05:24:15Z",
+        "retrieved_at": "2026-12-17T12:37:10.284982+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B9%E0%A6%B0%E0%A6%97%E0%A7%8C%E0%A6%B0%E0%A7%80 (page_id=634765)",
+        "evidence_text_or_permitted_reference": "হরগৌরী বা গঙ্গাযমুনা বাঙালি হিন্দু রন্ধনশৈলীর অন্তর্গত একটি ঐতিহ্যবাহী মাছের পদ যেখানে মাছের এক পাশটা হয় ঝাল ও অন্য পাশটা টক। ঝাল ও টক দুইয়ের সমাহার থাকায় এই পদটিকে অনেক সময় টক-ঝালও বলে। হরগৌরী যে কোন মাছেরই হতে পারে, তবে রুই, বোয়াল, চিতল, ইলিশ, রাইখর ও কই মাছের হরগৌরী বিশেষ জনপ্রিয়। বাংলার বিভিন্ন জমিদার বাড়ী ও বনেদী বাড়ীতে জামাইষষ্ঠী, দুর্গাপুজা ও অন্যান্য বিশেষ অনুষ্ঠানে এই পদটি রান্না হত।\n\n\nনামকরণ ও ইতিহাস\n\nহরগৌরী বা গঙ্গাযমুনা পদটি ঠিক কবে প্রচলন হয়েছিল তা জানা যায় না। এই পদে মাছট...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "হরগৌরী",
+        "split": "unassigned",
+        "content_hash": "2dae7dd7e5b4ba1e1fa8a096603b9961454dded7e03c89d1605f94ce6dc6fc0a",
+        "validated_at": "2026-12-17T13:12:52.440072+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-a067780e4153",
+      "original_topic_id": "T43",
+      "text": "রূপসা নদীর বাঁকে (ইংরেজি: Quiet Flows The River Rupsa) ২০২০ সালের একটি ঐতিহাসিক প্রেক্ষাপটসংশ্লিষ্ট জীবন কাহিনি ভিত্তিক বাংলাদেশি পূর্ণদৈর্ঘ্য চলচ্চিত্র। বাংলাদেশে সরকারের অর্থায়নে নির্মিত চলচ্চিত্রটির চিত্রনাট্য রচনা ও পরিচালনা করছেন একুশে পদক বিজয়ী নির্মাতা তানভীর মোকাম্মেল। বিভিন্ন বয়সে একজন বামপন্থীর জীবনে ঐতিহাসিক ঘটনাবলির সম্পৃক্ততা এই চলচ্চিত্রের মূল উপজীব্য। চলচ্চিত্রের মূল চরিত্র মানবরতন মুখোপাধ্যায় নামক চরিত্রের রাজনৈতিক জীবনীতে ১৯৩০ হতে ১৯৭১ পর্যন্ত বাংলাদেশে ঘটে যাওয়া বিভিন্ন ঐতিহাসিক ঘটনাবলির যোগসূত্র উপস্থাপিত হয়েছে। মানবরতন মুখোপাধ্যায় বয়স অনুযায়ী অভিনয় করেছেন জাহিদ হাসান শোভন, খায়রুল আলম সবুজ ও তাওসিফ সাদমান তূর্য।\nচলচ্চিত্রটির প্রযোজনায় বাংলাদেশ সরকারের অনুদান ছাড়াও গণ-অর্থায়ন যুক্ত ছিল। তিন বছরের বেশি সময় নিয়ে রূপসা নদীর বাঁকের নির্মাণ চলে। মাহফুজুর রহমান খানের ক্যামেরায় এটির দৃশ্যসমূহ বাংলাদেশের খুলনা, কুমিল্লা ও ঢাকা কেন্দ্রীয় কারাগারে ধারণ করা হয়। ২০১৬ সালে চলচ্চিত্রটির নির্মাণ পরিকল্পনা শুরু হয় এবং ২০২০ সালের মার্চে সম্পাদনার মাধ্যমে নির্মাণ শেষ হয়।\nস্বল্প প্রচারাভিযানের পর রূপসা নদীর বাঁকে  ২০২০ সালের ১১ ডিসেম্বর বাংলাদেশের চারটি প্রেক্ষাগৃহে মুক্তি পায়। বাণিজ্যিক মুক্তি ছাড়াও চলচ্চিত্রটি আন্তর্জাতিক চলচ্চিত্র উৎসবে প্রদর্শিত হয়। মুক্তির পর সমালোচকদের ইতিবাচক অভ্যর্থনা অর্জন করে।\n\n\nপ্রেক্ষাপট ও কাহিনিসূত্র\n\nদুই ঘণ্টা ১৭ মিনিট দৈর্ঘ্যের এই চলচ্চিত্রে তিরিশ দশক হতে ১৯৭১ পর্যন্ত স্বদেশী আন্দোলন, তেভাগা আন্দোলন, ১৯৫০ সালের ২৪ এপ্রিল রাজশাহী জেলা কারাগারের খাপড়া ওয়ার্ডে ৭ জন বামপন্থীদের হত্যাসহ বিভিন্ন উল্লেখযোগ্য ঘটনাসমূহ একজন দেশপ্রেমিক, ভাগ্যতাড়িত চিরকুমার বামপন্থী নেতা- মানবরতন মুখোপাধ্যায়ের জীবনের পরিপ্রেক্ষিতে বর্ণিত হয়েছে, যিনি বাংলাদেশের স্বাধীনতা যুদ্ধের সময় রাজাকারদের হাতে নিহত হন।\nমানবরতন মুখোপাধ্যায় খুলনা জেলার রূপসা নদীর পারে কর্ণপাড়া গ্রামে এক ক্ষয়িষ্ণু সামন্ত পরিবারে ব্রিটিশ আমলে জন্ম গ্রহণ করেন। শৈশবে পি",
+      "original_metadata": {
+        "id": "WP-BN-a067780e4153",
+        "topic_id": "T43",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A6%BE%20%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0%20%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A7%87",
+        "revision_or_version": "2026-11-22T13:12:49Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-22T13:12:49Z",
+        "retrieved_at": "2026-12-17T12:37:04.876364+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A6%BE%20%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0%20%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%95%E0%A7%87 (page_id=793628)",
+        "evidence_text_or_permitted_reference": "রূপসা নদীর বাঁকে (ইংরেজি: Quiet Flows The River Rupsa) ২০২০ সালের একটি ঐতিহাসিক প্রেক্ষাপটসংশ্লিষ্ট জীবন কাহিনি ভিত্তিক বাংলাদেশি পূর্ণদৈর্ঘ্য চলচ্চিত্র। বাংলাদেশে সরকারের অর্থায়নে নির্মিত চলচ্চিত্রটির চিত্রনাট্য রচনা ও পরিচালনা করছেন একুশে পদক বিজয়ী নির্মাতা তানভীর মোকাম্মেল। বিভিন্ন বয়সে একজন বামপন্থীর জীবনে ঐতিহাসিক ঘটনাবলির সম্পৃক্ততা এই চলচ্চিত্রের মূল উপজীব্য। চলচ্চিত্রের মূল চরিত্র মানবরতন মুখোপাধ্যায় নামক চরিত্রের রাজনৈতিক জীবনীতে ১৯৩০ হতে ১৯৭১ পর্যন্ত বাংলাদেশে ঘটে যাওয়া বিভিন্ন ঐত...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018",
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "রূপসা নদীর বাঁকে",
+        "split": "unassigned",
+        "content_hash": "a067780e4153a173578835d1b9d7f9b30d1c179d5f301631ce7bd1e0b061b4a7",
+        "validated_at": "2026-12-17T13:12:53.159661+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0cb898fe0477",
+      "original_topic_id": "T44",
+      "text": "আমেরিকান ভিডিও গেম কোম্পানি রোবলক্স কর্পোরেশন পরিচালিত মাল্টিপ্লেয়ার গেম প্ল্যাটফর্ম রোবলক্সে শিশুদের নিরাপত্তা নিয়ে ব্যাপক বিতর্ক ও সমালোচনা রয়েছে। এর প্রধান উদ্বেগের বিষয়গুলোর মধ্যে রয়েছে যৌন বিষয়বস্তুর সংস্পর্শ, যৌন নিপীড়ন, রাজনৈতিক চরমপন্থা এবং আর্থিক শোষণ। এসব কারণে বেশ কয়েকটি দেশ প্ল্যাটফর্মটি নিষিদ্ধ করেছে। আগস্ট ২০২৫-এর হিসাব অনুযায়ী, শিশুদের সুরক্ষা দিতে ব্যর্থতার অভিযোগে প্রতিষ্ঠানটি যুক্তরাষ্ট্রে একাধিক মামলার মুখোমুখি হয়েছে।\nরোবলক্সের প্রায় ৪০ শতাংশ খেলোয়াড়ের বয়স ১৩ বছরের নিচে। ২০২০ সালে রোবলক্স কর্পোরেশন জানিয়েছিল, আমেরিকার মোট শিশুদের অর্ধেকই এই প্ল্যাটফর্মটি ব্যবহার করে। ৭৬৪ এবং সিভিএলটির মতো শিশু শোষণকারী গোষ্ঠীগুলো শিশুদের প্রলুব্ধ করার জন্য রোবলক্সে সক্রিয় ছিল। ২০১৮ সাল থেকে যুক্তরাষ্ট্রে অন্তত ৩০ জনকে এই প্ল্যাটফর্মের মাধ্যমে শিশুদের প্রলুব্ধ করে অপহরণ বা যৌন নির্যাতনের অভিযোগে গ্রেপ্তার করা হয়েছে। সম্ভাব্য অনলাইন নিপীড়কদের ধরিয়ে দিতে কিছু ব্যবহারকারী অনলাইন সতর্কতামূলক অভিযানে নেমেছেন। তবে এর মধ্যে কয়েকজনের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ায় রোবলক্স কর্পোরেশন তীব্র বিতর্কের মুখে পড়ে। এর মধ্যে শ্লেপ সবচেয়ে উল্লেখযোগ্য। এছাড়া মাইক্রোট্রানজ্যাকশন, অ্যাডভারগেম ও ব্র্যান্ড অ্যাম্বাসেডর ব্যবহার এবং শিশু গেম ডেভেলপারদের আর্থিক শোষণের অভিযোগেও রোবলক্স সমালোচিত হয়েছে।\nশিশুদের নিরাপত্তা বাড়াতে রোবলক্স কর্পোরেশন কিছু নতুন আপডেট চালু করার পাশাপাশি প্রায় ৩,০০০ মডারেটর নিয়োগ দিয়েছে। ২০২৪ সালে \"সোশ্যাল হ্যাঙ্গআউট\" গেমগুলো ১৩ বছরের বেশি বয়সী খেলোয়াড়দের জন্য সীমাবদ্ধ করা হয়। পাশাপাশি ১৩ বছরের কম বয়সীদের সরাসরি বার্তা পাঠানো স্বয়ংক্রিয়ভাবে বন্ধ রাখতে অভিভাবকীয় নিয়ন্ত্রণ ব্যবস্থা চালু করা হয়। মুখের অবয়ব শনাক্তকরণ বা সরকারি পরিচয়পত্রের মাধ্যমে বয়স যাচাইয়ের ব্যবস্থা যুক্ত করে প্ল্যাটফর্মটি তাদের ফ্রেন্ড সিস্টেম ঢেলে সাজিয়েছে। এছাড়া ২০২৫ সালে শোবার ঘর ও বাথরুমের মতো ব্যক্তিগত স্থানের দৃশ্যযুক্ত সোশ্যাল হ্যাঙ্গআউট গেমগুলো কেবল ১৭ বছ",
+      "original_metadata": {
+        "id": "WP-BN-0cb898fe0477",
+        "topic_id": "T44",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87%20%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE",
+        "revision_or_version": "2026-12-12T10:03:19Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-12T10:03:19Z",
+        "retrieved_at": "2026-12-17T12:39:24.926191+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87%20%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE (page_id=1672010)",
+        "evidence_text_or_permitted_reference": "আমেরিকান ভিডিও গেম কোম্পানি রোবলক্স কর্পোরেশন পরিচালিত মাল্টিপ্লেয়ার গেম প্ল্যাটফর্ম রোবলক্সে শিশুদের নিরাপত্তা নিয়ে ব্যাপক বিতর্ক ও সমালোচনা রয়েছে। এর প্রধান উদ্বেগের বিষয়গুলোর মধ্যে রয়েছে যৌন বিষয়বস্তুর সংস্পর্শ, যৌন নিপীড়ন, রাজনৈতিক চরমপন্থা এবং আর্থিক শোষণ। এসব কারণে বেশ কয়েকটি দেশ প্ল্যাটফর্মটি নিষিদ্ধ করেছে। আগস্ট ২০২৫-এর হিসাব অনুযায়ী, শিশুদের সুরক্ষা দিতে ব্যর্থতার অভিযোগে প্রতিষ্ঠানটি যুক্তরাষ্ট্রে একাধিক মামলার মুখোমুখি হয়েছে।\nরোবলক্সের প্রায় ৪০ শতাংশ খেলোয়াড়ের বয়স ১৩ বছর...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+201C"
+        ],
+        "split_group": "রোবলক্সে শিশু নিরাপত্তা",
+        "split": "unassigned",
+        "content_hash": "0cb898fe0477210d2a66dfea7281410a65800c51ac4f7f54b669cbd96142adf1",
+        "validated_at": "2026-12-17T13:12:52.270172+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-1087cf435356",
+      "original_topic_id": "T44",
+      "text": "বিশ্ব কম্পিউটার সাক্ষরতা দিবস হলো কম্পিউটার সাক্ষরতা প্রচার এবং সকলের জন্য কম্পিউটার ব্যবহার সহজলভ্য করার লক্ষ্যে পালিত একটি দিবস। প্রতি বছর ২ ডিসেম্বর এই দিনটি পালিত হয়। জাতীয় তথ্য প্রযুক্তি ইনস্টিটিউট (এনআইআইটি) নারী ও শিশুদের কম্পিউটার সাক্ষরতা সম্পর্কে শিক্ষিত করে ডিজিটাল বৈষম্য দূর করার লক্ষ্যে এই দিবসটি পালনের সূচনা করে।\n\n\nইতিহাস\nজাতীয় তথ্য প্রযুক্তি ইনস্টিটিউট (NIIT), একটি ভারতীয় বহুজাতিক কর্পোরেশন যা ১৯৮১ সালে রাজেন্দ্র সিং পাওয়ার এবং বিজয় কে. থাদানি দ্বারা প্রতিষ্ঠিত হয়েছিল, ২০০১ সালে তার ২০তম বার্ষিকী উপলক্ষে প্রথম বিশ্ব কম্পিউটার সাক্ষরতা দিবস উদযাপন করে। সেই থেকে প্রতি বছর এই দিবস পালিত হয়ে আসছে।\n\n\nতাৎপর্য\nবিশ্ব কম্পিউটার সাক্ষরতা দিবস আমাদের আধুনিক সমাজে কম্পিউটার সাক্ষরতার গুরুত্বের কথা মনে করিয়ে দেয়। আজ, অনেক মানুষ কম্পিউটার সাক্ষরতা থেকে বঞ্চিত। এই দিনটি সকল ক্ষেত্রে এই ব্যবধানগুলি পূরণ করার জন্য কাজ করা উচিত। সুবিধাবঞ্চিত গোষ্ঠীর নারী এবং যুবসমাজ বেশিরভাগই ডিজিটাল বৈষম্যের সম্মুখীন। ডিজিটাল অর্থনীতিতে অংশগ্রহণ, তথ্য অ্যাক্সেস এবং তাদের সামগ্রিক জীবনযাত্রার মান উন্নত করার জন্য কম্পিউটার সাক্ষরতা অত্যন্ত গুরুত্বপূর্ণ। সেন্টার ফর ইকোনমিক অ্যান্ড সোশ্যাল স্টাডিজ (CES) এর সাম্প্রতিক এক গবেষণায় দেখা গেছে যে ভারতে ১৫ বছরের বেশি বয়সীদের মধ্যে গড়ে মাত্র ১২% ব্যক্তি কম্পিউটার সাক্ষর বা তথ্য ও যোগাযোগ প্রযুক্তিতে (ICT) দক্ষ। এই দিবসটি এমন ব্যক্তিদের কম্পিউটার সাক্ষরতার দক্ষতা উন্নত করতে সাহায্য করার আহ্বান জানায় যাদের কম্পিউটার জ্ঞান অর্জনের সুযোগ নেই। এই দিনটি যোগাযোগ, শিক্ষা বা বিনোদনের জন্য কম্পিউটার দক্ষতার ব্যবহারিক ব্যবহারকে উৎসাহিত করে। বিশ্ব কম্পিউটার সাক্ষরতা দিবস সকলের, তাদের আর্থ-সামাজিক পটভূমি নির্বিশেষে, ডিজিটাল ল্যান্ডস্কেপকে কার্যকরভাবে নেভিগেট করার দক্ষতা এবং সুযোগ নিশ্চিত করার জন্য অব্যাহত প্রচেষ্টার প্রয়োজনীয়তার উপর জোর দেয়।\n\n\nগুরুত্ব\nবর্তমান বিশ্বে শিক্ষার্থীদের জন্য কম্পিউটারের সুদৃঢ় জ্ঞান  খুবই গুরুত্বপূর্ণ।একবিংশ শতাব্দীতে, ",
+      "original_metadata": {
+        "id": "WP-BN-1087cf435356",
+        "topic_id": "T44",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%20%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0%E0%A6%A4%E0%A6%BE%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8",
+        "revision_or_version": "2026-10-31T22:22:01Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-10-31T22:22:01Z",
+        "retrieved_at": "2026-12-17T12:38:08.376993+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%20%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0%E0%A6%A4%E0%A6%BE%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8 (page_id=1567178)",
+        "evidence_text_or_permitted_reference": "বিশ্ব কম্পিউটার সাক্ষরতা দিবস হলো কম্পিউটার সাক্ষরতা প্রচার এবং সকলের জন্য কম্পিউটার ব্যবহার সহজলভ্য করার লক্ষ্যে পালিত একটি দিবস। প্রতি বছর ২ ডিসেম্বর এই দিনটি পালিত হয়। জাতীয় তথ্য প্রযুক্তি ইনস্টিটিউট (এনআইআইটি) নারী ও শিশুদের কম্পিউটার সাক্ষরতা সম্পর্কে শিক্ষিত করে ডিজিটাল বৈষম্য দূর করার লক্ষ্যে এই দিবসটি পালনের সূচনা করে।\n\n\nইতিহাস\nজাতীয় তথ্য প্রযুক্তি ইনস্টিটিউট (NIIT), একটি ভারতীয় বহুজাতিক কর্পোরেশন যা ১৯৮১ সালে রাজেন্দ্র সিং পাওয়ার এবং বিজয় কে. থাদানি দ্বারা প্রতিষ্ঠিত হয়েছিল, ২০০১...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বিশ্ব কম্পিউটার সাক্ষরতা দিবস",
+        "split": "unassigned",
+        "content_hash": "1087cf435356da60f2c9b8cb2f7efdf6a8d425e33fc4f422815c938e614d6ce1",
+        "validated_at": "2026-12-17T13:12:52.308565+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-709ec66ffba7",
+      "original_topic_id": "T45",
+      "text": "তথ্য গোপনীয়তা দিবস (ইউরোপে তথ্য সুরক্ষা দিবস হিসাবে পরিচিত) একটি আন্তর্জাতিক দিবস যা প্রতি বছর ২৮ শে জানুয়ারি পালন করা হয়। উপাত্তের গোপনীয়তা সম্পর্কে সচেতনতা বৃদ্ধি এবং কার্যকরী উপায়ে এটি নিশ্চিত করার উদ্দেশ্যে দিবসটি মার্কিন যুক্তরাষ্ট্র, কানাডা, ইসরায়েল  এবং  ইউরোপীয় দেশে পালন করা হয়।\n\nতথ্য গোপনীয়তা দিবসের শিক্ষামূলক উদ্যোগটি মূলত ব্যবসায়ের পাশাপাশি ব্যবহারকারীদের অনলাইনে তাদের ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষার গুরুত্ব সম্পর্কে সচেতনতা বাড়ানোর দিকে দৃষ্টি নিবদ্ধ করে। পরিবার, গ্রাহক এবং ব্যবসায় গত চার বছরে শিক্ষাগত মনোযোগ বেড়েছে। এই শিক্ষামূলক উদ্যোগের পাশাপাশি তথ্য গোপনীয়তা দিবস এমন কর্মকাণ্ডকে উত্সাহ দেয় যা প্রযুক্তি সরঞ্জামগুলির বিকাশকে উদ্দীপিত করে যা ব্যক্তিগতভাবে সনাক্তযোগ্য তথ্যগুলির উপর স্বতন্ত্র নিয়ন্ত্রণকে প্রচার করে; গোপনীয়তা আইন এবং বিধিমালা অনুসরণ করতে উত্সাহ দেয়।\nব্যক্তিগত তথ্য স্বয়ংক্রিয় প্রক্রিয়াকরণ সম্পর্কিত ব্যক্তি নিরাপত্তা কনভেনশনটি ইউরোপ কাউন্সিল কর্তৃক ২৮শে জানুয়ারি ১৯৮১ সালে স্বাক্ষরিত হয়। প্রযুক্তিগত বিকাশের ফলে সৃষ্ট নতুন আইনি সমস্যাগুলি ফুটে তুলতে এই সম্মেলনটি বর্তমানে হালনাগাদের প্রক্রিয়ায় রয়েছে। সাইবার ক্রাইম সম্পর্কিত কনভেনশনটি তথ্যের অখণ্ডতা এবং একইভাবে সাইবারস্পেসে গোপনীয়তা রক্ষা করে। মানবাধিকার বিষয়ক ইউরোপীয় কনভেনশনের 8 অনুচ্ছেদ দ্বারা তথ্য সুরক্ষাসহ গোপনীয়তাও সুরক্ষিত।\nদিনটি ইউরোপীয় কাউন্সিল কর্তৃক তথ্য সুরক্ষা দিবস হিসাবে প্রথম ২০০৭ সালে পালন করা হয়। এর দুই বছর পরে, ২০০৯-সালে মার্কিন যুক্তরাষ্ট্রের প্রতিনিধিরা ২৮শে জানুয়ারি জাতীয় তথ্য গোপনীয়তা দিবস ঘোষণা করে ৪০২-০ ভোটে হাউস রেজুলেশন এইচআর পাস করেছে। সিনেট রেজোলিউশন পাস করে ২৮ জানুয়ারিকে জাতীয় তথ্য গোপনীয়তা দিবস হিসাবে স্বীকৃতি দিয়েছে। মার্কিন যুক্তরাষ্ট্রের সেনেট ২০১০ এবং ২০১১ সালে তথ্য গোপনীয়তা দিবসকেও স্বীকৃতি দিয়েছে।\n\n\nঅংশগ্রহণকারী প্রতিষ্ঠান সমূহ\n২৮শে জানুয়ারী, ২০১৬ তথ্য গোপনীয়তা এবং সুরক্ষা দিবসের অংশ নেওয়া কয়েকটি সংস্থার মধ্যে রয়েছে; ",
+      "original_metadata": {
+        "id": "WP-BN-709ec66ffba7",
+        "topic_id": "T45",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8",
+        "revision_or_version": "2025-05-30T16:46:05Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-05-30T16:46:05Z",
+        "retrieved_at": "2026-12-17T12:40:24.961429+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8 (page_id=831468)",
+        "evidence_text_or_permitted_reference": "তথ্য গোপনীয়তা দিবস (ইউরোপে তথ্য সুরক্ষা দিবস হিসাবে পরিচিত) একটি আন্তর্জাতিক দিবস যা প্রতি বছর ২৮ শে জানুয়ারি পালন করা হয়। উপাত্তের গোপনীয়তা সম্পর্কে সচেতনতা বৃদ্ধি এবং কার্যকরী উপায়ে এটি নিশ্চিত করার উদ্দেশ্যে দিবসটি মার্কিন যুক্তরাষ্ট্র, কানাডা, ইসরায়েল  এবং  ইউরোপীয় দেশে পালন করা হয়।\n\nতথ্য গোপনীয়তা দিবসের শিক্ষামূলক উদ্যোগটি মূলত ব্যবসায়ের পাশাপাশি ব্যবহারকারীদের অনলাইনে তাদের ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষার গুরুত্ব সম্পর্কে সচেতনতা বাড়ানোর দিকে দৃষ্টি নিবদ্ধ করে। পরিবার, গ্রাহক ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "তথ্য গোপনীয়তা দিবস",
+        "split": "unassigned",
+        "content_hash": "709ec66ffba7c813e4797da315dccbf75215f193d477a514416fcb564c5a59c3",
+        "validated_at": "2026-12-17T13:12:52.916353+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-9ee6eb88e6e5",
+      "original_topic_id": "T45",
+      "text": "তথ্য গোপণীয়তা বা ডাটা গোপণীয়তা বা ডাটা সুরক্ষা হল ডাটা, প্রযুক্তি, জনগণের গোপনীয়তার প্রত্যাশা এবং আইন সংক্রান্ত ও রাজনৈতিক বিষয়াদির সংগ্রহ এবং বিতরণের মধ্যকার সম্পর্ক।\nগোপনীয়তা যেখানে ব্যক্তিগত চিহ্নিতকরন তথ্য বা অন্যান্য স্পর্শকাতর তথ্য সংগ্রহ এবং জমা হয় (ডিজিটালভাবে বা অন্যকোন ভাবে) সেখানেই সম্পর্কযুক্ত। অনুপযু্ক্ত, অকার্যকর অথবা তথ্য উন্মুক্ত নীতি নিয়ন্ত্রণ যেখানে নেই তা হতে পারে গোপনীয়তা সমস্যার প্রধান কারণ। অনেক উৎস থেকে ডাটার গোপনীয়তা সমস্যা তৈরি হতে পারে যেমন:\n\nস্বাস্থ্য সচেতনতা রেকর্ড\nঅপরাধী বিচারের তদন্ত এবং প্রক্রিয়া\nআর্থিক প্রতিষ্ঠান এবং বিনিময়\nআবাসিক এবং ভৌগোলিক রেকর্ড\nগোপনীয়তা ভেদ\nস্থানভিত্তিক সেবা এবং ভৌগোলিক অবস্থান\nডাটা গোপনীয়তার প্রতিদ্বন্দ্বিতা হল ডাটা শেয়ারের সময় ব্যক্তিগত চিহ্নিতকরন তথ্য গোপন রাখার জায়গায়। ডাটা নিরাপত্তা এবং তথ্য নিরাপত্তা শাখা হার্ডওয়্যার, মানব সম্পদ ও সফটওয়্যারের নকশা এবং উপযোগিতার মাধ্যমে এই সমস্যা নিরসনে কাজ করে। যেহেতু ডাটা নিরাপত্তা সম্পর্কিত আইন এবং নীতিমালা প্রতিনিয়তই পরির্বতিত হচ্ছে, তাই প্রতিনিয়ত আইনি পরিবর্তনগুলো গ্রহণ এবং নিরবিচ্ছিন্নভাবে ডাটা গোপনীয়তা এবং নিরাপত্তার নীতিমালার সাথে আপনার সম্মতি পুনমূল্যায়ন করুন।\n\n\nতথ্য গোপনীয়তা\nতথ্য গোপনীয়তা বলতে ব্যক্তিগত বা সংবেদনশীল তথ্যের সুরক্ষা এবং এর সঠিক ব্যবহার নিশ্চিত করাকে বোঝায়। এটি নির্ধারণ করে কোন ব্যক্তি, সংস্থা বা তৃতীয় পক্ষ কোন ধরনের তথ্য সংগ্রহ, সংরক্ষণ এবং ব্যবহার করতে পারবে।\n\n\nতথ্যের ধরন\nতথ্য গোপনীয়তা সাধারণত ব্যক্তিগত তথ্যের সাথে সম্পর্কিত, যা ব্যক্তির পরিচয়, আচরণ, বা অন্যান্য সংবেদনশীল তথ্য অন্তর্ভুক্ত করে।\n\n\nক্যাবল টেলিভিশন\nক্যাবল টেলিভিশনের ক্ষেত্রে তথ্য গোপনীয়তা নিশ্চিত করা গুরুত্বপূর্ণ, কারণ এটি ব্যবহারকারীর দেখা বিষয়বস্তু এবং ব্যক্তিগত অভ্যাস সংরক্ষণের সঙ্গে সম্পর্কিত। উদাহরণস্বরূপ, তৃতীয় পক্ষ সহজেই ইন্টারনেট প্রোটোকল টেলিভিশন (IPTV) ব্যবহারকারীর দেখা অনুষ্ঠানগুলোর তথ্য সংগ্রহ করতে পারে।\nএকটি গবেষণায় দেখা গেছে, দর্শকের অনুমতি ছাড",
+      "original_metadata": {
+        "id": "WP-BN-9ee6eb88e6e5",
+        "topic_id": "T45",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE",
+        "revision_or_version": "2026-12-12T07:47:17Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-12T07:47:17Z",
+        "retrieved_at": "2026-12-17T12:40:21.807755+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%A4%E0%A6%BE (page_id=401650)",
+        "evidence_text_or_permitted_reference": "তথ্য গোপণীয়তা বা ডাটা গোপণীয়তা বা ডাটা সুরক্ষা হল ডাটা, প্রযুক্তি, জনগণের গোপনীয়তার প্রত্যাশা এবং আইন সংক্রান্ত ও রাজনৈতিক বিষয়াদির সংগ্রহ এবং বিতরণের মধ্যকার সম্পর্ক।\nগোপনীয়তা যেখানে ব্যক্তিগত চিহ্নিতকরন তথ্য বা অন্যান্য স্পর্শকাতর তথ্য সংগ্রহ এবং জমা হয় (ডিজিটালভাবে বা অন্যকোন ভাবে) সেখানেই সম্পর্কযুক্ত। অনুপযু্ক্ত, অকার্যকর অথবা তথ্য উন্মুক্ত নীতি নিয়ন্ত্রণ যেখানে নেই তা হতে পারে গোপনীয়তা সমস্যার প্রধান কারণ। অনেক উৎস থেকে ডাটার গোপনীয়তা সমস্যা তৈরি হতে পারে যেমন:\n\nস্বাস্থ্য সচেতনতা ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "তথ্য গোপনীয়তা",
+        "split": "unassigned",
+        "content_hash": "9ee6eb88e6e59086af19dc2f53bf76630d4da17114ea21f5ef2dca7ce0653568",
+        "validated_at": "2026-12-17T13:12:53.148491+00:00"
+      },
+      "inherited_split": "validation"
+    }
+  ]
+}

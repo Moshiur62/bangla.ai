@@ -1,0 +1,918 @@
+{
+  "job_id": "job03",
+  "assigned_agent": "kilo",
+  "topic_ids": [
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-0ad481b1df7e",
+      "original_topic_id": "T11",
+      "text": "ডিজিটাল ব্যাংকিং অনলাইন ব্যাংকিংয়ের দিকে এগিয়ে যাওয়ার বৃহত্তর প্রেক্ষাপটের অংশ, যেখানে ইন্টারনেটের মাধ্যমে ব্যাংকিং পরিষেবা প্রদান করা হয়। প্রথাগত ব্যাংক থেকে ডিজিটাল ব্যাংকিংয়ের দিকে স্থানান্তর ধীরে ধীরে হয়েছে, অব্যাহত রয়েছে এবং ব্যাংকিং পরিষেবা ডিজিটাইজেশনের বিভিন্ন ডিগ্রী দ্বারা গঠিত হয়। ডিজিটাল ব্যাংকিংয়ের মধ্যে উচ্চ স্তরের প্রক্রিয়া অটোমেশন এবং ওয়েব-ভিত্তিক পরিষেবা জড়িত এবং ব্যাংকিং পণ্য সরবরাহ এবং লেনদেন সরবরাহের জন্য ক্রস-প্রাতিষ্ঠানিক পরিষেবা কম্পোজিশন সক্ষম করে এমন এপিআই অন্তর্ভুক্ত থাকতে পারে। এটি ব্যবহারকারীদের ডেস্কটপ, মোবাইল এবং এটিএম পরিষেবাগুলির মাধ্যমে আর্থিক ডেটা অ্যাক্সেস করার ক্ষমতা সরবরাহ করে।\n\n\nবর্ণনা\nএকটি ডিজিটাল ব্যাংক একটি ভার্চুয়াল প্রক্রিয়া প্রতিনিধিত্ব করে যা অনলাইন ব্যাংকিং এবং এর বাইরেও অন্তর্ভুক্ত করে। এন্ড-টু-এন্ড প্ল্যাটফর্ম হিসাবে, ডিজিটাল ব্যাংকিংকে অবশ্যই গ্রাহকদের সামনের প্রান্তটি অন্তর্ভুক্ত করতে হবে, ব্যাংকাররা তাদের সার্ভার এবং অ্যাডমিন কন্ট্রোল প্যানেলের মাধ্যমে দেখেন এবং মিডলওয়্যার যা এই নোডগুলিকে সংযুক্ত করে। পরিশেষে, একটি ডিজিটাল ব্যাংকের সমস্ত পরিষেবা সরবরাহ প্ল্যাটফর্মগুলিতে ব্যাংকিংয়ের সমস্ত কার্যকরী স্তর সহজতর করা উচিত। অন্য কথায়, এটি প্রধান কার্যালয়, শাখা অফিস, অনলাইন পরিষেবা, ব্যাংক কার্ড, এটিএম এবং পয়েন্ট-অফ-সেল (পিওএস) মেশিনের মতো একই ফাংশন থাকতে হবে।\nডিজিটাল ব্যাংকিং কেবল একটি মোবাইল বা অনলাইন প্ল্যাটফর্মের চেয়ে বেশি হওয়ার কারণ হ'ল এতে মিডলওয়্যার সমাধান অন্তর্ভুক্ত রয়েছে। মিডলওয়্যার হ'ল সফ্টওয়্যার যা অন্যান্য অ্যাপ্লিকেশনগুলির সাথে অপারেটিং সিস্টেম বা ডাটাবেসগুলি সংযোগ করে। ঝুঁকি ব্যবস্থাপনা, পণ্য উন্নয়ন এবং বিপণনের মতো আর্থিক শিল্প বিভাগগুলিকে অবশ্যই একটি সম্পূর্ণ ডিজিটাল ব্যাংক হিসাবে বিবেচিত হওয়ার জন্য সকল প্রান্তে অন্তর্ভুক্ত করতে হবে।\n\n\nডিজিটাল ব্যাংকের ইতিহাস\nডিজিটাল ব্যাংকিংয়ের প্রথম রূপগুলি ১৯৬০ এর দশকে এটিএম এবং কার্ডের আবির্ভাবের সময় থেকে শুরু হয়। ১৯৮৮ এর দশকে প্রাথমিক ব্রডব্যান্",
+      "original_metadata": {
+        "id": "WP-BN-0ad481b1df7e",
+        "topic_id": "T11",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A1%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82",
+        "revision_or_version": "2026-09-24T18:23:51Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-09-24T18:23:51Z",
+        "retrieved_at": "2026-12-17T11:02:10.432112+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A1%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82 (page_id=1379248)",
+        "evidence_text_or_permitted_reference": "ডিজিটাল ব্যাংকিং অনলাইন ব্যাংকিংয়ের দিকে এগিয়ে যাওয়ার বৃহত্তর প্রেক্ষাপটের অংশ, যেখানে ইন্টারনেটের মাধ্যমে ব্যাংকিং পরিষেবা প্রদান করা হয়। প্রথাগত ব্যাংক থেকে ডিজিটাল ব্যাংকিংয়ের দিকে স্থানান্তর ধীরে ধীরে হয়েছে, অব্যাহত রয়েছে এবং ব্যাংকিং পরিষেবা ডিজিটাইজেশনের বিভিন্ন ডিগ্রী দ্বারা গঠিত হয়। ডিজিটাল ব্যাংকিংয়ের মধ্যে উচ্চ স্তরের প্রক্রিয়া অটোমেশন এবং ওয়েব-ভিত্তিক পরিষেবা জড়িত এবং ব্যাংকিং পণ্য সরবরাহ এবং লেনদেন সরবরাহের জন্য ক্রস-প্রাতিষ্ঠানিক পরিষেবা কম্পোজিশন সক্ষম করে এমন এপিআই অন্...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ডিজিটাল ব্যাংকিং",
+        "split": "unassigned",
+        "content_hash": "0ad481b1df7e56d9f485cb0b206ee3bd2d2fa63f4bca5584dbaf2b9b74d2bb48",
+        "validated_at": "2026-12-17T13:12:52.247807+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0e7c0c031bc0",
+      "original_topic_id": "T11",
+      "text": "দক্ষিণ এশিয়ায় অন্তর্গত বাংলাদেশ একটি নদীমাতৃক দেশ। জাতীয় নদী রক্ষা কমিশন কর্তৃক প্রকাশিত ''বাংলাদেশের নদ-নদী: সংজ্ঞা ও সংখ্যা'' শীর্ষক গ্রন্থের তথ্যমতে শাখা-প্রশাখাসহ প্রায়  ১,০০৮ টি নদ-নদী বিপুল জলরাশি নিয়ে ২২,১৫৫ কিলোমিটার জায়গা দখল করে দেশের মধ্য দিয়ে প্রবাহিত হয়েছে। বাংলাদেশ পানি উন্নয়ন বোর্ড এর তথ্য মতে ২০১৩ সালে বাংলাদেশের নদ-নদীর সংখ্যা ছিল ৩১০টি । বর্তমানে বাংলাদেশের নদীর সংখ্যা প্রায় ১,০০৮ টি । এ নদ-নদীগুলোর উপনদী ও শাখানদী রয়েছে। উপনদী শাখানদীসহ বাংলাদেশের নদীর মোট দৈর্ঘ্য হলো প্রায় ২২,১৫৫ কিলোমিটার । \nবাংলাদেশের নদীর সংখ্যা কত এটা নিয়ে বিতর্ক রয়েছে। আমাদের সমাজে ও বিসিএস ভিত্তিক বইগুলোতে ৭০০ বা ২৩০ এমনকি ১৩ শত টি এই তথ্য প্রচলিত রয়েছে। তবে বাংলাদেশ পানি উন্নয়ন বোর্ড এর গবেষণা মতে বাংলাদেশের নদীর সংখ্যা ৪০৫ টি ।\nবাংলাদেশের অধিকাংশ এলাকাই শত শত নদীর মাধ্যমে বয়ে আসা পলি মাটি জমে তৈরি হয়েছে। বাংলাদেশের প্রধান প্রধান নদ-নদীসমূহের তালিকা নিম্নে প্রদান করা হল:\n\n\nবাংলাদেশের প্রধান নদ-নদী\n\nবাংলাদেশ নদীমাতৃক দেশ। নদীমাতৃক বাংলাদেশে অসংখ্য নদনদী রয়েছে। এর মধ্যে প্রধান নদ-নদীগুলো হলো:\n\nপদ্মা\nমেঘনা\nযমুনা\nব্রহ্মপুত্র\nসুরমা\nমধুমতি\nকর্ণফুলী\nগড়াই\nতিস্তা\nপশুর\nসাঙ্গু ইত্যাদি।\nএই প্রধান নদ ও নদী গুলোর সংক্ষিপ্ত বিবরণ:\nপদ্মা: পদ্মা নদী ভারত ও ভারতের উত্তরবঙ্গে গঙ্গা এবং বাংলাদেশের পদ্মা নামে পরিচিত। এর উৎপত্তিস্থল মধ্য হিমালয়ের গঙ্গোত্রী হিমবাহ। উত্তর ভারতের কয়েকটি রাজ্য অতিক্রম করে গঙ্গা রাজশাহী জেলা দিয়ে পদ্মা নামে বাংলাদেশের প্রবেশ করেছে। এটি গোয়ালন্দের নিকট ব্রহ্মপুত্রের প্রধান ধারা যমুনার সঙ্গে মিলিত হয়েছে। চাঁদপুরে এসে এ নদী মেঘনার সঙ্গে মিলিত হয়ে বরিশাল ও নোয়াখালী অতিক্রম করে বঙ্গোপসাগরে পতিত হয়েছে। বাংলাদেশের অন্যতম বৃহত্তম নদী গঙ্গা-পদ্মা বিধৌত অঞ্চলের আয়তন ৩৪,১৮৮ বর্গ কিঃমিঃ। পশ্চিম থেকে পূর্বের নিম্ন গঙ্গা অসংখ্য শাখা নদীর মধ্যে উল্লেখযোগ্য হচ্ছে : ভাগীরথী, হুগলি, মাথাভাঙ্গা, ইছামতী, ভৈরব, কুমার, কপোতাক্ষ, নবগঙ্গা, চিত্রা,মধুমতি, আড়িয়াল খ",
+      "original_metadata": {
+        "id": "WP-BN-0e7c0c031bc0",
+        "topic_id": "T11",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%A6-%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
+        "revision_or_version": "2026-12-11T11:42:12Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-11T11:42:12Z",
+        "retrieved_at": "2026-12-17T11:00:27.529165+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%A8%E0%A6%A6-%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0%20%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE (page_id=2651)",
+        "evidence_text_or_permitted_reference": "দক্ষিণ এশিয়ায় অন্তর্গত বাংলাদেশ একটি নদীমাতৃক দেশ। জাতীয় নদী রক্ষা কমিশন কর্তৃক প্রকাশিত ''বাংলাদেশের নদ-নদী: সংজ্ঞা ও সংখ্যা'' শীর্ষক গ্রন্থের তথ্যমতে শাখা-প্রশাখাসহ প্রায়  ১,০০৮ টি নদ-নদী বিপুল জলরাশি নিয়ে ২২,১৫৫ কিলোমিটার জায়গা দখল করে দেশের মধ্য দিয়ে প্রবাহিত হয়েছে। বাংলাদেশ পানি উন্নয়ন বোর্ড এর তথ্য মতে ২০১৩ সালে বাংলাদেশের নদ-নদীর সংখ্যা ছিল ৩১০টি । বর্তমানে বাংলাদেশের নদীর সংখ্যা প্রায় ১,০০৮ টি । এ নদ-নদীগুলোর উপনদী ও শাখানদী রয়েছে। উপনদী শাখানদীসহ বাংলাদেশের নদীর মোট দৈর্ঘ্য হ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "বাংলাদেশের নদ-নদীর তালিকা",
+        "split": "unassigned",
+        "content_hash": "0e7c0c031bc01c758e71ea8716e1b803f987b0bfb0018ffd3616536f0956d0c1",
+        "validated_at": "2026-12-17T13:12:52.274953+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-1a20eb261a9c",
+      "original_topic_id": "T12",
+      "text": "আয়কর গোয়েন্দা ও তদন্ত ইউনিট (আইটিআইআইইউ) বাংলাদেশ সরকারের জাতীয় রাজস্ব বোর্ডের (এনবিআর) অধীন একটি বিশেষায়িত সংস্থা। অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগের অধীনস্থ জাতীয় রাজস্ব বোর্ডের আয়কর অনুবিভাগের প্রশাসনিক সংস্কার, পুনর্গঠন ও সম্প্রসারণ আদেশ অনুযায়ী, অভ্যন্তরীণ সম্পদ বিভাগের ১৯ নভেম্বর ২০২৩ তারিখে আয়কর গোয়েন্দা ও তদন্ত ইউনিট গঠিত হয়।  এটি একটি বিশেষায়িত ইউনিট, যা জাতীয় রাজস্ব বোর্ডের অধীনে পরিচালিত হয়। আয়কর ফাঁকি উদঘাটন ও আয়কর ফাঁকি রোধে গোয়েন্দা কার্যক্রম পরিচালনা করাই এই ইউনিটের উদ্দেশ্য।   আয়কর গোয়েন্দা ও তদন্ত ইউনিট গঠনের ফলে কর প্রশাসনের স্বচ্ছতা ও জবাবদিহিতা বাড়ানো, কর আহরণে দক্ষতা বৃদ্ধি এবং রাষ্ট্রের রাজস্ব খাতে আস্থা সৃষ্টিতে ভূমিকা রাখে। \n\n\nইতিহাস ও পটভূমি\nবাংলাদেশে আয়কর আদায় ও কর ব্যবস্থাপনার স্বচ্ছতা নিশ্চিত করার লক্ষ্যে  অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগের অধীনস্থ জাতীয় রাজস্ব বোর্ডের আয়কর অনুবিভাগের প্রশাসনিক সংস্কার, পুনর্গঠন ও সম্প্রসারণ আদেশ অনুযায়ী ১৯ নভেম্বর ২০২৩ তারিখে আয়কর গোয়েন্দা ও তদন্ত ইউনিট গঠিত হয়।  ২০১০ সালের দিকে আয়কর ফাঁকির ঘটনা বেড়ে যাওয়ায়, সরকার আরও কার্যকর তদন্তের প্রয়োজনে এই ইউনিটের কার্যক্রমকে সম্প্রসারিত করে। এর আগে সাধারণত এনবিআরের নিজস্ব তদন্ত বিভাগ এই ধরনের কার্যক্রম পরিচালনা করত, কিন্তু ক্রমবর্ধমান চাহিদার কারণে একটি স্বতন্ত্র ও দক্ষ ইউনিট গঠনের প্রয়োজনীয়তা দেখা দেয়।  আয়কর গোয়েন্দা ও তদন্ত ইউনিট দেশের গুরুত্বপূর্ণ অর্থনৈতিক খাতগুলোতে কর ফাঁকির তথ্য সংগ্রহ, বিশ্লেষণ ও তদন্ত করে থাকে। ইউনিটটি আধুনিক প্রযুক্তি ব্যবহার করে বড় অংকের লেনদেন ও সম্পদ গোপনের ঘটনা চিহ্নিত করে এবং সংশ্লিষ্ট ব্যক্তিদের বিরুদ্ধে আইনানুগ ব্যবস্থা গ্রহণের জন্য তথ্য সরবরাহ করে। \n\n\nকার্যক্রম\nএই ইউনিট কর ফাঁকি, মিথ্যা তথ্য প্রদান, জালিয়াতি ও অর্থপাচারের মতো অপরাধের তদন্ত করে থাকে। বাংলাদেশের বিভিন্ন স্থান থেকে তথ্য সংগ্রহ, নজরদারি, আর্থিক বিশ্লেষণ, অভিযান ও অনুসন্ধান চালায়। তদন্তের পর প্রমাণ পাওয়া গেলে, সংশ্",
+      "original_metadata": {
+        "id": "WP-BN-1a20eb261a9c",
+        "topic_id": "T12",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%B0%20%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE%20%E0%A6%93%20%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F",
+        "revision_or_version": "2025-08-07T15:51:20Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-08-07T15:51:20Z",
+        "retrieved_at": "2026-12-17T11:02:23.282266+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%B0%20%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE%20%E0%A6%93%20%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4%20%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F (page_id=1566871)",
+        "evidence_text_or_permitted_reference": "আয়কর গোয়েন্দা ও তদন্ত ইউনিট (আইটিআইআইইউ) বাংলাদেশ সরকারের জাতীয় রাজস্ব বোর্ডের (এনবিআর) অধীন একটি বিশেষায়িত সংস্থা। অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগের অধীনস্থ জাতীয় রাজস্ব বোর্ডের আয়কর অনুবিভাগের প্রশাসনিক সংস্কার, পুনর্গঠন ও সম্প্রসারণ আদেশ অনুযায়ী, অভ্যন্তরীণ সম্পদ বিভাগের ১৯ নভেম্বর ২০২৩ তারিখে আয়কর গোয়েন্দা ও তদন্ত ইউনিট গঠিত হয়।  এটি একটি বিশেষায়িত ইউনিট, যা জাতীয় রাজস্ব বোর্ডের অধীনে পরিচালিত হয়। আয়কর ফাঁকি উদঘাটন ও আয়কর ফাঁকি রোধে গোয়েন্দা কার্যক্রম পরিচালনা করাই ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "আয়কর গোয়েন্দা ও তদন্ত ইউনিট",
+        "split": "unassigned",
+        "content_hash": "1a20eb261a9cdb505292cfe949284f0196660dc473ff8749e92d928711cfca0b",
+        "validated_at": "2026-12-17T13:12:52.351274+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-2fb9b309d330",
+      "original_topic_id": "T12",
+      "text": "অন্ধ্রপ্রদেশ (তেলুগু: ఆంధ్ర ప్రదేశ్ তেলুগু: [আন্ধ্র্য প্র্যদেশ্     ] ()) হল ভারতের ২৮টি রাজ্যের একটি। এই রাজ্য ভারতের দক্ষিণ-পূর্ব উপকূল অঞ্চলে অবস্থিত। এই রাজ্যের আয়তন ১,৬০,২০৫ কিমি২ (৬১,৮৫৫ মা২)। এটি আয়তনের হিসেবে ভারতের সপ্তম বৃহত্তম রাজ্য। ২০১১ সালের জনগণনা অনুসারে, অন্ধ্রপ্রদেশের জনসংখ্যা ৪৯,৩৮৬,৭৯৯। জনসংখ্যার হিসেবে এটি দেশের দশম বৃহত্তম রাজ্য। অন্ধ্রপ্রদেশের উত্তরে তেলেঙ্গানা ও ছত্তিশগড়, দক্ষিণে তামিলনাড়ু, উত্তর-পূর্বে ওড়িশা, পশ্চিমে কর্ণাটক ও পূর্বে বঙ্গোপসাগর অবস্থিত। এই রাজ্যের উত্তরপূর্ব দিকে গোদাবরী বদ্বীপ এলাকায় পুদুচেরি কেন্দ্রশাসিত অঞ্চলের ইয়ানাম জেলা (আয়তন ৩০ কিমি২ (১২ মা২)) অবস্থিত।\nঅন্ধ্রপ্রদেশের উপকূলরেখার দৈর্ঘ্য ৯৭২ কিমি (৬০৪ মা)। এটি ভারতের দ্বিতীয় দীর্ঘতম উপকূলরেখা (গুজরাতের পরেই)। অন্ধ্রপ্রদেশ দুটি অঞ্চলে বিভক্ত: উপকূলীয় অন্ধ্র ও রায়ালসীমা। তাই এই রাজ্যকে সীমান্ধ্র নামেও অভিহিত করা হয়ে থাকে। রাজ্যের ১৩টি জেলার মধ্যে ৯টি উপকূলীয় অন্ধ্র এলাকার ও ৪টি রায়ালসীমার। বিশাখাপত্তনম ও বিজয়ওয়াড়া এই রাজ্যের দুটি বৃহত্তম শহর। ১০ বছরের জন্য হায়দ্রাবাদ শহরটি অন্ধ্রপ্রদেশ ও তেলঙ্গানার যৌথ রাজধানী। অন্ধ্রপ্রদেশ ভারতের একমাত্র রাজ্য যার রাজধানী রাজ্যের মূল ভূখণ্ডের বাইরে অবস্থিত। এই রাজ্যের রাজধানী হায়দ্রাবাদ অন্ধ্রপ্রদেশ-তেলঙ্গানা সীমান্ত থেকে ২৫০ কিলোমিটার দূরে অবস্থিত।\nপূর্বঘাট পর্বতমালা, নাল্লামালা বনাঞ্চল, উপকূলীয় সমভূমি এবং গোদাবরী ও কৃষ্ণা নদীর বদ্বীপ অঞ্চল এই রাজ্যের প্রধান ভৌগোলিক বৈশিষ্ট্য। প্রচুর ধান উৎপন্ন হয় বলে এই রাজ্যকে \"ভারতের চালের ঝুড়ি\" বলা হয়। তেলুগু এই রাজ্যের সরকারি ভাষা।এটি ভারতের একটি ধ্রুপদি ভাষা। সাংস্কৃতিক দিক থেকেও এই রাজ্য বেশ সমৃদ্ধ। তিরুমালা মন্দির সহ এখানে অনেক দ্রষ্টব্য স্থান রয়েছে।\n\n\nইতিহাস\n\nবৈদিক সাহিত্যে অন্ধ্রপ্রদেশের উল্লেখ পাওয়া যায়। ঋগ্বেদীয় ঐতরেয় ব্রাহ্মণ (খ্রিস্টপূর্ব ৮০০ অব্দ) অনুসারে, অন্ধ্র জাতি উত্তর ভারত পরিত্যাগ করে দক্ষিণ ভারতে চলে গিয়েছিল। তেলুগু ভাষার মূল উৎসটি দেখা যায় গুন্টুর জেলার ",
+      "original_metadata": {
+        "id": "WP-BN-2fb9b309d330",
+        "topic_id": "T12",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B6",
+        "revision_or_version": "2026-11-26T07:51:34Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-26T07:51:34Z",
+        "retrieved_at": "2026-12-17T11:03:20.123355+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%8D%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B6 (page_id=2940)",
+        "evidence_text_or_permitted_reference": "অন্ধ্রপ্রদেশ (তেলুগু: ఆంధ్ర ప్రదేశ్ তেলুগু: [আন্ধ্র্য প্র্যদেশ্     ] ()) হল ভারতের ২৮টি রাজ্যের একটি। এই রাজ্য ভারতের দক্ষিণ-পূর্ব উপকূল অঞ্চলে অবস্থিত। এই রাজ্যের আয়তন ১,৬০,২০৫ কিমি২ (৬১,৮৫৫ মা২)। এটি আয়তনের হিসেবে ভারতের সপ্তম বৃহত্তম রাজ্য। ২০১১ সালের জনগণনা অনুসারে, অন্ধ্রপ্রদেশের জনসংখ্যা ৪৯,৩৮৬,৭৯৯। জনসংখ্যার হিসেবে এটি দেশের দশম বৃহত্তম রাজ্য। অন্ধ্রপ্রদেশের উত্তরে তেলেঙ্গানা ও ছত্তিশগড়, দক্ষিণে তামিলনাড়ু, উত্তর-পূর্বে ওড়িশা, পশ্চিমে কর্ণাটক ও পূর্বে বঙ্গোপসাগর অবস্থিত। এই রাজ্যের উ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+0C06"
+        ],
+        "split_group": "অন্ধ্রপ্রদেশ",
+        "split": "unassigned",
+        "content_hash": "2fb9b309d330c74479f66597f0256c64f4b8f0e2db850d3724cc32bcdacca127",
+        "validated_at": "2026-12-17T13:12:52.459738+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-02edfae1cf69",
+      "original_topic_id": "T13",
+      "text": "বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয় হলো বাংলাদেশের ৩৭তম সরকারি বিশ্ববিদ্যালয়। এটি দক্ষিণ এশিয়ার দ্বিতীয় এবং বিশ্বের ১২তম মেরিটাইম বিশ্ববিদ্যালয়। নীল অর্থনীতি (ব্লু ইকোনমি) অর্জনের লক্ষ্যে মেরিটাইম বিষয়ক উচ্চতর পড়াশুনার জন্য প্রতিষ্ঠিত বাংলাদেশের প্রথম 'বিশেষায়িত' বিশ্ববিদ্যালয় এটি। পাশাপাশি এখান থেকে মেরিন অফিসার ক্যাডেটদের আন্তর্জাতিক মানসম্পন্ন 'ব্যাচেলর অব মেরিটাইম সায়েন্স' ডিগ্রি দেয়া হয়।\n\n\nইতিহাস\n২০১৩ সালে মেরিন ও মেরিটাইম সংশ্লিষ্ট উচ্চ শিক্ষার জন্য বাংলাদেশের প্রথম এবং একমাত্র বিশেষায়িত সরকারি বিশ্ববিদ্যালয় হিসেবে বঙ্গবন্ধু শেখ মুজিবুর রহমান মেরিটাইম ইউনিভার্সিটি, বাংলাদেশ প্রতিষ্ঠিত হয়। বিশ্ববিদ্যালয়ে প্রথমবারের মতো স্নাতক (সম্মান) শ্রেণী চালুর অংশ হিসেবে ৩ জানুয়ারি ২০১৭ তারিখে বিশ্ববিদ্যালয়ের মিরপুর পল্লবীস্থ অস্থায়ী ক্যাম্পাসে ধরিত্রী ও সমুদ্রবিজ্ঞান অনুষদ এর অধীনে বিএসসি (অনার্স) ইন ওশানোগ্রাফি এর ১ম ব্যাচের ওরিয়েন্টেশন প্রোগ্রাম অনুষ্ঠিত হয়।\n২০১৯ সালের জুলাই মাসে থেকে চট্টগ্রামে ১০৬.৬ একর জমির উপর স্থায়ী ক্যাম্পাস নির্মাণের কাজ শুরু হয়েছে। ২০২১ সালে প্রথম ধাপে এবং ২০২৫ সালে দ্বিতীয় ধাপে পূর্ণাঙ্গ ক্যাম্পাস নির্মাণ সম্পন্ন হবে। এক্ষেত্রে প্রায় ১ হাজার কোটি টাকা ব্যয় করা হচ্ছে।\nএটি বাংলাদেশের ৩৭ তম সরকারি বিশ্ববিদ্যালয়। ২০১৮ সালে বিএসসি ইন নেভাল আর্কিটেকচার এন্ড অফশোর ইন্জিনিয়ারিং এর প্রথম ব্যাচের ক্লাস শুরু হয়। ২০১৯ সালে আরো দুইটি প্রোগ্রামের ক্লাস শুরু হয়। এলএলবি ইন মেরিটাইম ল এবং বিবিএ ইন পোর্ট ম্যানেজমেন্ট এন্ড লজিটিক্স। ২০২০ সালে বিএসসি ইন মেরিটাইম ফিশারিজ এর প্রথম ব্যাচের ভর্তি এবং ক্লাস শুরু হয়।\n২০২৫ সালের ১৩ ফেব্রুয়ারি বাংলাদেশের অন্তর্বর্তীকালীন সরকার অধ্যাদেশ জারি করে বিশ্ববিদ্যালয়টির নাম বঙ্গবন্ধু শেখ মুজিবুর রহমান মেরিটাইম ইউনিভার্সিটি থেকে পরিবর্তন করে বাংলাদেশ মেরিটাইম ইউনিভার্সিটি  নামকরণ করে।\n\n\nউপাচার্যদের তালিকা\n\n\nঅনুষদসমূহ\n\nসামুদ্রিক মাৎস্যবিজ্ঞান, নিরাপদ জাহাজ চলাচল ব্যবস্থাপনা ও প্রশাসন, নৌ-প্রকৌশল ও প্রযুক্তি, ",
+      "original_metadata": {
+        "id": "WP-BN-02edfae1cf69",
+        "topic_id": "T13",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%AE%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC",
+        "revision_or_version": "2026-09-06T13:34:18Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-09-06T13:34:18Z",
+        "retrieved_at": "2026-12-17T11:07:02.953857+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%AE%20%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC (page_id=684986)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয় হলো বাংলাদেশের ৩৭তম সরকারি বিশ্ববিদ্যালয়। এটি দক্ষিণ এশিয়ার দ্বিতীয় এবং বিশ্বের ১২তম মেরিটাইম বিশ্ববিদ্যালয়। নীল অর্থনীতি (ব্লু ইকোনমি) অর্জনের লক্ষ্যে মেরিটাইম বিষয়ক উচ্চতর পড়াশুনার জন্য প্রতিষ্ঠিত বাংলাদেশের প্রথম 'বিশেষায়িত' বিশ্ববিদ্যালয় এটি। পাশাপাশি এখান থেকে মেরিন অফিসার ক্যাডেটদের আন্তর্জাতিক মানসম্পন্ন 'ব্যাচেলর অব মেরিটাইম সায়েন্স' ডিগ্রি দেয়া হয়।\n\n\nইতিহাস\n২০১৩ সালে মেরিন ও মেরিটাইম সংশ্লিষ্ট উচ্চ শিক্ষার জন্য বাংলাদেশের প্রথম এবং একমাত্র বিশ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+200D"
+        ],
+        "split_group": "বাংলাদেশ মেরিটাইম বিশ্ববিদ্যালয়",
+        "split": "unassigned",
+        "content_hash": "02edfae1cf699c1785e138adcaf11c04ea484e253cf3c0489a63b6cefa6d2e71",
+        "validated_at": "2026-12-17T13:12:52.219757+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-074440f89958",
+      "original_topic_id": "T13",
+      "text": "ইডেন মহিলা কলেজ বাংলাদেশের রাজধানী ঢাকা শহরে অবস্থিত একটি সরকারি মহিলা মহাবিদ্যালয়। সচরাচর একে ইডেন কলেজ বলা হয়। এটি ঢাকার আজিমপুর এলাকায় অবস্থিত। এই কলেজটি প্রাচীন, ১৮৭৩ খ্রিস্টাব্দে প্রতিষ্ঠিত। এটি তৎকালীন বেঙ্গল প্রেসিডেন্সির বা বাংলা প্রদেশে উচ্চ শিক্ষার জন্য প্রথম মহিলা কলেজ। ১৯৬৩ খ্রিস্টাব্দে বর্তমান ক্যাম্পাসে স্থানান্তরিত হয়। এই কলেজ ঢাকা বিশ্ববিদ্যালয়ের সন্নিকটে অবস্থিত। এটি ২০২৬ সাল থেকে ঢাকা সেন্ট্রাল ইউনিভার্সিটি এর সাথে সংযুক্ত হয়ে ইডেন কলেজ ক্যাম্পাস হিসেবে কার্যক্রম পরিচালিত হচ্ছে।\n\n\nইতিহাস\n\nইডেন মহিলা কলেজ শুভসাধিনী সভা নামীয় একটি সমাজসেবামূলক সংগঠন কর্তৃক ব্রাহ্ম মেয়েদের জন্য ১৮৭৩ সালে ঢাকার ফরাশগঞ্জে একটি স্কুল প্রতিষ্ঠিত হয়। ১৮৭৮ সালে স্কুলটি অপর একটি মেয়েদের স্কুলের সাথে একীভূত হয়ে ঢাকা ফিমেল স্কুলে রূপান্তরিত হয়। সে বছর স্কুলটি সরকারি ব্যবস্থাপনায় দেওয়ার উদ্যোগ গ্রহণ করা হয় এবং গভর্নর স্যার অ্যাসলি ইডেনের নামানুসারে এর নতুন নামকরণ হয় ইডেন গার্লস স্কুল। স্কুলটি লক্ষ্মীবাজার এলাকায় কার্যক্রম শুরু করে। ইডেন গার্লস স্কুল ছিল বাংলায় মেয়েদের প্রথম স্কুল এবং ১৮৯৬ সালে এর ছাত্রী ছিল ১৩০ জন। সরকার এটিকে পূর্ববাংলা ও আসাম প্রদেশের উচ্চমান বিদ্যালয় হিসেবে স্বীকৃতি দেয়। ১৮৯৭ সালের ভূমিকম্পে ভবনটি ক্ষতিগ্রস্ত হলে স্কুলটি সাময়িকভাবে একটি বাড়িতে এবং কিছুদিন পর সদরঘাট এলাকায় পর্তুগিজ ব্যবসায়ীদের একটি বাণিজ্যিক ভবনে স্থানান্তরিত হয়। স্কুলটিতে ১৯২৬ সালে একাদশ ও দ্বাদশ শ্রেণির ক্লাস শুরু হয়। সে থেকে এটি ইডেন উচ্চ বালিকা বিদ্যালয় ও উচ্চ মাধ্যমিক কলেজ নাম ধারণ করে। শেরে বাংলা এ.কে ফজলুল হকের উদ্যোগে কলেজটি আবদুল গণি রোডে একটি ভবনে স্থানান্তরিত হয়। ভবনটি পরবর্তীকালে ইডেন বিল্ডিং নামে পরিচিত হয়। ১৯৪৭ সালে সরকার ইডেন বিল্ডিং-এ নতুন প্রাদেশিক সচিবালয় প্রতিষ্ঠার সিদ্ধান্ত নিলে কলেজটি কার্জন হলের একটি অংশে স্থানান্তরিত হয়। কলেজের সাথে কামরুন্নেছা স্কুলকে একীভূত করার পরিকল্পনা অনুযায়ী কলেজটি আবার স্কুল চত্বরে স্থানান্তরিত হয়। অবশেষে ১৯৫৮ সালে ",
+      "original_metadata": {
+        "id": "WP-BN-074440f89958",
+        "topic_id": "T13",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%A1%E0%A7%87%E0%A6%A8%20%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE%20%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C",
+        "revision_or_version": "2026-12-11T20:16:44Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-12-11T20:16:44Z",
+        "retrieved_at": "2026-12-17T11:09:08.238514+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%87%E0%A6%A1%E0%A7%87%E0%A6%A8%20%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE%20%E0%A6%95%E0%A6%B2%E0%A7%87%E0%A6%9C (page_id=4126)",
+        "evidence_text_or_permitted_reference": "ইডেন মহিলা কলেজ বাংলাদেশের রাজধানী ঢাকা শহরে অবস্থিত একটি সরকারি মহিলা মহাবিদ্যালয়। সচরাচর একে ইডেন কলেজ বলা হয়। এটি ঢাকার আজিমপুর এলাকায় অবস্থিত। এই কলেজটি প্রাচীন, ১৮৭৩ খ্রিস্টাব্দে প্রতিষ্ঠিত। এটি তৎকালীন বেঙ্গল প্রেসিডেন্সির বা বাংলা প্রদেশে উচ্চ শিক্ষার জন্য প্রথম মহিলা কলেজ। ১৯৬৩ খ্রিস্টাব্দে বর্তমান ক্যাম্পাসে স্থানান্তরিত হয়। এই কলেজ ঢাকা বিশ্ববিদ্যালয়ের সন্নিকটে অবস্থিত। এটি ২০২৬ সাল থেকে ঢাকা সেন্ট্রাল ইউনিভার্সিটি এর সাথে সংযুক্ত হয়ে ইডেন কলেজ ক্যাম্পাস হিসেবে কার্যক্রম পরিচালিত...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2019"
+        ],
+        "split_group": "ইডেন মহিলা কলেজ",
+        "split": "unassigned",
+        "content_hash": "074440f899585ccee4def8bf8becb05ad2266a689681a639dec318d4ea07fad2",
+        "validated_at": "2026-12-17T13:12:52.233751+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-04624a8afc2e",
+      "original_topic_id": "T14",
+      "text": "ফ্রিল্যান্সার.কম হলো বিশ্বব্যাপী সমাদৃত মুক্তপেশাজীবীদের জন্য অনলাইন মার্কেট প্লেসের ওয়েবসাইট। ওয়েবসাইটটির কর্মীরা এর মাধ্যমে বিভিন্ন কোম্পানির কাজ অনলাইনের মাধ্যমে ঘরে বসেই করতে পারে। এটি ২০০৯ সালে অস্ট্রেলিয়ার সিডনিতে প্রতিষ্ঠিত হয়। বর্তমানে এটির কার্যালয় লন্ডন, ম্যানিলা, ভ্যানকুভার এবং বুয়েনোস আইরেস ও রয়েছে।\n\n\nবর্ণনা\nফ্রিল্যান্সার ডট কম হলো একধরনের অনলাইন মার্কেট প্লেস যেখানে ঘরে বসেই বিদেশি বড় বড় কোম্পানিদের কাজ করা যায়। এই সাইটটি তাদের কর্মীদের নির্দিষ্ট প্রক্রিয়ার মাধ্যমে কাজ দিয়ে থাকে।\nফ্রিল্যান্সার ডট কম তাদের কর্মীদের প্রতি মাসে কাজের ১০% করে আর্থিক মূল্য পরিশোধ করে থাকে।\nওয়েবসাইটটির অধিকাংশ ব্যবহারকারী হচ্ছে ভারত, যুক্তরাষ্ট্র, ফিলিপাইন, পাকিস্তান এবং যুক্তরাজ্যের, কিন্তু এটির ব্যবহারকারী বিশ্বের ২৪৭টি দেশ, রাজ্য ও এলাকায় ছড়িয়ে রয়েছে।\nওয়েবসাইটটি বিশ্বের বিভিন্ন কোম্পানি থেকে শীর্ষ তিন ধরনের কাজ পেয়ে থাকে। যার মধ্যে ৩৪% আইটি ও সফটওয়্যার, ৩১% ডিজাইন, মিডিয়া ও স্থাপত্য এবং ১৩% লেখা ও কন্টেন্ট তৈরির অনুরোধ পেয়ে থাকে। কোম্পানিটির কার্যালয় বর্তমানে ম্যানিলা, সিডনি, ভানকোভার, ব্রিটিশ কলাম্বিয়া, কানাডা, বুয়েন্স আয়ার্স, লন্ডন এবং জাকার্তায় রয়েছে।\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ\nদাপ্তরিক ওয়েবসাইট",
+      "original_metadata": {
+        "id": "WP-BN-04624a8afc2e",
+        "topic_id": "T14",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BE%E0%A6%B0.%E0%A6%95%E0%A6%AE",
+        "revision_or_version": "2025-08-14T19:53:01Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-08-14T19:53:01Z",
+        "retrieved_at": "2026-12-17T11:12:40.887697+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BE%E0%A6%B0.%E0%A6%95%E0%A6%AE (page_id=790517)",
+        "evidence_text_or_permitted_reference": "ফ্রিল্যান্সার.কম হলো বিশ্বব্যাপী সমাদৃত মুক্তপেশাজীবীদের জন্য অনলাইন মার্কেট প্লেসের ওয়েবসাইট। ওয়েবসাইটটির কর্মীরা এর মাধ্যমে বিভিন্ন কোম্পানির কাজ অনলাইনের মাধ্যমে ঘরে বসেই করতে পারে। এটি ২০০৯ সালে অস্ট্রেলিয়ার সিডনিতে প্রতিষ্ঠিত হয়। বর্তমানে এটির কার্যালয় লন্ডন, ম্যানিলা, ভ্যানকুভার এবং বুয়েনোস আইরেস ও রয়েছে।\n\n\nবর্ণনা\nফ্রিল্যান্সার ডট কম হলো একধরনের অনলাইন মার্কেট প্লেস যেখানে ঘরে বসেই বিদেশি বড় বড় কোম্পানিদের কাজ করা যায়। এই সাইটটি তাদের কর্মীদের নির্দিষ্ট প্রক্রিয়ার মাধ্যমে কাজ দি...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ফ্রিল্যান্সার.কম",
+        "split": "unassigned",
+        "content_hash": "04624a8afc2e96e8ac6bf5ba0ad5fe495e3da8fe13d185efe9975f326f258058",
+        "validated_at": "2026-12-17T13:12:52.226337+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-10658cc88f6d",
+      "original_topic_id": "T14",
+      "text": "বিশ্ব ক্রেতা অধিকার দিবস বা বিশ্ব ভোক্তা অধিকার দিবস হলো ক্রেতাদের অধিকার ও সুরক্ষার স্বার্থে পালিত একটি আন্তর্জাতিক দিবস। প্রতি বছর ১৫ মার্চ দিনটি পালিত হয়। এই দিনটি প্রথম উদযাপিত হয় ১৯৮৩ সালে। ১৯৬২ সালের এই দিনটিতেই মার্কিন প্রেসিডেন্ট জন এফ কেনেডি ক্রেতাদের অধিকারকে স্বীকৃতি জানিয়ে মার্কিন কংগ্রেসে এই বিষয়ে ভাষণ দিয়েছিলেন।\n\n\nইতিহাস\nবিশ্ব ভোক্তা অধিকার দিবস (WCRD) বিশ্বব্যাপী ভোক্তা সুরক্ষা এবং ক্ষমতায়নের জন্য লড়াই করা ব্যক্তি এবং সংস্থার সম্মিলিত প্রচেষ্টার একটি প্রমাণ। যদিও এটি প্রথমবারের মতো ১৯৮৩ সালে পালিত হয়েছিল, এর শিকড় আরও বিস্তৃত, ১৯৬২ সালে একটি গুরুত্বপূর্ণ মুহূর্তের দিকে ফিরে যায়।\n১৯৬২: এই বছরটি ভোক্তা অধিকারের ইতিহাসে একটি গুরুত্বপূর্ণ মোড়। ১৫ মার্চ, মার্কিন যুক্তরাষ্ট্রের রাষ্ট্রপতি জন এফ. কেনেডি মার্কিন কংগ্রেসে একটি বিশেষ বার্তা প্রদান করেন। এই ভাষণের ঐতিহাসিক তাৎপর্য রয়েছে কারণ এটি প্রথমবারের মতো কোনও বিশ্বনেতা ভোক্তা অধিকারের বিষয়টিকে আনুষ্ঠানিকভাবে স্বীকৃতি দিয়েছেন এবং প্রকাশ্যে এর গুরুত্ব তুলে ধরেছেন।\n১৯৮৩: প্রথম বিশ্ব ভোক্তা অধিকার দিবস: রাষ্ট্রপতি কেনেডির ভাষণের একুশ বছর পর, ১৫ মার্চকে আনুষ্ঠানিকভাবে বিশ্ব ভোক্তা অধিকার দিবস হিসেবে মনোনীত করা হয় । এটি ভোক্তা সুরক্ষার ইতিহাসে একটি গুরুত্বপূর্ণ মাইলফলক হিসেবে চিহ্নিত, যা বিশ্বব্যাপী ভোক্তা অধিকার উদযাপন এবং তাদের গুরুত্ব প্রচারের জন্য একটি বার্ষিক প্ল্যাটফর্ম প্রতিষ্ঠা করে।\nমাইলফলক উদযাপন: বছরের পর বছর ধরে, বিশ্ব ভোক্তা অধিকার দিবস (WCRD) ভোক্তা সুরক্ষায় অগ্রগতি প্রদর্শনের জন্য একটি গুরুত্বপূর্ণ প্ল্যাটফর্ম হয়ে উঠেছে। এটি সম্মিলিত পদক্ষেপের মাধ্যমে অর্জিত বিজয়কে স্বীকৃতি দেওয়ার এবং অসামান্য চ্যালেঞ্জ মোকাবেলার প্রতিশ্রুতি পুনর্নবীকরণের একটি সুযোগ হিসেবে কাজ করে।\nWCRD-তে উদযাপিত কিছু উল্লেখযোগ্য মাইলফলক এখানে দেওয়া হল:\n১৯৮৫ সালে জাতিসংঘের ভোক্তা সুরক্ষা নির্দেশিকা জাতীয় ভোক্তা সুরক্ষা নীতির জন্য একটি কাঠামো প্রদান করে।\n২০১০ সালে সামাজিক দায়বদ্ধতা সম্পর্কিত আন্তর্জাতিক মান ISO 260",
+      "original_metadata": {
+        "id": "WP-BN-10658cc88f6d",
+        "topic_id": "T14",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%20%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A4%E0%A6%BE%20%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8",
+        "revision_or_version": "2026-10-08T23:10:39Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-10-08T23:10:39Z",
+        "retrieved_at": "2026-12-17T11:13:09.992099+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%20%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A4%E0%A6%BE%20%E0%A6%85%E0%A6%A7%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8 (page_id=1524380)",
+        "evidence_text_or_permitted_reference": "বিশ্ব ক্রেতা অধিকার দিবস বা বিশ্ব ভোক্তা অধিকার দিবস হলো ক্রেতাদের অধিকার ও সুরক্ষার স্বার্থে পালিত একটি আন্তর্জাতিক দিবস। প্রতি বছর ১৫ মার্চ দিনটি পালিত হয়। এই দিনটি প্রথম উদযাপিত হয় ১৯৮৩ সালে। ১৯৬২ সালের এই দিনটিতেই মার্কিন প্রেসিডেন্ট জন এফ কেনেডি ক্রেতাদের অধিকারকে স্বীকৃতি জানিয়ে মার্কিন কংগ্রেসে এই বিষয়ে ভাষণ দিয়েছিলেন।\n\n\nইতিহাস\nবিশ্ব ভোক্তা অধিকার দিবস (WCRD) বিশ্বব্যাপী ভোক্তা সুরক্ষা এবং ক্ষমতায়নের জন্য লড়াই করা ব্যক্তি এবং সংস্থার সম্মিলিত প্রচেষ্টার একটি প্রমাণ। যদিও এটি প্রথমব...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018"
+        ],
+        "split_group": "বিশ্ব ক্রেতা অধিকার দিবস",
+        "split": "unassigned",
+        "content_hash": "10658cc88f6d2a904d51c34cde8dba0288fdeedb1ab006d39cc50908c129428e",
+        "validated_at": "2026-12-17T13:12:52.307378+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-16405692e6f5",
+      "original_topic_id": "T15",
+      "text": "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট বাংলাদেশের সর্ব বৃহৎ একটি গবেষণা প্রতিষ্ঠান যা ২০৫ টির ও বেশি কৃষি বিষয়ক ফসলের গবেষণা কার্যক্রম পরিচালনা করে। প্রতিষ্ঠানটি জয়দেবপুর, গাজীপুরে অবস্থিত। এই প্রতিষ্ঠানটি ডা.কাজী এম বদরুদ্দোজা দ্বারা স্থাপিত হয়েছে।\n\n\nইতিহাস ও গঠন\n১৮৮০ সালে ব্রিটিশ ফেমিন কমিশনের রিপোর্টের ভিত্তিতে 'বেঙ্গল ল্যান্ড রেকর্ডস ডিপার্টমেন্ট' প্রতিষ্ঠিত হয়। পরবর্তীতে কৃষি বিভাগকে এই ডিপার্টমেন্টের আওতামুক্ত করে 'পরমাণু কৃষি গবেষণাগার' প্রতিষ্ঠা করা হয়। রাষ্ট্রপতির আদেশ নং ৩২- বাংলাদেশ কৃষি গবেষণা পরিষদ আদেশ, ১৯৭৩ বলে ৫ এপ্রিল, ১৯৭৩ সালে এই প্রতিষ্ঠানের নাম ‘বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট’ এ পরিবর্তন করে স্বায়ত্তশাসিত করা হয়। \n\n\nকার্যক্রমসমূহ\nমাটি ও পানির বিজ্ঞান ভিত্তিক ব্যবস্থাপনার মাধ্যমে উদ্ভাবিত ফসলের বিভিন্ন জাতের মূল্যায়ন।\nকৃষিক্ষেত্রে উদ্ভূত সমস্যা সমাধানে বিভিন্ন অঞ্চলে গবেষণা কেন্দ্র, উপকেন্দ্র, প্রকল্প এলাকা এবং খামার প্রতিষ্ঠা করা।\nদক্ষতার সাথে কৃষি কার্যক্রম পরিচালনার জন্য কৃষকদের প্রয়োজনীয় তথ্য সরবরাহ করা।\n\n\nউইং সমূহ\nগবেষণা উইং\nসেবা ও সরবরাহ উইং\nপ্রশিক্ষণ ও যোগাযোগ উইং\nপরিকল্পনা ও মূল্যায়ন উইং\n\n\nউৎপাদন কত শতাংশ\nকন্দাল ফসল গবেষণা কেন্দ্র\nউদ্যানতত্ত্ব গবেষণা কেন্দ্র\nতৈল বীজ গবেষণা কেন্দ্র\nউদ্ভিদ কৌলি সম্পদ কেন্দ্র\n\n\nগবেষণা বিভাগসমূহ\nমৃত্তিকা বিজ্ঞান বিভাগ\nকৃষিতত্ত্ব বিভাগ\nকৃষি পরিসংখ্যান এবং তথ্য ও যোগাযোগ প্রযুক্তি বিভাগ\nসরেজমিন গবেষণা বিভাগ\nউদ্ভিদ রোগতত্ত্ব বিভাগ\nউদ্ভিদ প্রজনন বিভাগ\nকৃষি অর্থনীতি বিভাগ\nমেশিনারী মেরামত ও রক্ষণাবেক্ষণ বিভাগ\nফার্ম মেশিনারী বিভাগ\nপোস্টহারভেস্ট টেকনোলজি বিভাগ\nসেচ ও পানি ব্যবস্থাপনা বিভাগ\nবীজ প্রযুক্তি বিভাগ\nখামার বিভাগ\nউদ্ভিদ শারীরতত্ত্ব বিভাগ\nকীটতত্ত্ব বিভাগ\nজীব প্রযুক্তি বিভাগ\nঅনিষ্টকারী মেরুদন্ডী প্রাণী বিভাগ\n\n\nউপাদানভুক্ত কৃষি কলেজ\nবাংলাদেশ কৃষি ইনস্টিটিউট\nপটুয়াখালী কৃষি কলেজ\nহাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়\n\n\nদন গবেষণা কেন্দ্র\nকন্দ শস্য গবেষণা কেন্দ্র\nগম গবেষণা কেন্দ্র\nউদ্যান পালন সংক্রা",
+      "original_metadata": {
+        "id": "WP-BN-16405692e6f5",
+        "topic_id": "T15",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%20%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE%20%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F",
+        "revision_or_version": "2026-08-28T08:21:42Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-28T08:21:42Z",
+        "retrieved_at": "2026-12-17T00:59:30.606303+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%20%E0%A6%97%E0%A6%AC%E0%A7%87%E0%A6%B7%E0%A6%A3%E0%A6%BE%20%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%89%E0%A6%9F (page_id=77085)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট বাংলাদেশের সর্ব বৃহৎ একটি গবেষণা প্রতিষ্ঠান যা ২০৫ টির ও বেশি কৃষি বিষয়ক ফসলের গবেষণা কার্যক্রম পরিচালনা করে। প্রতিষ্ঠানটি জয়দেবপুর, গাজীপুরে অবস্থিত। এই প্রতিষ্ঠানটি ডা.কাজী এম বদরুদ্দোজা দ্বারা স্থাপিত হয়েছে।\n\n\nইতিহাস ও গঠন\n১৮৮০ সালে ব্রিটিশ ফেমিন কমিশনের রিপোর্টের ভিত্তিতে 'বেঙ্গল ল্যান্ড রেকর্ডস ডিপার্টমেন্ট' প্রতিষ্ঠিত হয়। পরবর্তীতে কৃষি বিভাগকে এই ডিপার্টমেন্টের আওতামুক্ত করে 'পরমাণু কৃষি গবেষণাগার' প্রতিষ্ঠা করা হয়। রাষ্ট্রপতির আদেশ নং ৩২- বাংলাদেশ কৃষ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018"
+        ],
+        "split_group": "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট",
+        "split": "unassigned",
+        "content_hash": "16405692e6f5868b820998cdcf7592ba06424062e0e9f45f8592ecd5ef675466",
+        "validated_at": "2026-12-17T13:12:52.322699+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-1e2e36446f1f",
+      "original_topic_id": "T15",
+      "text": "জাতীয় কৃষি পুরস্কার (পূর্বনাম: রাষ্ট্রপতি কৃষি উন্নয়ন পদক এবং বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার) বাংলাদেশের একটি পুরস্কার। কৃষি ক্ষেত্রে উল্লেখযোগ্য অবদান রাখার স্বীকৃতিস্বরুপ ব্যক্তি ও প্রতিষ্ঠানকে এই পুরস্কার প্রদান করা হয়। এই পুরস্কার বাংলাদেশের কৃষি মন্ত্রণালয়ের অধীনে ১৯৭৩ সাল থেকে প্রদান করা শুরু হয়। ২০২৪ সালে আওয়ামী লীগ সরকার পতনের পর বঙ্গবন্ধুর এই নামে পুরস্কার দেওয়া বাতিল ঘোষণা করা হয়।\n\n\nইতিহাস\nকৃষি ক্ষেত্রে সার্বিক উন্নয়নের লক্ষ্যে কৃষি সংশ্লিষ্ট ব্যক্তি বা প্রতিষ্ঠানকে কৃষি খাতে নতুন নতুন জ্ঞান অর্জন, কৃষি প্রযুক্তি উদ্ভাবন এবং সম্প্রসারনের ক্ষেত্রে বিশেষ ভূমিকা পালনে উৎসাহিত করার উদ্দেশ্যে এই পুরস্কার প্রবর্তন করা হয়।\n\n১৯৭৩ সালে রাষ্ট্রপতির আদেশ নং ২৯/১৯৭৩ এর মাধ্যমে “বঙ্গবন্ধু পুরস্কার তহবিল” গঠন করা হয়\n১৯৭৬ সালে উক্ত আদেশ বাতিল করে রাষ্ট্রপতির পুরস্কার তহবিল অধ্যাদেশ, ১৯৭৬ প্রবর্তন করা হয়\nবিভিন্ন পর্যায়ে এই পুরস্কারের নাম পরিবর্তন বা সংশোধন এর পর ৯ জুলাই ২০০৯ তারিখে ২০০৯ সনের ৩৯ নং আইন দ্বারা “জাতীয় কৃষি পুরস্কার তহবিল” সংশোধন করে “বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার তহবিল” করা হয়।\n২২ ডিসেম্বর ২০১৬ তারিখ “বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার ট্রাস্ট আইন, ২০১৬” পাশ হয়\nআইন অনুযায়ী প্রতি বছর এ পুরস্কার দেয়ার বিধান থাকলেও বাংলা ১৩৮৩ (ইংরেজি ১৯৭৬-১৯৭৭) হতে কৃষি পুরস্কার প্রদান করা হয়\n\n\nপুরস্কার\nপ্রত্যেক পদকপ্রাপ্তদের পদক ও সনদের পাশাপাশি, স্বর্ণ পদকপ্রাপ্তদের ২৫ হাজার টাকা, রৌপ্য পদকপ্রাপ্তদের ১৫ হাজার ও ব্রোঞ্জ পদকপ্রাপ্তদের সাড়ে ৭ হাজার টাকার চেক প্রদান করা হয়।\n\n\nবাছাই প্রক্রিয়া\nবঙ্গবন্ধু কৃষি পুরস্কার বোর্ড অফ ট্রাস্টের একটি নির্দিষ্ট  প্রক্রিয়া অনুসরণ করে মন্ত্রিপরিষদ বিভাগ ও কৃষি মন্ত্রণালয় “বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার” প্রদান করে থাকে। পুরস্কারের বিজ্ঞপ্তি প্রকাশের পর মনোনয়ন প্রদানকারী যোগ্য সংস্থা ও ব্যক্তিগণ নীতিমালা অনুযায়ী পুরস্কার পাওয়ার যোগ্য প্রার্থীদের নামের তালিকা উপজেলা মনোনয়ন কমিটির নিকট যাচাই বাছাইয়ের জন্য প্রেরণ করে। এরপর নীত",
+      "original_metadata": {
+        "id": "WP-BN-1e2e36446f1f",
+        "topic_id": "T15",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0",
+        "revision_or_version": "2026-09-26T20:05:47Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-09-26T20:05:47Z",
+        "retrieved_at": "2026-12-17T00:59:07.018075+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%95%E0%A7%83%E0%A6%B7%E0%A6%BF%20%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0 (page_id=406318)",
+        "evidence_text_or_permitted_reference": "জাতীয় কৃষি পুরস্কার (পূর্বনাম: রাষ্ট্রপতি কৃষি উন্নয়ন পদক এবং বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার) বাংলাদেশের একটি পুরস্কার। কৃষি ক্ষেত্রে উল্লেখযোগ্য অবদান রাখার স্বীকৃতিস্বরুপ ব্যক্তি ও প্রতিষ্ঠানকে এই পুরস্কার প্রদান করা হয়। এই পুরস্কার বাংলাদেশের কৃষি মন্ত্রণালয়ের অধীনে ১৯৭৩ সাল থেকে প্রদান করা শুরু হয়। ২০২৪ সালে আওয়ামী লীগ সরকার পতনের পর বঙ্গবন্ধুর এই নামে পুরস্কার দেওয়া বাতিল ঘোষণা করা হয়।\n\n\nইতিহাস\nকৃষি ক্ষেত্রে সার্বিক উন্নয়নের লক্ষ্যে কৃষি সংশ্লিষ্ট ব্যক্তি বা প্রতিষ্ঠানকে কৃষি খাতে ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+201C",
+          "list_or_disambiguation_page"
+        ],
+        "split_group": "জাতীয় কৃষি পুরস্কার",
+        "split": "unassigned",
+        "content_hash": "1e2e36446f1f5bb8cc83f96c3b9cf4f65982c093186e657c91d5841aff748945",
+        "validated_at": "2026-12-17T13:12:52.368800+00:00"
+      },
+      "inherited_split": "train"
+    }
+  ]
+}

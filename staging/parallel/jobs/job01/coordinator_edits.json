@@ -1,0 +1,19 @@
+{
+  "editor": "codex",
+  "reviewer_type": "automated",
+  "original_response": "response.agent_original.json",
+  "changes": [
+    {
+      "document_id": "WP-BN-04e129328356",
+      "reason": "Corrected rejection based solely on current national borders; historical Bengal belongs to scope."
+    },
+    {
+      "document_id": "WP-BN-0ca445705e99",
+      "reason": "Removed mixed Kannada/Bengali ordinal question and unreviewed historical ranking; no QA substituted."
+    },
+    {
+      "document_id": "WP-BN-0429b6d4a1df",
+      "reason": "Corrected question grammar and removed overstatement of source Article 70 commentary."
+    }
+  ]
+}

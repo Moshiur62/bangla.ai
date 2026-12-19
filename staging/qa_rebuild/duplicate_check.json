@@ -1,0 +1,14 @@
+{
+  "total_candidates": 20,
+  "eval_overlap_ids": [],
+  "near_duplicate_pairs": [],
+  "overlap_method": "source URL + split_group + original source hash + normalized answer against evaluation text; within-sample answer similarity >= 0.85",
+  "existing_source_split_memberships": {
+    "train": 15,
+    "test": 2,
+    "validation": 3
+  },
+  "preserved_release_files": 1167,
+  "changed_release_files": [],
+  "all_candidates_excluded_from_training": true
+}

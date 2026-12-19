@@ -1,0 +1,15 @@
+{
+  "editor": "codex",
+  "reviewer_type": "automated",
+  "original_response": "response.agent_original.json",
+  "changes": [
+    {
+      "document_id": "WP-BN-1295c000ed95",
+      "reason": "Restored the exact source wording and omitted a leading fragment so the answer is a verbatim substring of the evidence; the definition meaning is unchanged."
+    },
+    {
+      "document_id": "WP-BN-0f7701af66b0",
+      "reason": "Replaced the Arabic-script word in the answer with the source Bengali ক্রিকেট; the prior answer was not a substring because of that script intrusion."
+    }
+  ]
+}

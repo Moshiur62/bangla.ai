@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+staging/parallel/.cline_env/
+staging/parallel/.opencode_env/
+staging/parallel/.opencode_try/
+staging/parallel/locks/
+*.log

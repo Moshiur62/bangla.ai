@@ -1,0 +1,118 @@
+{
+  "job_id": "job05",
+  "reviewer_agent": "opencode",
+  "records": [
+    {
+      "document_id": "WP-BN-17d3c4c75729",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Astronomy article about exoplanet Kepler-11d and the transit method; not maternal/child/adolescent health (T21) or any T21-T25 topic, and no Bangladesh relevance.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1e3fce1821ee",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Generic encyclopedia article on birth (process, birth certificates, birthdays, illegitimacy, astrology); not Bangladesh maternal/child health services and no supported T21 subtopic.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1e8aa0ebb377",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Indian Bollywood film article (Kaho Naa Pyaar Hai); entertainment/foreign biography, not Bangladesh mental-health information; a plot mention of depression does not support T22.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-20d7a141b482",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Bangladeshi romantic-action film (2012); entertainment content, not mental-health services/information for T22.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-00f1b7c2d22b",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T23",
+      "proposed_subtopic": "Public examinations (PSC, JSC, SSC)",
+      "mapping_rationale": "Describes Bangladesh's Board of Intermediate and Secondary Education, Dhaka, empowered to conduct and develop public examinations at secondary and higher-secondary level; fits T23 School Education.",
+      "evidence_text": "মাধ্যমিক ও উচ্চ মাধ্যমিক স্তরের পাবলিক পরীক্ষাসমূহ পরিচালনা ও উন্নয়নের জন্যে ক্ষমতাপ্রাপ্ত শিক্ষাপ্রতিষ্ঠান",
+      "issues": [],
+      "optional_question": "ঢাকা মাধ্যমিক ও উচ্চ মাধ্যমিক শিক্ষা বোর্ড কোন স্তরের পাবলিক পরীক্ষা পরিচালনা ও উন্নয়ন করে?",
+      "optional_answer": "মাধ্যমিক ও উচ্চ মাধ্যমিক স্তরের পাবলিক পরীক্ষাসমূহ"
+    },
+    {
+      "document_id": "WP-BN-1ee7ccf88f28",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Generic global primary-school article (ISCED, entry ages); not Bangladesh curriculum/examinations and no supported T23 subtopic.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0baa1bf12313",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Profile of one Kamil madrasa in Kushtia, Bangladesh; not Bangladesh higher-education system/admissions/scholarships and a madrasa is not a public/private university, so no supported T24 subtopic.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1590a5d54c40",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "India's University Grants Commission; foreign (India) higher-education regulator, not Bangladesh (T24).",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-02e61bccd2a3",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Generic health-education article; not vocational/technical skills (T25) and no supported subtopic.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0e8387fdd360",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Generic child-development article (developmental stages birth to adolescence); not Bangladesh maternal/child health services and no supported T21 subtopic.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    }
+  ],
+  "missing_topics": [],
+  "summary": "Of 10 job05 documents (T21-T25), only the BISE Dhaka board document passed, mapped to T23 Public examinations (PSC, JSC, SSC). The rest are foreign/entertainment/generic encyclopedia content with no supported Bangladesh taxonomy fit; all topic IDs T21-T25 appear in input so none are missing."
+}

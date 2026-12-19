@@ -1,0 +1,915 @@
+{
+  "job_id": "job04",
+  "assigned_agent": "codex",
+  "topic_ids": [
+    "T16",
+    "T17",
+    "T18",
+    "T19",
+    "T20"
+  ],
+  "taxonomy": {
+    "T01": {
+      "name_en": "History",
+      "name_bn": "ইতিহাস",
+      "subtopics": [
+        "Ancient Bengal & kingdoms",
+        "Medieval Bengal & Sultanate",
+        "Mughal & colonial Bengal",
+        "Pakistan period (1947-1971)",
+        "Post-independence Bangladesh (1971-present)"
+      ]
+    },
+    "T02": {
+      "name_en": "Language Movement & Liberation War",
+      "name_bn": "ভাষা আন্দোলন ও মুক্তিযুদ্ধ",
+      "subtopics": [
+        "1952 Language Movement",
+        "Six-point movement & 1970 election",
+        "Liberation War 1971",
+        "Martyrs & martyrs memorials",
+        "Victory Day & Independence Day"
+      ]
+    },
+    "T03": {
+      "name_en": "Geography",
+      "name_bn": "ভূগোল",
+      "subtopics": [
+        "Administrative divisions & districts",
+        "Rivers & river systems",
+        "Climate & seasons",
+        "Natural resources & minerals",
+        "Border & coastline"
+      ]
+    },
+    "T04": {
+      "name_en": "Constitution",
+      "name_bn": "সংবিধান",
+      "subtopics": [
+        "Constitution of Bangladesh 1972",
+        "Fundamental rights",
+        "Amendments",
+        "Judiciary structure",
+        "Citizenship"
+      ]
+    },
+    "T05": {
+      "name_en": "Government & Local Administration",
+      "name_bn": "সরকার ও স্থানীয় প্রশাসন",
+      "subtopics": [
+        "President & Prime Minister",
+        "Ministries & divisions",
+        "District administration",
+        "Union Parishad & local bodies",
+        "Civil service"
+      ]
+    },
+    "T06": {
+      "name_en": "Citizen Services",
+      "name_bn": "নাগরিক সেবা",
+      "subtopics": [
+        "National ID (NID)",
+        "Birth & death registration",
+        "Passport",
+        "E-TIN & citizen portal",
+        "Public service commission"
+      ]
+    },
+    "T07": {
+      "name_en": "Law & Legal Aid",
+      "name_bn": "আইন ও আইনি সহায়তা",
+      "subtopics": [
+        "Criminal law & procedure",
+        "Family law",
+        "Property law",
+        "Legal aid & courts",
+        "Human rights law"
+      ]
+    },
+    "T08": {
+      "name_en": "Elections",
+      "name_bn": "নির্বাচন",
+      "subtopics": [
+        "Election Commission",
+        "Voter registration",
+        "General elections",
+        "Local government elections",
+        "Electoral laws & code of conduct"
+      ]
+    },
+    "T09": {
+      "name_en": "Economy",
+      "name_bn": "অর্থনীতি",
+      "subtopics": [
+        "GDP & economic growth",
+        "Inflation & cost of living",
+        "Major industries",
+        "Foreign trade & remittance",
+        "Budget & fiscal policy"
+      ]
+    },
+    "T10": {
+      "name_en": "Banking & Personal Finance",
+      "name_bn": "ব্যাংকিং ও ব্যক্তিগত অর্থ ব্যবস্থাপনা",
+      "subtopics": [
+        "Bank accounts & deposits",
+        "Loans & credit",
+        "Islamic banking",
+        "Central bank (Bangladesh Bank)",
+        "Personal savings & investment"
+      ]
+    },
+    "T11": {
+      "name_en": "Digital Payments",
+      "name_bn": "ডিজিটাল পেমেন্ট",
+      "subtopics": [
+        "Mobile financial services (bKash, Nagad, Rocket)",
+        "Internet banking & cards",
+        "QR payments",
+        "Digital wallets & fintech",
+        "Payment security & fraud"
+      ]
+    },
+    "T12": {
+      "name_en": "Tax & Customs",
+      "name_bn": "কর ও কাস্টমস",
+      "subtopics": [
+        "Income tax",
+        "VAT",
+        "Customs duty",
+        "Tax filing & returns",
+        "Tax exemptions & incentives"
+      ]
+    },
+    "T13": {
+      "name_en": "Entrepreneurship",
+      "name_bn": "উদ্যোক্তা",
+      "subtopics": [
+        "Business registration",
+        "Startup ecosystem",
+        "Funding & venture capital",
+        "Women entrepreneurs",
+        "Business regulations"
+      ]
+    },
+    "T14": {
+      "name_en": "E-commerce",
+      "name_bn": "ই-কমার্স",
+      "subtopics": [
+        "Online marketplaces",
+        "Consumer rights in e-commerce",
+        "Digital marketing",
+        "Delivery & logistics",
+        "E-commerce law"
+      ]
+    },
+    "T15": {
+      "name_en": "Agriculture",
+      "name_bn": "কৃষি",
+      "subtopics": [
+        "Crop cultivation",
+        "Irrigation",
+        "Fertilizer & seeds",
+        "Agricultural credit",
+        "Farm machinery"
+      ]
+    },
+    "T16": {
+      "name_en": "Fisheries",
+      "name_bn": "মৎস্য",
+      "subtopics": [
+        "Fish culture",
+        "Capture fisheries",
+        "Fish species",
+        "Fish processing & export",
+        "Fisheries conservation"
+      ]
+    },
+    "T17": {
+      "name_en": "Livestock",
+      "name_bn": "পশুসম্পদ",
+      "subtopics": [
+        "Cattle & dairy",
+        "Poultry",
+        "Goat & sheep",
+        "Veterinary services",
+        "Animal feed & breed"
+      ]
+    },
+    "T18": {
+      "name_en": "Food & Nutrition",
+      "name_bn": "খাদ্য ও পুষ্টি",
+      "subtopics": [
+        "Traditional Bengali food",
+        "Balanced diet",
+        "Malnutrition",
+        "Food safety",
+        "School feeding programs"
+      ]
+    },
+    "T19": {
+      "name_en": "General Health",
+      "name_bn": "স্বাস্থ্য",
+      "subtopics": [
+        "Common diseases",
+        "Preventive care",
+        "Hospitals & clinics",
+        "Medicines & pharmacies",
+        "Health insurance"
+      ]
+    },
+    "T20": {
+      "name_en": "Healthcare & Emergency Assistance",
+      "name_bn": "স্বাস্থ্যসেবা ও জরুরি সহায়তা",
+      "subtopics": [
+        "Emergency services (999, ambulance)",
+        "First aid",
+        "Blood donation",
+        "Disaster health response",
+        "Health helplines"
+      ]
+    },
+    "T21": {
+      "name_en": "Maternal/Child/Adolescent Health",
+      "name_bn": "মাতৃ/শিশু/কিশোর স্বাস্থ্য",
+      "subtopics": [
+        "Maternal care",
+        "Child vaccination",
+        "Adolescent health",
+        "Family planning",
+        "Nutrition for mother & child"
+      ]
+    },
+    "T22": {
+      "name_en": "Mental Health",
+      "name_bn": "মানসিক স্বাস্থ্য",
+      "subtopics": [
+        "Depression & anxiety",
+        "Stress management",
+        "Counseling services",
+        "Suicide prevention",
+        "Mental health institutions"
+      ]
+    },
+    "T23": {
+      "name_en": "School Education",
+      "name_bn": "স্কুল শিক্ষা",
+      "subtopics": [
+        "Primary & secondary curriculum",
+        "Public examinations (PSC, JSC, SSC)",
+        "Textbooks (NCTB)",
+        "Teacher training",
+        "School admission"
+      ]
+    },
+    "T24": {
+      "name_en": "Higher Education",
+      "name_bn": "উচ্চশিক্ষা",
+      "subtopics": [
+        "Universities (public & private)",
+        "Admission tests",
+        "Degree programs",
+        "Research & grants",
+        "Scholarships for higher studies"
+      ]
+    },
+    "T25": {
+      "name_en": "Vocational Skills",
+      "name_bn": "কর্মমুখী শিক্ষা ও দক্ষতা",
+      "subtopics": [
+        "Technical education",
+        "Skill development programs",
+        "IT & computer skills",
+        "Language courses",
+        "Apprenticeship"
+      ]
+    },
+    "T26": {
+      "name_en": "Scholarships",
+      "name_bn": "বৃত্তি",
+      "subtopics": [
+        "Government scholarships",
+        "Merit-based scholarships",
+        "Overseas scholarships",
+        "Application process",
+        "Eligibility & renewal"
+      ]
+    },
+    "T27": {
+      "name_en": "Careers",
+      "name_bn": "ক্যারিয়ার",
+      "subtopics": [
+        "Job markets",
+        "Government jobs (B PSC, BCS)",
+        "Private sector jobs",
+        "Resume & interview",
+        "Career counseling"
+      ]
+    },
+    "T28": {
+      "name_en": "Labour Rights",
+      "name_bn": "শ্রম অধিকার",
+      "subtopics": [
+        "Labor law",
+        "Minimum wage",
+        "Working conditions",
+        "Trade unions",
+        "Occupational safety"
+      ]
+    },
+    "T29": {
+      "name_en": "Migration",
+      "name_bn": " অভিবাসন",
+      "subtopics": [
+        "Overseas employment",
+        "Passport & visa",
+        "Remittance",
+        "Migration risks & protection",
+        "Reintegration of returnees"
+      ]
+    },
+    "T30": {
+      "name_en": "Bengali Language & Grammar",
+      "name_bn": "বাংলা ভাষা ও ব্যাকরণ",
+      "subtopics": [
+        "Bangla alphabet & script",
+        "Grammar rules",
+        "Spelling & orthography",
+        "Punctuation",
+        "Standard vs colloquial"
+      ]
+    },
+    "T31": {
+      "name_en": "Bengali Literature",
+      "name_bn": "বাংলা সাহিত্য",
+      "subtopics": [
+        "Classical literature",
+        "Modern literature",
+        "Poets & writers",
+        "Novels & short stories",
+        "Rabindranath Tagore & Nazrul"
+      ]
+    },
+    "T32": {
+      "name_en": "Dialects/Banglish/Translation",
+      "name_bn": "উপভাষা/বাংলিশ/অনুবাদ",
+      "subtopics": [
+        "Regional dialects (Sylheti, Chittagonian, etc.)",
+        "Banglish transliteration",
+        "Bangla-English translation",
+        "Language variation",
+        "Dialect preservation"
+      ]
+    },
+    "T33": {
+      "name_en": "Culture & Heritage",
+      "name_bn": "সংস্কৃতি ও ঐতিহ্য",
+      "subtopics": [
+        "Festivals (Pohela Boishakh, etc.)",
+        "Music & dance",
+        "Arts & crafts",
+        "Cultural institutions",
+        "Intangible heritage"
+      ]
+    },
+    "T34": {
+      "name_en": "Religion & Harmony",
+      "name_bn": "ধর্ম ও সম্প্রীতি",
+      "subtopics": [
+        "Islam in Bangladesh",
+        "Hinduism & other religions",
+        "Religious festivals",
+        "Communal harmony",
+        "Religious institutions"
+      ]
+    },
+    "T35": {
+      "name_en": "Society & Communities",
+      "name_bn": "সমাজ ও সম্প্রদায়",
+      "subtopics": [
+        "Family structure",
+        "Social customs",
+        "Community organizations",
+        "Social stratification",
+        "NGOs & civil society"
+      ]
+    },
+    "T36": {
+      "name_en": "Rights & Inclusion",
+      "name_bn": "অধিকার ও অন্তর্ভুক্তি",
+      "subtopics": [
+        "Women's rights",
+        "Children's rights",
+        "Person with disabilities",
+        "Ethnic minorities",
+        "LGBTQ+ rights (contextual)"
+      ]
+    },
+    "T37": {
+      "name_en": "Tourism",
+      "name_bn": "পর্যটন",
+      "subtopics": [
+        "Tourist destinations",
+        "Heritage sites",
+        "Hotels & accommodation",
+        "Travel tips",
+        "Tourism police"
+      ]
+    },
+    "T38": {
+      "name_en": "Transport",
+      "name_bn": "পরিবহন",
+      "subtopics": [
+        "Road transport",
+        "Railways",
+        "Water transport",
+        "Aviation",
+        "Traffic rules & licenses"
+      ]
+    },
+    "T39": {
+      "name_en": "Land & Housing",
+      "name_bn": "ভূমি ও আবাস",
+      "subtopics": [
+        "Land ownership & deeds",
+        "Land registration",
+        "Housing schemes",
+        "Property disputes",
+        "Land survey"
+      ]
+    },
+    "T40": {
+      "name_en": "Energy",
+      "name_bn": "বিদ্যুৎ ও জ্বালানি",
+      "subtopics": [
+        "Electricity generation",
+        "Gas & petroleum",
+        "Renewable energy",
+        "Load shedding",
+        "Energy billing"
+      ]
+    },
+    "T41": {
+      "name_en": "Water & Sanitation",
+      "name_bn": "পানি ও স্যানিটেশন",
+      "subtopics": [
+        "Drinking water",
+        "Sanitation & toilets",
+        "Waste management",
+        "Arsenic contamination",
+        "Water supply boards"
+      ]
+    },
+    "T42": {
+      "name_en": "Environment & Biodiversity",
+      "name_bn": "পরিবেশ ও জৈববৈচিত্র্য",
+      "subtopics": [
+        "Forests & wildlife",
+        "Pollution",
+        "Wetlands & rivers",
+        "Endangered species",
+        "Environmental law"
+      ]
+    },
+    "T43": {
+      "name_en": "Climate & Disasters",
+      "name_bn": "জলবায়ু ও দুর্যোগ",
+      "subtopics": [
+        "Cyclones & storms",
+        "Floods & river erosion",
+        "Climate change impacts",
+        "Disaster management",
+        "Shelter & early warning"
+      ]
+    },
+    "T44": {
+      "name_en": "Digital Literacy",
+      "name_bn": "ডিজিটল সাক্ষরতা",
+      "subtopics": [
+        "Basic computer skills",
+        "Internet use",
+        "Mobile phone use",
+        "Online safety basics",
+        "Digital inclusion"
+      ]
+    },
+    "T45": {
+      "name_en": "Cybersecurity & Privacy",
+      "name_bn": "সাইবার নিরাপত্তা ও গোপনীয়তা",
+      "subtopics": [
+        "Online fraud & scams",
+        "Data privacy",
+        "Social media safety",
+        "Cyber law (ICT Act)",
+        "Password & account security"
+      ]
+    },
+    "T46": {
+      "name_en": "Software/AI/IoT",
+      "name_bn": "সফটওয়্যার/এআই/আইওটি",
+      "subtopics": [
+        "Software industry",
+        "Artificial intelligence",
+        "Internet of Things",
+        "Freelancing & outsourcing",
+        "Tech startups"
+      ]
+    },
+    "T47": {
+      "name_en": "Industry",
+      "name_bn": "শিল্প",
+      "subtopics": [
+        "Garments & textiles",
+        "Pharmaceuticals",
+        "Shipbuilding",
+        "Leather & footwear",
+        "Industrial policy"
+      ]
+    },
+    "T48": {
+      "name_en": "Science & Mathematics",
+      "name_bn": "বিজ্ঞান ও গণিত",
+      "subtopics": [
+        "Basic science",
+        "Mathematics education",
+        "Scientific research",
+        "Science museums",
+        "STEM careers"
+      ]
+    },
+    "T49": {
+      "name_en": "Sports",
+      "name_bn": "খেলাধুলা",
+      "subtopics": [
+        "Cricket",
+        "Football",
+        "Traditional games",
+        "National sports bodies",
+        "Sports events"
+      ]
+    },
+    "T50": {
+      "name_en": "Media Literacy & Fact-checking",
+      "name_bn": "মিডিয়া সাক্ষরতা ও তথ্য যাচাই",
+      "subtopics": [
+        "News sources",
+        "Fake news & misinformation",
+        "Fact-checking methods",
+        "Media ethics",
+        "Digital media literacy"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "document_id": "WP-BN-04a328127ef1",
+      "original_topic_id": "T16",
+      "text": "চৈতা নদী ইছামতি নদী থেকে উৎপন্ন হয়ে গাইঘাটায় যমুনা নদীতে মিলিত হয়ছে। নদীর দৈর্ঘ্য ৪০ কিমি। নদীটি বর্তমানে উৎস মুখে ইছামতি নদী থেকে বিছিন্ন হয়ে পড়েছে এছাড়া নদীটিতে পলি জমে নদীর স্বাভাবিক গতি হারিয়েছে। চৈতা নদীর কিছু স্থানে নদী গর্ভে চাষাবাদ চলছে এবং নদীর পাড় ভেঙ্গে, গতিপথ রুদ্ধ করে মাছের ভেড়ি নির্মাণ ও মাছ চাষ হচ্ছে। গ্রীষ্মকালে নদী গর্ভে গবাদিপশুর খাবার প্রচুর পাওয়া যায়। এই নদীটির সঙ্গে গাইঘাটা এলাকার আর একটি গুরুত্বপূর্ণ চালুন্দিয়া নদী যুক্ত রয়েছে।\n\n\nনদীর প্রবাহ\nচৈতা নদীটি গঙ্গা নদী ব্যবস্থার অন্তর্গত। নদীটি মোট ৪০ কিলোমিটার অতিক্রম করে গাইঘাটায় যমুনা নদীর সঙ্গে মিলিত হয়েছে। নদীটি প্রবাহ পথে গোপালনগর, টালিখোলা, ক্ষেদাইতলা, চৈতাপাড়া,খড়ুয়া রাজাপুর, কিনারমাঠ, রাজাপুর,খড়েরমাঠ,চৌগাছা,রামপুর প্রভৃতি গ্রাম অতিক্রম করেছে। এই সমস্ত গ্রামের নদীর তীরবর্তী জমির কৃষি কাজ নদীর সঙ্গে যুক্ত। নদীটির প্রবাহে গাইঘাটা থেকে খড়ুয়া রাজাপুর গ্রামের উত্তর অংশ পর্যন্ত জোয়ার ভাটার প্রভাব দেখা যায়।\n\n\nবন্যা\nনদীটি প্রতি বছর অববাহিকা এলাকায় বর্ষার সময় বন্যার সৃষ্টি করে। নদীটিতে প্রচুর পলি জমার কারণে বন্যার সৃষ্টি হয়। ২০০০ সালের আগস্ট-সেপ্টেম্বর মাসে এই নদীর তীরবর্তী অঞ্চলে এক ভয়ঙ্কর বন্যা হয়। এই বন্যা এই এতদাঞ্চলের মানুষের কাছে ২০০০ সালের বন্যা নামে পরিচিত। ২০১০ ও ২০১৫ সালেও নদীটির দুই কূল প্লাবিত হয়েছিল। প্রতি বছর নদীর জলের প্লাবনে জমির ফসল নষ্ট হয়। বর্তমানে নদীটি সংস্কারের দাবি উঠেছে।\n\n\nজীববৈচিত্র্য\nমিষ্টি জলের মাছ যথেষ্ট পরিমাণে রয়েছে, যেমন- শোল, ল্যাটা, মাগুর, শিঙি, কই, নয়না, পাকাল, গ্রাস কার্প, রুই, মৃগেল, কুচে, পুটি, খলসে, ইত্যাদি। এছাড়া জলচর পাখি যেমন- বক, পানকৌরি, শামুকখোল, বুনোহাস পাওয়া যায়। এই নদী সংলগ্ন বিলে শীতকালে  পরিযাই পাখি আসে।\n\n\nতথ্যসূত্র\n\n\nবহিঃসংযোগ",
+      "original_metadata": {
+        "id": "WP-BN-04a328127ef1",
+        "topic_id": "T16",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9A%E0%A7%88%E0%A6%A4%E0%A6%BE%20%E0%A6%A8%E0%A6%A6%E0%A7%80",
+        "revision_or_version": "2023-07-06T07:51:56Z",
+        "source_published_at": null,
+        "source_updated_at": "2023-07-06T07:51:56Z",
+        "retrieved_at": "2026-12-17T11:16:13.261567+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9A%E0%A7%88%E0%A6%A4%E0%A6%BE%20%E0%A6%A8%E0%A6%A6%E0%A7%80 (page_id=473949)",
+        "evidence_text_or_permitted_reference": "চৈতা নদী ইছামতি নদী থেকে উৎপন্ন হয়ে গাইঘাটায় যমুনা নদীতে মিলিত হয়ছে। নদীর দৈর্ঘ্য ৪০ কিমি। নদীটি বর্তমানে উৎস মুখে ইছামতি নদী থেকে বিছিন্ন হয়ে পড়েছে এছাড়া নদীটিতে পলি জমে নদীর স্বাভাবিক গতি হারিয়েছে। চৈতা নদীর কিছু স্থানে নদী গর্ভে চাষাবাদ চলছে এবং নদীর পাড় ভেঙ্গে, গতিপথ রুদ্ধ করে মাছের ভেড়ি নির্মাণ ও মাছ চাষ হচ্ছে। গ্রীষ্মকালে নদী গর্ভে গবাদিপশুর খাবার প্রচুর পাওয়া যায়। এই নদীটির সঙ্গে গাইঘাটা এলাকার আর একটি গুরুত্বপূর্ণ চালুন্দিয়া নদী যুক্ত রয়েছে।\n\n\nনদীর প্রবাহ\nচৈতা নদীটি গঙ্গা নদ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "চৈতা নদী",
+        "split": "unassigned",
+        "content_hash": "04a328127ef13edee0c789537cec486f75d597d974787fac3b9d66d712cb7388",
+        "validated_at": "2026-12-17T13:12:52.226746+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-071bda262791",
+      "original_topic_id": "T16",
+      "text": "ডলু নদী বা টংকাবতী নদী বাংলাদেশের পূর্ব-পাহাড়ি অঞ্চলের বান্দরবান ও চট্টগ্রাম জেলার একটি নদী। নদীটির দৈর্ঘ্য ৫৩ কিলোমিটার, গড় প্রস্থ ৪৬ মিটার এবং নদীটির প্রকৃতি সর্পিলাকার। বাংলাদেশ পানি উন্নয়ন বোর্ড বা \"পাউবো\" কর্তৃক ডলু নদীর প্রদত্ত পরিচিতি নম্বর পূর্ব-পাহাড়ি অঞ্চলের নদী নং ০৬। এটি পার্বত্য বান্দরবান থেকে প্রবাহিত হয় চট্টগ্রাম জেলার লোহাগাড়া উপজেলার ইউনিয়নের মধ্য দিয়ে এবং আরো কয়েকটি ইউনিয়নের প্রবেশ করে সাতকানিয়া উপজেলা প্রবাহিত হয়ে সাঙ্গু নদীতে পতিত হয়েছে। এই নদীর উল্লেখযোগ্য কয়েকটি স্থান হল সাতকানিয়ার সামিয়ার পাড়া, লোহাগাড়ার পুটিবিলা, হাফেজ পাড়া, আধুনগর ইউনিয়ন, গারাংগিয়া ইত্যাদি।\nবাঙালি লেখক শহীদুল জহির রচিত তৃতীয় গল্পসংকলনের শিরোনাম ডলু নদীর হাওয়া ও অন্যান্য গল্প (২০০৪) ডলু নদীর থেকে নেয়া।\n\n\nআরও দেখুন\nবাংলাদেশের নদীর তালিকা\nবাংলাদেশের বড় নদীসমূহ\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-071bda262791",
+        "topic_id": "T16",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A1%E0%A6%B2%E0%A7%81%20%E0%A6%A8%E0%A6%A6%E0%A7%80",
+        "revision_or_version": "2026-06-22T07:29:18Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-06-22T07:29:18Z",
+        "retrieved_at": "2026-12-17T11:16:15.849935+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A1%E0%A6%B2%E0%A7%81%20%E0%A6%A8%E0%A6%A6%E0%A7%80 (page_id=556432)",
+        "evidence_text_or_permitted_reference": "ডলু নদী বা টংকাবতী নদী বাংলাদেশের পূর্ব-পাহাড়ি অঞ্চলের বান্দরবান ও চট্টগ্রাম জেলার একটি নদী। নদীটির দৈর্ঘ্য ৫৩ কিলোমিটার, গড় প্রস্থ ৪৬ মিটার এবং নদীটির প্রকৃতি সর্পিলাকার। বাংলাদেশ পানি উন্নয়ন বোর্ড বা \"পাউবো\" কর্তৃক ডলু নদীর প্রদত্ত পরিচিতি নম্বর পূর্ব-পাহাড়ি অঞ্চলের নদী নং ০৬। এটি পার্বত্য বান্দরবান থেকে প্রবাহিত হয় চট্টগ্রাম জেলার লোহাগাড়া উপজেলার ইউনিয়নের মধ্য দিয়ে এবং আরো কয়েকটি ইউনিয়নের প্রবেশ করে সাতকানিয়া উপজেলা প্রবাহিত হয়ে সাঙ্গু নদীতে পতিত হয়েছে। এই নদীর উল্লেখযোগ্য কয়েক...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "ডলু নদী",
+        "split": "unassigned",
+        "content_hash": "071bda262791c6222bc83e96ce11e24e629daf94e1a6820fb55f66249e8614f5",
+        "validated_at": "2026-12-17T13:12:52.232445+00:00"
+      },
+      "inherited_split": "validation"
+    },
+    {
+      "document_id": "WP-BN-43f5e54b1103",
+      "original_topic_id": "T17",
+      "text": "সূরা বাকারা, কুরআনের সবচেয়ে দীর্ঘতম সূরা, আয়াত সংখ্যা ২৮৬, মাসহাফে এটি সূরা ফাতিহার পর দ্বিতীয় ক্রমে অবস্থান করছে। \nরেওয়ায়েত রয়েছে যে এই সূরা মদিনায় নাযিল হওয়া সর্বপ্রথম সূরা, তবে এই আয়াতটি ছাড়া وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ ثُمَّ تُوَفَّى كُلُّ نَفْسٍ مَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ  ‎ । কেননা, এটি আসমান থেকে নাযিলকৃত শেষ আয়াত যা বিদায় হজ্জের সময় মিনায় কোরবানীর দিন নাযিল হয়েছে। সুদ সংক্রান্ত আয়াতও কুরআনের প্রথম দিকে নাযিল হয়। খালিদ বিন মা'দান বলেন, \"এ সূরার মর্যাদা, মহিমা, হুকুম-আহকাম ও উপদেশের আধিক্য ইত্যাদি কারণে একে ফুসতাতুল কুরআন (কুরআনের বসতি) বলা হয়।\" \nউমর ইবনুল খাত্তাব এ সূরাটির আইনশাস্ত্র এবং এতে যা কিছু নিহিত আছে তা শিখতে প্রায় বারো বছর সময় নেন, যেখানে তাঁর পুত্র আবদুল্লাহ ইবনে উমর আট বছরেই শিখে ফেলেছিলেন। কারণ এ সূরাটি একেবারে একই সময়ে নাযিল না হয়ে ধাপে ধাপে নাযিল হয়েছে।\nএ সূরার ২৫৫ (দুইশত পঞ্চান্ন) নং আয়াতে আয়াতুল কুরসি রয়েছে, যা কুরআনের সবচেয়ে মহিমান্বিত আয়াত। আবু হুরাইরাহ রা থেকে বর্ণিত, তিনি বলেনঃ «وكلني رسول الله ﷺ\n\nبحفظ زكاة رمضان فأَتاني آت فجعل يحثو من الطعامِ فأَخذته فقلت لأَرفعنك إِلى رسول الله فقص الحديث فقال إِذا أَويت إِلى فراشك فاقرأ آية الكرسيِ لن يزال معك من الله حافظ ولا يقربك شيطان حتى تصبِح وقال النبِي: صدقك وهو كذوب ذاك شيطان»\n\n তাছাড়া কুরআনের সবচেয়ে বড় আয়াত এ সূরার অন্তর্ভুক্ত, আর তা হল আয়াতুল মুদায়ানাহ।\n\n\nনামকরণ\nবাকারাহ্ মানে 'গাভী'। এ সূরার ৬৭ থেকে ৭৩ নম্বর আয়াত পর্যন্ত হযরত মুসা এর সময়কার বনি ইসরাইল এর গাভী কুরবানীর ঘটনা উল্লেখ থাকার কারণে এর এই নামকরণ করা হয়েছে। কুরআন মাজীদের প্রত্যেকটি সূরার এত ব্যাপক বিষয়ের আলোচনা করা হয়েছে যার ফলে বিষয়বস্তুর দিক দিয়ে তাদের জন্য কোন পরিপূর্ণ ও সার্বিক অর্থবোধক শিরোনাম উদ্ভাবন করা সম্ভব নয়। শব্দ সম্ভারের দিক দিয়ে আরবি ভাষা অত্যন্ত সমৃদ্ধ হলেও মূলত এটি তো মানুষেরই ভাষা আর মানুষের মধ্যে প্রচলিত ভাষাগুলো খুব বেশি সংকীর্ণ ও সীমিত পরিসর স",
+      "original_metadata": {
+        "id": "WP-BN-43f5e54b1103",
+        "topic_id": "T17",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE",
+        "revision_or_version": "2026-11-06T04:12:14Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-06T04:12:14Z",
+        "retrieved_at": "2026-12-17T11:19:04.075421+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%82%E0%A6%B0%E0%A6%BE%20%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE (page_id=9331)",
+        "evidence_text_or_permitted_reference": "সূরা বাকারা, কুরআনের সবচেয়ে দীর্ঘতম সূরা, আয়াত সংখ্যা ২৮৬, মাসহাফে এটি সূরা ফাতিহার পর দ্বিতীয় ক্রমে অবস্থান করছে। \nরেওয়ায়েত রয়েছে যে এই সূরা মদিনায় নাযিল হওয়া সর্বপ্রথম সূরা, তবে এই আয়াতটি ছাড়া وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ ثُمَّ تُوَفَّى كُلُّ نَفْسٍ مَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ  ‎ । কেননা, এটি আসমান থেকে নাযিলকৃত শেষ আয়াত যা বিদায় হজ্জের সময় মিনায় কোরবানীর দিন নাযিল হয়েছে। সুদ সংক্রান্ত আয়াতও কুরআনের প্রথম দিকে নাযিল হয়। খালিদ বিন মা'দান বলেন, \"এ স...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+0648"
+        ],
+        "split_group": "সূরা বাকারা",
+        "split": "unassigned",
+        "content_hash": "43f5e54b11032fe0dd02d1ddf03a0c46e7820e728716ebf359c1334ccd297467",
+        "validated_at": "2026-12-17T13:12:52.624104+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-455ec7baaa50",
+      "original_topic_id": "T17",
+      "text": "উমারকোট শিব মন্দির (উর্দু: شِو مندِر‎‎) বা অমরকোট শিব মন্দির হল একটি হিন্দু মন্দির যা পাকিস্তানের সিন্ধু প্রদেশের রানা জাগীর গোথের কাছে উমরকোট জেলায় অবস্থিত। এই মন্দিরটি সম্ভবত সিন্ধুর প্রাচীনতম মন্দির। মন্দিরটি সিন্ধুর সবচেয়ে পবিত্র হিন্দু উপাসনালয়গুলির মধ্যেও একটি।\n\n\nইতিহাস\nকথিত আছে, হাজার হাজার বছর আগে একজন মানুষ এখানে একটি গরু লালন-পালন করতেন সেখানে বিস্তৃত ঘাস জন্মেছিল। কিন্তু একদিন তিনি লক্ষ্য করলেন যে তার একটি গাভী অন্য কোথাও যাবে এবং কাছের একটি লিঙ্গকে তার দুধ দেবে। লোকটি তার গরুর উপর নজর রাখল এবং তার অদ্ভুত আচরণের তদন্ত করল। পরবর্তীকালে লোকেরা এলাকাটি পরিদর্শন করে এবং পরীক্ষা করার পরে তারা সিদ্ধান্তে আসে যে এটি একটি শিব লিঙ্গ। এভাবে শিবমন্দিরটি নির্মিত হয়েছিল। মন্দিরের বর্তমান কাঠামোটি এক শতাব্দী আগে একজন মুসলিম ব্যক্তি তৈরি করেছিলেন।\n\n\nদেবতা\nমন্দিরটিতে রয়েছে বিশাল শিব লিঙ্গ যা প্রকৃতপক্ষে সমগ্র বিশ্বের অন্যতম সেরা। কথিত আছে যে লিঙ্গটি নিজেকে বাড়তে থাকে যতক্ষণ না স্থানীয়রা উচ্চতাকে আক্ষরিক অর্থে বৃদ্ধি পর্যবেক্ষণ করার জন্য চিহ্নিত করে।\n\n\nউৎসব\n\nপ্রতি বছর মহা শিবরাত্রিতে তিন দিনের বিশাল উৎসব হয়। মহা শিবরাত্রিতে নিম্ন ও উচ্চ সিন্ধু থেকে অনেক তীর্থযাত্রী আসেন এবং তাদের অধিকাংশই উৎসবের তিন দিনের জন্য থাকেন। এটি দেশের অন্যতম বড় ধর্মীয় উৎসব। এতে প্রায় ২,৫০,০০০ লোক অংশগ্রহণ করে। সমস্ত খরচ উমরকোটের অল হিন্দু পঞ্চায়েত বহন করেছিল।\n\n\nতথ্যসূত্র",
+      "original_metadata": {
+        "id": "WP-BN-455ec7baaa50",
+        "topic_id": "T17",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%9F%20%E0%A6%B6%E0%A6%BF%E0%A6%AC%20%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0",
+        "revision_or_version": "2024-12-15T14:37:58Z",
+        "source_published_at": null,
+        "source_updated_at": "2024-12-15T14:37:58Z",
+        "retrieved_at": "2026-12-17T11:19:27.829434+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%89%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%9F%20%E0%A6%B6%E0%A6%BF%E0%A6%AC%20%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0 (page_id=1427294)",
+        "evidence_text_or_permitted_reference": "উমারকোট শিব মন্দির (উর্দু: شِو مندِر‎‎) বা অমরকোট শিব মন্দির হল একটি হিন্দু মন্দির যা পাকিস্তানের সিন্ধু প্রদেশের রানা জাগীর গোথের কাছে উমরকোট জেলায় অবস্থিত। এই মন্দিরটি সম্ভবত সিন্ধুর প্রাচীনতম মন্দির। মন্দিরটি সিন্ধুর সবচেয়ে পবিত্র হিন্দু উপাসনালয়গুলির মধ্যেও একটি।\n\n\nইতিহাস\nকথিত আছে, হাজার হাজার বছর আগে একজন মানুষ এখানে একটি গরু লালন-পালন করতেন সেখানে বিস্তৃত ঘাস জন্মেছিল। কিন্তু একদিন তিনি লক্ষ্য করলেন যে তার একটি গাভী অন্য কোথাও যাবে এবং কাছের একটি লিঙ্গকে তার দুধ দেবে। লোকটি তার গরুর উপর...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+0634"
+        ],
+        "split_group": "উমারকোট শিব মন্দির",
+        "split": "unassigned",
+        "content_hash": "455ec7baaa509226ba8f1070360e4ad79c5ee081cef22df87ee6a9dbd2ebe5b8",
+        "validated_at": "2026-12-17T13:12:52.635156+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-08ed143422d9",
+      "original_topic_id": "T18",
+      "text": "নিরাপদ খাদ্য নিশ্চিতকরণ বা খাদ্য সুরক্ষা (ইংরেজি: Food safety) বলতে খাদ্যবাহিত অসুস্থতা প্রতিরোধ করার উদ্দেশ্যে খাদ্য ব্যবহার, প্রস্তুতকরণ, প্রক্রিয়াজাতকরণ ও সংরক্ষণের বৈজ্ঞানিক পদ্ধতি বা বিদ্যাকে বোঝায়। কোনও সাধারণ খাদ্য গ্রহণের পরে দুই বা তার অধিক ব্যক্তি একই ধরনের অসুস্থতায় পতিত হলে সেই ঘটনাটিকে খাদ্যবাহিত অসুস্থতার প্রাদুর্ভাব হিসেবে বিবেচনা করা হয়।\nস্বাস্থ্যের জন্য সম্ভাব্য বিপদ এড়ানোর জন্য বেশ কিছু পদ্ধতি অনুসরণ করা আবশ্যক। খাদ্য প্রতিরক্ষা (food defense) আরেকটি সংশ্লিষ্ট ধারণা, যেখানে খাদ্যে ইচ্ছাকৃতভাবে জীবাণুর সংক্রমণ ঘটানো কিংবা ভেজাল মেশানো প্রতিরোধ করা হয়। খাদ্য সুরক্ষা (নিরাপদ খাদ্য নিশ্চিতকরণ) ও খাদ্য প্রতিরক্ষা একত্রে ভোক্তাদের ক্ষতি প্রতিরোধ করা। খাদ্য সুরক্ষাকে দুইটি ভাগে ভাগ করা যায়। একটি হল শিল্পকারখানা থেকে বাজার পর্যন্ত সুরক্ষা। অপরটি হল বাজার থেকে ক্রেতা বা ভোক্তা পর্যন্ত সুরক্ষা। শিল্পকারখানা থেকে বাজার পর্যন্ত খাদ্য সুরক্ষার মধ্যে খাদ্যের উৎস, খাদ্যের মোড়কের উপর তথ্য ছাপানো, খাদ্যের স্বাস্থ্যবিধি, খাদ্য রুচিস্বাদবর্ধকের ব্যবহার, খাদ্যে কীটনাশকের অবশিষ্ট, জৈবপ্রযুক্তি দ্বারা উৎপন্ন খাদ্য সংক্রান্ত নীতি, আমদানিকৃত ও রপ্তানিকৃত খাদ্য সরকারের পর্যবেক্ষণ এবং খাদ্য প্রত্যয়ন ব্যবস্থা, ইত্যাদি বিষয়গুলি গুরুত্বপূর্ণ। বাজার থেকে ভোক্তা পর্যন্ত খাদ্য সুরক্ষার রীতিনীতি সম্পর্কে সাধারণ ধারণা হল যে খাদ্যকে বাজারে অবশ্যই সুরক্ষিত থাকতে হবে এবং ভোক্তার কাছে নিরাপদে খাদ্য সরবরাহ করা বা ভোক্তার জন্য নিরাপদে খাদ্য প্রস্তুত করা একটি উদ্বেগের বিষয়।\nখাদ্যের মাধ্যমে রোগজীবাণু পরিবাহিত হয়ে কোনও ব্যক্তি বা পশুর অসুস্থতা এমনকি মৃত্যু পর্যন্ত ঘটতে পারে। প্রধান প্রধান রোগজীবাণুগুলি হল ব্যাকটেরিয়া, ভাইরাস, ছাতা ও ছত্রাক। এছাড়া খাদ্য রোগজীবাণুগুলির জন্য বৃদ্ধি ও প্রজননের উর্বর মাধ্যম হিসেবে কাজ করতে পারে। উন্নত দেশগুলিতে খাদ্য প্রস্তুতকরণের উপরে সূক্ষ্ম মান রয়েছে, এবং এর বিপরীতে অপেক্ষাকৃত কম উন্নত দেশগুলিতে মানের সংখ্যা কম এবং ঐসব মান বলপূর্বক প্রয়োগও করা হয়",
+      "original_metadata": {
+        "id": "WP-BN-08ed143422d9",
+        "topic_id": "T18",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A6%20%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF",
+        "revision_or_version": "2025-01-10T19:34:32Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-01-10T19:34:32Z",
+        "retrieved_at": "2026-12-17T11:40:09.128481+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A6%20%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF (page_id=1061148)",
+        "evidence_text_or_permitted_reference": "নিরাপদ খাদ্য নিশ্চিতকরণ বা খাদ্য সুরক্ষা (ইংরেজি: Food safety) বলতে খাদ্যবাহিত অসুস্থতা প্রতিরোধ করার উদ্দেশ্যে খাদ্য ব্যবহার, প্রস্তুতকরণ, প্রক্রিয়াজাতকরণ ও সংরক্ষণের বৈজ্ঞানিক পদ্ধতি বা বিদ্যাকে বোঝায়। কোনও সাধারণ খাদ্য গ্রহণের পরে দুই বা তার অধিক ব্যক্তি একই ধরনের অসুস্থতায় পতিত হলে সেই ঘটনাটিকে খাদ্যবাহিত অসুস্থতার প্রাদুর্ভাব হিসেবে বিবেচনা করা হয়।\nস্বাস্থ্যের জন্য সম্ভাব্য বিপদ এড়ানোর জন্য বেশ কিছু পদ্ধতি অনুসরণ করা আবশ্যক। খাদ্য প্রতিরক্ষা (food defense) আরেকটি সংশ্লিষ্ট ধারণা, যেখান...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "নিরাপদ খাদ্য",
+        "split": "unassigned",
+        "content_hash": "08ed143422d912e0800999a68f5556dab5edbb30b15f0c76b2ada4216f352d1c",
+        "validated_at": "2026-12-17T13:12:52.239384+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0b4e66da48aa",
+      "original_topic_id": "T18",
+      "text": "খাদ্য বিজ্ঞান ফলিত বিজ্ঞানের একটি শাখা যা খাদ্য সম্পর্কিত বিষয়ে আলোচনা করে। Institute of Food Technologists এর সংজ্ঞানুসারে যে শৃঙ্খলে প্রকৌশল,জীববিজ্ঞান ও পদার্থবিজ্ঞান একত্রে খাদ্যের প্রকৃতি সম্পর্কে আলোচনা হয়, খাদ্যের গুনগত মানের অবনতির কারণ,  খাদ্য প্রক্রিয়াজাতকরণের মূলনীতি, এবং ভোক্তার স্বার্থে খাদ্যের উন্নতি সম্পর্কে আলোচনা হয় তাকে খাদ্য বিজ্ঞান বলে।\n\n\nপ্রয়োগ\nএই বিজ্ঞানে নতুন খাদ্যের মানোন্নয়ন করা হয়, এসব খাদ্য প্রক্রিয়াজাতের নকশা প্রণয়ন করা হয়, খাদ্যের মোড়ক নির্বাচন করা হয়, খাদ্যের আয়ুষ্কাল নির্ধারণ প্রক্রিয়া সম্পর্কে আলোচনা করা হয়, অণুজীববিজ্ঞান বিষয়ক পরীক্ষা এবং বিভিন্ন রাসায়নিক পরীক্ষা করা হয়।\nখাদ্য বিজ্ঞান বিষয়ক কিছু সংস্থা হচ্ছেঃ\n\nThe International Union of Food Science and Technology (IUFoST)\nFood Scientists and Nutritionists Association India (fsna India)\nSouth African Association for Food Science and Technology (SAAFoST)\n\n\nক্ষেত্র\n\n \nখাদ্য বিজ্ঞানের অনেকগুলো শাখা রয়েছে।\n\n\nখাদ্য রসায়ন\nএই শাখায় খাদ্যের জৈব উপাদান এবং অজৈব উপাদান এর পারস্পরিক ক্রিয়া এবং রাসায়নিক বিক্রিয়া সম্পর্কে আলোচনা করা হয়। খাদ্য রসায়নের যাত্রা শুরু হয় ১৮ শতাব্দীর শেষভাগ থেকে যখন অনেক বিখ্যাত বিজ্ঞানী খাদ্যের রাসায়নিক গুরুত্ব বোঝার চেষ্টা করেন।  Carl Wilhelm Scheele ১৭৮৫ সালে আপেল থেকে ম্যালিক এসিড পৃথক করেন। পানি, কার্বোহাইড্রেট, উৎসেচক, খাদ্যের রং, খনিজ, ভিটামিন, লিপিড, প্রোটিন এই শাখার গুরুত্বপূর্ণ বিষয়।\n\n\nখাদ্য অণুজীববিজ্ঞান\nএই শাখায় খাদ্যে বসবাসকারী অণুজীব এবং এর দ্বারা খাদ্যের দূষণ এবং পচন সম্পর্কে আলোচনা হয়। উপকারি ব্যাকটেরিয়া, উদাহরণস্বরূপ প্রোবায়োটিক ক্রমশ খাদ্য বিজ্ঞানের আলোচনায় গুরুত্বপূর্ণ হয়ে উঠছে। ইস্ট নামক ছত্রাক খাদ্যের গাঁজনে ব্যবহার করা হয়।কিছু ব্যাকটেরিয়া যেমন ল্যাকটিক এসিড ব্যাকটেরিয়া দই, পনির সহ বিভিন্ন জিনিস তৈরিতে ব্যবহার করা হয়।\n\n\nখাদ্য নিরাপত্তা\nএই শাখায় খাদ্যের লভ্যতা এবং মানুষের খাদ্য ব্যবহারের অধিকার সংরক্ষণ বিষয়ক আলোচ",
+      "original_metadata": {
+        "id": "WP-BN-0b4e66da48aa",
+        "topic_id": "T18",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+        "revision_or_version": "2026-11-12T07:42:29Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-12T07:42:29Z",
+        "retrieved_at": "2026-12-17T11:40:15.047507+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%96%E0%A6%BE%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8 (page_id=367268)",
+        "evidence_text_or_permitted_reference": "খাদ্য বিজ্ঞান ফলিত বিজ্ঞানের একটি শাখা যা খাদ্য সম্পর্কিত বিষয়ে আলোচনা করে। Institute of Food Technologists এর সংজ্ঞানুসারে যে শৃঙ্খলে প্রকৌশল,জীববিজ্ঞান ও পদার্থবিজ্ঞান একত্রে খাদ্যের প্রকৃতি সম্পর্কে আলোচনা হয়, খাদ্যের গুনগত মানের অবনতির কারণ,  খাদ্য প্রক্রিয়াজাতকরণের মূলনীতি, এবং ভোক্তার স্বার্থে খাদ্যের উন্নতি সম্পর্কে আলোচনা হয় তাকে খাদ্য বিজ্ঞান বলে।\n\n\nপ্রয়োগ\nএই বিজ্ঞানে নতুন খাদ্যের মানোন্নয়ন করা হয়, এসব খাদ্য প্রক্রিয়াজাতের নকশা প্রণয়ন করা হয়, খাদ্যের মোড়ক নির্বাচন করা হয়, খা...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+00E9"
+        ],
+        "split_group": "খাদ্য বিজ্ঞান",
+        "split": "unassigned",
+        "content_hash": "0b4e66da48aaad9b9f339450b823eb5c79ed81be1cb744d85762da41ecdc7911",
+        "validated_at": "2026-12-17T13:12:52.248534+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-07afff551812",
+      "original_topic_id": "T19",
+      "text": "বর্তমানে বাংলাদেশে ওষুধ শিল্পের অভ্যন্তরীণ বাজার প্রায় ১৩ হাজার কোটি টাকার উপরে এবং আন্তর্জাতিক বাজার ৬৫০ কোটি টাকারও বেশি। এ খাতে প্রবৃদ্ধির হার প্রায় ৯ শতাংশের উপরে। দেশের বিভিন্ন অঞ্চলে বর্তমানে সরকারী তালিকাভূক্ত ৮৫০টি ছোট-বড় ওষুধ কারখানা ও ২৬৯টি এ্যালোপ্যাথিক ওষুধ প্রস্ততকারী বেসরকারী প্রতিষ্ঠান রয়েছে, যারা দেশের চাহিদার ৯৮ শতাংশ পূরণ করে বিশ্বের ১৬০টিরও বেশি দেশে ওষুধ রপ্তানী করে আসছে। \nদেশে বছরে এখন প্রায় ২৫ হাজার কোটি টাকার ওষুধ ও কাঁচামাল উৎপাদিত হচ্ছে, এবং এই শিল্পে প্রায় দু'লাখ মানুষের কর্মসংস্থান সৃষ্টি হয়েছে। পোশাক শিল্পের সাফল্যের পর ওষুধ শিল্পকে বাংলাদেশ অন্যতম প্রধান রফতানি পণ্য হিসেবে দেখছে। বিভিন্ন প্রতিকুলতার মাঝেও মানুষের ওষুধের পাশাপাশি কৃষি ক্ষেত্রের ওষুধ তৈরিতেও অনুরূপ সক্ষমতা অর্জন করতে সক্ষম হচ্ছে এ শিল্প।\nপূর্বে বিদেশ থেকে প্রচুর টাকার ওষুধ আমদানি করে বাংলাদেশের অভ্যন্তরীণ চাহিদা মেটানো হয়। এখন এই মুহূর্তে বাংলাদেশ বিশ্বের অনুন্নত ৪৮ দেশের মধ্যে ওষুধ উৎপাদনে শীর্ষে অবস্থান করছে, তবে ২০২০ সালে ঔষধ রপ্তানিকারক দেশের মধ্যে বাংলাদেশের অবস্থান ৭২তম।\n\n\nইতিহাস\nযদিও বাংলাদেশে ওষুধ শিল্পের যাত্রা শুরু হয় পঞ্চাশের দশকের শুরুতে, একাত্তরের স্বাধীনতার কিছুদিন পর বাংলাদেশ ওষুধ উৎপাদন শুরু করে। তখন এ শিল্প এতটা উন্নত ছিলনা। শুরুতে মোট চাহিদার মাত্র ২০ ভাগ বাংলাদেশ উৎপাদন করতে সক্ষম ছিল, আর ৮০ ভাগই নির্ভর করত বৈদেশিক আমদানীর উপর, বিশেষ করে পশ্চিম পাকিস্তানের উপর। ওষুধের তীব্র সঙ্কটের সময়, শুরুতে বহুজাতিক কোম্পানিগুলো সদ্য স্বাধীন বাংলাদেশে ওষুধ বিক্রি করতে বিভিন্ন অজুহাতে অনীহা দেখায়। এরপর পূর্ব ইউরোপের হাঙ্গেরির ওষুধ সংস্থা ইগিস, গেইডেন, রিখটার, কাইরন ও মেডিম্পেস পণ্যের বিনিময়ে (পাট ও অন্যান্য কাঁচামাল) বাংলাদেশে ওষুধ সরবরাহে রাজি হয়। \n১৯৮১ সাল পর্যন্ত দেশের প্রায় ৭০ ভাগ বাজার আন্তর্জাতিক কোম্পানিগুলোর একচেটিয়া দখলে ছিল। ১৯৮২ সালে ওষুধ নিয়ন্ত্রণ অধ্যাদেশ জারি হওয়ার পর বিদেশি ওষুধ কোম্পানিগুলোর একচেটিয়া বাণিজ্য থেকে দেশীয় ওষুধ শিল্প মুক্তি প",
+      "original_metadata": {
+        "id": "WP-BN-07afff551812",
+        "topic_id": "T19",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%94%E0%A6%B7%E0%A6%A7%20%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA",
+        "revision_or_version": "2026-08-28T14:09:10Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-08-28T14:09:10Z",
+        "retrieved_at": "2026-12-17T11:45:06.923165+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0%20%E0%A6%94%E0%A6%B7%E0%A6%A7%20%E0%A6%B6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%AA (page_id=507575)",
+        "evidence_text_or_permitted_reference": "বর্তমানে বাংলাদেশে ওষুধ শিল্পের অভ্যন্তরীণ বাজার প্রায় ১৩ হাজার কোটি টাকার উপরে এবং আন্তর্জাতিক বাজার ৬৫০ কোটি টাকারও বেশি। এ খাতে প্রবৃদ্ধির হার প্রায় ৯ শতাংশের উপরে। দেশের বিভিন্ন অঞ্চলে বর্তমানে সরকারী তালিকাভূক্ত ৮৫০টি ছোট-বড় ওষুধ কারখানা ও ২৬৯টি এ্যালোপ্যাথিক ওষুধ প্রস্ততকারী বেসরকারী প্রতিষ্ঠান রয়েছে, যারা দেশের চাহিদার ৯৮ শতাংশ পূরণ করে বিশ্বের ১৬০টিরও বেশি দেশে ওষুধ রপ্তানী করে আসছে। \nদেশে বছরে এখন প্রায় ২৫ হাজার কোটি টাকার ওষুধ ও কাঁচামাল উৎপাদিত হচ্ছে, এবং এই শিল্পে প্রায় দু'লাখ ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2019"
+        ],
+        "split_group": "বাংলাদেশের ঔষধ শিল্প",
+        "split": "unassigned",
+        "content_hash": "07afff551812e0eaa21e8ca7ed91aee45cd6144fccb2442b0e5838d2baee599c",
+        "validated_at": "2026-12-17T13:12:52.236807+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-0a0e9c21d643",
+      "original_topic_id": "T19",
+      "text": "স্বাস্থ্য বিজ্ঞান -  মানুষের স্বাস্থ্যসেবার জন্য বিজ্ঞানের যে প্রায়োগিক দিক সরবরাহ করা হয় তাকে স্বাস্থ্য বিজ্ঞান বলে।\n\n\nসামগ্রী\nস্বাস্থ্য বিজ্ঞান শাখা\nস্বাস্থ্য বিজ্ঞান ইতিহাস\nসাধারণ স্বাস্থ্য বিজ্ঞান ধারণা\nডায়াগনস্টিক পদ্ধতি\nদেখুন\nতথ্যসূত্র\nবহিঃসংযোগ\n\n\nস্বাস্থ্য বিজ্ঞান শাখা\n\n\nপ্রচলিত ওয়েস্টার্ন শৃঙ্খলা\nইন্টারনাল মেডিসিন\nএলার্জি রোগ\nশারীরস্থান\nঅ্যানেস্থেসিওলজি\nশ্রুতিবিজ্ঞান\nহৃদ্বিজ্ঞান\nকার্ডিওভাসকুলার সার্জারি\nক্লিনিক্যাল ল্যাবরেটরি বিজ্ঞান\nদন্তচিকিৎসা\nত্বকবিজ্ঞান\nজরুরী ঔষধ\nএন্ডোক্রাইনোলজি\nপরিবার ঔষধ\nফরেনসিক মেডিসিন\nজেনেটিক কাউন্সেলিং\nগ্যাস্ট্রোএন্টারোলজি\nবার্ধক্যবিদ্যা\nস্ত্রীরোগবিদ্যা\nহেমাটোলজি\nহেপাটলজি\nকলাস্থান\nরোগের অনাক্রম্যতা\nভাইরোলজি সহ সংক্রামক রোগ,\nনিবিড় যত্ন ওষুধ\nকায়সিয়োলজি, ব্যায়াম ফিজিওলজি সহ\nচিকিৎসা জেনেটিক্স\nচিকিৎসা পদার্থবিদ্যা\nচিকিৎসা প্রযুক্তি\nঔষধ\nধাত্রীবিদ্যা\nনেফ্রোলজি\nস্নায়ুবিজ্ঞান\nস্নায়ুমনোবিজ্ঞানে\nনিউরোসার্জারি\nনার্সিং\nডায়েটেটিক্স সহ পুষ্টি ,.\nধাত্রীবিদ্যা\nপেশাগত থেরাপি\nঅনকোলজি\nঅপথ্যালমোলজি\nঅপ্টোমেটরি\nউপশমকারী\nরোগবিদ্যা\nবালরোগচিকিৎসা\nপেডিয়াট্রিক সার্জারি\nফার্মাকোলজি\nঔষধালয়\nশারীরিক থেরাপি (ফিজিওথেরাপি)\nদেহতত্ব\nপ্লাস্টিক সার্জারি\nপায়ের কাড় আঁচিল স্ফীতি প্রভৃতির চিকিৎসা\nজনসংখ্যা স্বাস্থ্য ও জনস্বাস্থ্য, এপিডেমিওলজি সহ\nপ্রোক্টোলজি\nমনোবিজ্ঞান, জ্ঞানীয় থেরাপি সহ\nমনোরোগবিদ্যা\nপালমোনোলজি\nবিকিরণ থেরাপির\nতেজস্ক্রিয়তা সংক্রান্ত বিজ্ঞান\nরিউম্যাটোলজি\nঘুম মেডিসিন\nস্পিচ-ভাষা রোগবিজ্ঞান\nসার্জারি\nঅস্ত্রোপচার অনকোলজি\nথোরিসিক সার্জারি\nইনফিউশন ঔষধ\nট্রান্সপ্ল্যান্ট সার্জারি\nমূত্রব্যবস্থা\nরক্তনালীর শল্যচিকিৎসা\nপশুর ঔষধ\nভাইরোলজী\n\n\nঐতিহ্যবাহী এবং লোক ঔষধ\nলোক ঔষধ\nমেডিকেল\nনেটিভ আমেরিকান ঐতিহ্যবাহী নিরাময়\nঐচ্ছিক চীনা চিকিৎসা, একিউপেনচার সহ\nঐতিহ্যবাহী কোরিয়ান ঔষধ\n\n\nতথ্যসূত্র\n\nস্যাম হাউস্টন স্টেট ইউনিভার্সিটি \"স্বাস্থ্য বিজ্ঞান কি?\" 1 সেপ্টেম্বর ২015 উদ্ধার\nউপরে যান  Learn.org \"স্বাস্থ্য বিজ্ঞান কি?\" 10 সেপ্টেম্বর ২015 উদ্ধার\n\n\nবহিঃসংযোগ\nমার্কিন ন্যাশনাল লাইব",
+      "original_metadata": {
+        "id": "WP-BN-0a0e9c21d643",
+        "topic_id": "T19",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B9%E0%A7%87%E0%A6%B0%20%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE",
+        "revision_or_version": "2025-11-15T12:48:15Z",
+        "source_published_at": null,
+        "source_updated_at": "2025-11-15T12:48:15Z",
+        "retrieved_at": "2026-12-17T11:42:45.819225+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A6%B8%E0%A6%AE%E0%A7%82%E0%A6%B9%E0%A7%87%E0%A6%B0%20%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE (page_id=617806)",
+        "evidence_text_or_permitted_reference": "স্বাস্থ্য বিজ্ঞান -  মানুষের স্বাস্থ্যসেবার জন্য বিজ্ঞানের যে প্রায়োগিক দিক সরবরাহ করা হয় তাকে স্বাস্থ্য বিজ্ঞান বলে।\n\n\nসামগ্রী\nস্বাস্থ্য বিজ্ঞান শাখা\nস্বাস্থ্য বিজ্ঞান ইতিহাস\nসাধারণ স্বাস্থ্য বিজ্ঞান ধারণা\nডায়াগনস্টিক পদ্ধতি\nদেখুন\nতথ্যসূত্র\nবহিঃসংযোগ\n\n\nস্বাস্থ্য বিজ্ঞান শাখা\n\n\nপ্রচলিত ওয়েস্টার্ন শৃঙ্খলা\nইন্টারনাল মেডিসিন\nএলার্জি রোগ\nশারীরস্থান\nঅ্যানেস্থেসিওলজি\nশ্রুতিবিজ্ঞান\nহৃদ্বিজ্ঞান\nকার্ডিওভাসকুলার সার্জারি\nক্লিনিক্যাল ল্যাবরেটরি বিজ্ঞান\nদন্তচিকিৎসা\nত্বকবিজ্ঞান\nজরুরী ঔষধ\nএন্ডোক্রাইনোলজি\n...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "স্বাস্থ্য বিজ্ঞানসমূহের রূপরেখা",
+        "split": "unassigned",
+        "content_hash": "0a0e9c21d643549fb101469db5fd011499960d1fd319fcf484345296d6ed73c1",
+        "validated_at": "2026-12-17T13:12:52.242896+00:00"
+      },
+      "inherited_split": "train"
+    },
+    {
+      "document_id": "WP-BN-06a5901a2b1c",
+      "original_topic_id": "T20",
+      "text": "বাংলাদেশ রেলওয়ে হাসপাতাল হলো বাংলাদেশের রেলওয়ে  কর্তৃপক্ষের অধীনে পরিচালিত একটি বিস্তৃত স্বাস্থ্যসেবা নেটওয়ার্ক। এর মূল লক্ষ্য হলো রেলওয়ের কর্মকর্তা ও কর্মচারী, তাদের পরিবার এবং নির্দিষ্ট ক্ষেত্রে সাধারণ জনগণকে প্রফেশনাল চিকিৎসা সেবা প্রদান করা। দেশের বিভিন্ন বিভাগে ছড়িয়ে থাকা হাসপাতাল, ডিসপেনসারি ও স্বাস্থ্য ইউনিট দীর্ঘদিন ধরে রেলওয়ের কর্মচারীদের স্বাস্থ্যসুরক্ষা নিশ্চিত করতে গুরুত্বপূর্ণ ভূমিকা পালন করছে।\n\n\nইতিহাস\nবাংলাদেশ রেলওয়ে হাসপাতালের মূল উৎপত্তি ব্রিটিশ ভারতের ইস্টার্ন বেঙ্গল রেলওয়ের স্বাস্থ্যসেবা কাঠামো থেকে। প্রথমদিকে রেললাইনের শ্রমিক, লোকোমাস্টার, ট্রাফিক কর্মী এবং কারখানার শ্রমিকদের চিকিৎসার জন্য ছোট ডিসপেনসারি ও ক্লিনিক স্থাপন করা হয়। পাকিস্তান আমলে রেলওয়ের সম্প্রসারণের সঙ্গে সঙ্গে চিকিৎসা ইউনিট ও ডিসপেনসারির সংখ্যা উল্লেখযোগ্যভাবে বৃদ্ধি পায়।\n১৯৭১ সালের স্বাধীনতার পর পাকিস্তান রেলওয়ের অধীনে থাকা চিকিৎসা ইউনিটগুলো নবগঠিত বাংলাদেশ রেলওয়ের তত্ত্বাবধানে আসে। পরবর্তী দুই দশকে হাসপাতাল ভবন নির্মাণ, আধুনিক যন্ত্রপাতি যোগান, এবং দক্ষ জনবল নিয়োগের মাধ্যমে হাসপাতালগুলোর কার্যক্রম আরও সম্প্রসারিত হয়।\n\n\nহাসপাতাল নেটওয়ার্ক\nবাংলাদেশ রেলওয়ে বর্তমানে চারটি প্রধান হাসপাতাল এবং প্রায় ২০টির বেশি ডিসপেনসারি পরিচালনা করছে।\n\nঢাকা রেলওয়ে হাসপাতাল – তেজগাঁওয়ে অবস্থিত; এখানে বহির্বিভাগ, ল্যাব, এক্স-রে, আল্ট্রাসনোগ্রাম, মাতৃ ও শিশু ইউনিট এবং জরুরি সেবা রয়েছে।\nচট্টগ্রাম রেলওয়ে হাসপাতাল – পূর্বাঞ্চলের বৃহত্তম রেলওয়ে হাসপাতাল; সার্জারি, মেডিসিন, ডেন্টাল, ফিজিওথেরাপি ও প্যাথলজি সেবা প্রদান করে।\nখুলনা রেলওয়ে হাসপাতাল – সাধারণ রোগী সেবা, বহির্বিভাগ এবং সীমিত অপারেশন সুবিধা রয়েছে।\nসৈয়দপুর রেলওয়ে হাসপাতাল – রেলওয়ে কারখানা ও কর্মচারীদের জন্য বিশেষায়িত ইউনিট; সাধারণ চিকিৎসা ও জরুরি সেবা প্রদান করে।\n\n\nসেবা ও কার্যক্রম\nবাংলাদেশ রেলওয়ে হাসপাতালগুলোর প্রধান সেবাসমূহ:\n\nরেলওয়ে কর্মচারী ও তাদের পরিবারকে বিনামূল্যে চিকিৎসা সেবা \nবহির্বিভাগীয় চিকিৎসা\nভর্তি রোগী সেবা\n",
+      "original_metadata": {
+        "id": "WP-BN-06a5901a2b1c",
+        "topic_id": "T20",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2",
+        "revision_or_version": "2026-11-10T11:16:24Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-11-10T11:16:24Z",
+        "retrieved_at": "2026-12-17T11:46:32.976301+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%B0%E0%A7%87%E0%A6%B2%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2 (page_id=1592902)",
+        "evidence_text_or_permitted_reference": "বাংলাদেশ রেলওয়ে হাসপাতাল হলো বাংলাদেশের রেলওয়ে  কর্তৃপক্ষের অধীনে পরিচালিত একটি বিস্তৃত স্বাস্থ্যসেবা নেটওয়ার্ক। এর মূল লক্ষ্য হলো রেলওয়ের কর্মকর্তা ও কর্মচারী, তাদের পরিবার এবং নির্দিষ্ট ক্ষেত্রে সাধারণ জনগণকে প্রফেশনাল চিকিৎসা সেবা প্রদান করা। দেশের বিভিন্ন বিভাগে ছড়িয়ে থাকা হাসপাতাল, ডিসপেনসারি ও স্বাস্থ্য ইউনিট দীর্ঘদিন ধরে রেলওয়ের কর্মচারীদের স্বাস্থ্যসুরক্ষা নিশ্চিত করতে গুরুত্বপূর্ণ ভূমিকা পালন করছে।\n\n\nইতিহাস\nবাংলাদেশ রেলওয়ে হাসপাতালের মূল উৎপত্তি ব্রিটিশ ভারতের ইস্টার্ন বেঙ্গল রে...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [
+          "non_bengali_char:U+2018"
+        ],
+        "split_group": "বাংলাদেশ রেলওয়ে হাসপাতাল",
+        "split": "unassigned",
+        "content_hash": "06a5901a2b1cb43ddf7d454f06e0dd9c9f8158efa7a17025c869c87dbe2764b8",
+        "validated_at": "2026-12-17T13:12:52.231847+00:00"
+      },
+      "inherited_split": "test"
+    },
+    {
+      "document_id": "WP-BN-2791f2bdf32e",
+      "original_topic_id": "T20",
+      "text": "ইমারজেন্সি মেডিকেল সার্ভিস(EMS)তথা জরুরি চিকিৎসাসেবা,যাকে অ্যাম্বুলেন্স বা ভ্রাম্যমাণ স্বাস্থ্যসেবা হিসেবেও অভিহিত করা হয়, হল ঐসব সেবা যেগুলো মূলত হাসপাতালের বাইরে অ্যাম্বুলেন্স বা অনুরূপ গাড়িতে জরুরি অবস্থায় তাৎক্ষণিক অসুস্থতা বা আঘাতের চিকিৎসায় দেয়া হয়।  এই ধরনের সেবাগুলোকে প্রাথমিক প্রতিবিধান স্কোয়াড তথা ফাস্ট স্কোয়াড , ইমারজেন্সি স্কোয়াড,  রেস্কিউ স্কোয়ড, অ্যাম্বুলেন্স স্কোয়াড, লাইফ স্কোয়াড, অ্যাম্বুলেন্স কর্পোরেশন  বা EMAS কিংবা EMARS-জাতীয় সংক্ষিপ্ত নামেও অভিহিত করা হতে পারে। \nবেশিরভাগ ক্ষেত্রে সাধারণত সাধারণ জনগণ EMS-সেবা পেতে জরুরি ফোন নম্বরের সাহায্যে কল করে। জরুরি ফোন নম্বরের সাহায্যে কল করার পর সংশ্লিষ্ট কর্তৃপক্ষ পরিস্থিতি মোকাবেলা করার জন্য একটি অ্যাম্বুলেন্স প্রেরণ করে। অ্যাম্বুলেন্সই হল ইএমএস সেবার প্রদানের প্রধান বাহন; যদিও কোথাও কোথাও গাড়ি, মোটরসাইকেল, বিমান বা নৌযানও ব্যবহার করে থাকে। ইএমএস কর্তৃপক্ষ নন-ইমারজেন্সি রোগীদের হাসপাতালে নিয়ে যাওয়ার কাজ আঞ্জাম দিতে পারে আবার কেউ কেউ কঠিন উদ্ধারঅভিযান যেমন, অ্যাক্সিডেন্টস্থলের মানুষদের উদ্ধারঅভিযান, পানিতে ডুবে যাওয়া ব্যক্তির উদ্ধারঅভিযানকার্য সম্পাদন করতে পারে এমনকি হঠাৎ বিপদগ্রস্ত মানুষ বা গোষ্ঠীকে খুঁজে বের করে উদ্ধার করতেও পারে।\nযেসব রোগীর তাৎক্ষণিক চিকিৎসার প্রয়োজন EMS-সেবা সাক্ষাৎস্থলেই তার জরুরি চিকিৎসাসেবা প্রদান করতে পারে। তাই একে অনেকটা হাসপাতালের ইমারজেন্সি ডিপার্টমেন্ট তথা জরুরি বিভাগের সাথে তুলনা করা চলে। ঐতিহাসিকভাবে, অ্যাম্বুলেন্স কেবল রোগীকে হাসপাতালে নিয়ে যাওয়ার কাজেই ব্যবহৃত হয়ে এসেছে; উন্নয়নশীল দেশগুলোতে এখনও তাই। \"জরুরি চিকিৎসাসেবা বা EMS-সেবা\" মূলত জনপ্রিয়তা পায় যখন থেকে এইসব কর্তৃপক্ষ ঘটনাস্থলেই চিকিৎসা ও রোগনির্ণয়ের কাজ করার গুরুত্ব বাড়িয়ে দেয়। কিছু দেশে অনেক ইএমএস-সেবা নেয়ার ক্ষেত্রেই রোগীকে আর হাসপাতালে যাওয়ার প্রয়োজন পড়ে না।\nEMS-সেবাকর্মীদের যোগ্যতার স্তর ও প্রশিক্ষণের ব্যবস্থা বিশ্বের বিভিন্ন স্থানে বিভিন্ন রকম। কোন কোন স্থানে তো কর্মীদের কেবল অ্যাম্ব",
+      "original_metadata": {
+        "id": "WP-BN-2791f2bdf32e",
+        "topic_id": "T20",
+        "subtopic": "wikipedia_article",
+        "language": "bn",
+        "content_type": "encyclopedia_article",
+        "source_id": "SRC-001",
+        "source_url": "https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF%20%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE%20%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE",
+        "revision_or_version": "2026-03-24T15:28:01Z",
+        "source_published_at": null,
+        "source_updated_at": "2026-03-24T15:28:01Z",
+        "retrieved_at": "2026-12-17T11:46:15.947905+00:00",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Wikimedia Foundation, Wikipedia Bengali contributors",
+        "modification_notice": "Text extracted via Wikipedia API; plain-text extract, no modifications to content",
+        "evidence_locator": "bn.wikipedia.org/wiki/%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF%20%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A7%8E%E0%A6%B8%E0%A6%BE%20%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE (page_id=756997)",
+        "evidence_text_or_permitted_reference": "ইমারজেন্সি মেডিকেল সার্ভিস(EMS)তথা জরুরি চিকিৎসাসেবা,যাকে অ্যাম্বুলেন্স বা ভ্রাম্যমাণ স্বাস্থ্যসেবা হিসেবেও অভিহিত করা হয়, হল ঐসব সেবা যেগুলো মূলত হাসপাতালের বাইরে অ্যাম্বুলেন্স বা অনুরূপ গাড়িতে জরুরি অবস্থায় তাৎক্ষণিক অসুস্থতা বা আঘাতের চিকিৎসায় দেয়া হয়।  এই ধরনের সেবাগুলোকে প্রাথমিক প্রতিবিধান স্কোয়াড তথা ফাস্ট স্কোয়াড , ইমারজেন্সি স্কোয়াড,  রেস্কিউ স্কোয়ড, অ্যাম্বুলেন্স স্কোয়াড, লাইফ স্কোয়াড, অ্যাম্বুলেন্স কর্পোরেশন  বা EMAS কিংবা EMARS-জাতীয় সংক্ষিপ্ত নামেও অভিহিত করা হতে পারে। ...",
+        "generation_method": "api_extract",
+        "verification_status": "pending",
+        "reviewer_type": "automated",
+        "privacy_status": "no_pii",
+        "quality_flags": [],
+        "split_group": "জরুরি চিকিৎসা সেবা",
+        "split": "unassigned",
+        "content_hash": "2791f2bdf32e44bf33a183b53dfac5cebb16f1028715555baaabf57c2a069a06",
+        "validated_at": "2026-12-17T13:12:52.414614+00:00"
+      },
+      "inherited_split": "train"
+    }
+  ]
+}

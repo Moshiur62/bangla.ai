@@ -1,0 +1,122 @@
+{
+  "job_id": "job02",
+  "reviewer_agent": "cline",
+  "records": [
+    {
+      "document_id": "WP-BN-054a22ad7b6a",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document describes generic website user registration concept (registered user), not Bangladesh citizen services like NID, birth registration, passport, E-TIN, or public service commission.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-17cb0acdf182",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Biography of Indian Bengali literary figure Purnendu Sekhar Patra from West Bengal, unrelated to Bangladesh citizen services.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1867e81ccece",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T07",
+      "proposed_subtopic": "Legal aid & courts",
+      "mapping_rationale": "Document describes Bangladesh's statutory National Legal Aid Services Organization under the Ministry of Law, Justice and Parliamentary Affairs, providing legal aid to poor Bangladeshis, directly mapping to T07 subtopic 'Legal aid & courts'.",
+      "evidence_text": "ন্যাশনাল লিগাল এইড সার্ভিসেস অর্গানাইজেশন ( জাতীয় আইনগত সহায়তা প্রদান সংস্থা  ) আইন, বিচার ও সংসদ বিষয়ক মন্ত্রকের অধীনে বাংলাদেশ সরকারের একটি বিধিবদ্ধ সংস্থা যা দরিদ্র বাংলাদেশীদের আইনি সহায়তা দেওয়ার জন্য দায়বদ্ধ।",
+      "issues": [
+        "coordinator_removed_unrelated_arabic_word"
+      ],
+      "optional_question": "বাংলাদেশে দরিদ্র নাগরিকদের আইনি সহায়তা প্রদানকারী বিধিবদ্ধ সংস্থার নাম কী?",
+      "optional_answer": "ন্যাশনাল লিগাল এইড সার্ভিসেস অর্গানাইজেশন ( জাতীয় আইনগত সহায়তা প্রদান সংস্থা  )"
+    },
+    {
+      "document_id": "WP-BN-2c0ae70d30ee",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document describes Pakistan-based Aid Organization of the Ulema linked to Taliban and terrorism, not Bangladesh law or legal aid.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-2e9fa2869029",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document covers 1958 general election in Sikkim, India, not Bangladesh elections.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-35212b8cfc0c",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T08",
+      "proposed_subtopic": "Local government elections",
+      "mapping_rationale": "Document describes Ujirpur Municipality in Barisal, Bangladesh, including its establishment and that mayor and councilors are elected by direct vote of the people, mapping to T08 subtopic 'Local government elections'.",
+      "evidence_text": "মেয়র এবং কাউন্সিলরগণ জনগনের প্রত্যক্ষ ভোটে নির্বাচিত হয়ে থাকেন।",
+      "issues": [
+        "coordinator_restored_verbatim_evidence_after_hindi_intrusion"
+      ],
+      "optional_question": "উজিরপুর পৌরসভার মেয়র ও কাউন্সিলররা কীভাবে নির্বাচিত হন?",
+      "optional_answer": "মেয়র এবং কাউন্সিলরগণ জনগনের প্রত্যক্ষ ভোটে নির্বাচিত হয়ে থাকেন।"
+    },
+    {
+      "document_id": "WP-BN-07d307e1cd84",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document lists top 6 Indian metropolitan cities by GDP per capita for 2014, not Bangladesh economy.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-16e9eec8c088",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document provides general list of Asian countries ranked by GDP mentioning China, Japan, India as top three, with no specific Bangladesh economic content.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0133a53cc5b4",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T10",
+      "proposed_subtopic": "Islamic banking",
+      "mapping_rationale": "Document describes Al-Arafah Islami Bank PLC, a Bangladesh private commercial bank operating on Islamic Shariah principles, directly mapping to T10 subtopic 'Islamic banking'.",
+      "evidence_text": "আল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. বাংলাদেশের বেসরকারি খাতে ইসলামী শরিয়াভিত্তিক একটি বাণিজ্যিক ব্যাংক।",
+      "issues": [],
+      "optional_question": "আল-আরাফাহ্ ইসলামী ব্যাংক পিএলসি. কী ধরনের ব্যাংক?",
+      "optional_answer": "বাংলাদেশের বেসরকারি খাতে ইসলামী শরিয়াভিত্তিক একটি বাণিজ্যিক ব্যাংক"
+    },
+    {
+      "document_id": "WP-BN-067e92c94de6",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T10",
+      "proposed_subtopic": "Loans & credit",
+      "mapping_rationale": "Document explains credit rating and credit scoring concepts — the assessment of borrower creditworthiness and repayment risk — which are fundamental to loans and credit decisions. This universal banking concept directly maps to T10 subtopic 'Loans & credit' even without explicit Bangladesh mention.",
+      "evidence_text": "ঋণমান নির্ধারন বা ক্রেডিট রেটিং (ইংরেজি: Credit rating) বলতে কোনও হবু ঋণগ্রহীতার (ব্যক্তি, ব্যবসা, কোম্পানি বা সরকার) ঋণ পরিশোধের ঝুঁকির (Credit Risk) বা ঋণপ্রাপ্তিযোগ্যতার (Creditworthiness) এক ধরনের মূল্যায়নকে বোঝায়",
+      "issues": [],
+      "optional_question": "ঋণমান নির্ধারন বা ক্রেডিট রেটিং কী নির্দেশ করে?",
+      "optional_answer": "ঋণ পরিশোধের ঝুঁকির (Credit Risk) বা ঋণপ্রাপ্তিযোগ্যতার (Creditworthiness) এক ধরনের মূল্যায়ন"
+    }
+  ],
+  "missing_topics": [],
+  "summary": "10 source excerpts reviewed by Cline with a correction round: 4 PASS, 6 FAIL; four Bengali QA suggestions. Coordinator corrected two mixed-script intrusions, including restoring exact evidence; original preserved. All remain staged and unverified."
+}

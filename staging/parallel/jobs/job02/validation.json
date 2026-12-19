@@ -1,0 +1,9 @@
+{
+  "valid": true,
+  "validator_version": 3,
+  "response_sha256": "812e2eede86d9fc4c432f4bacb2da9fa564ba9f94c90e977539f5430d5659210",
+  "results_sha256": "ba9c3de425f9044c227da126faeb4d26131d3c2a87b559d4f44ec24f421c2335",
+  "coordinator_edits_sha256": "a695c31df416f0e7280928787ff18fa8fa039b918af8feeb878daebece6dbade",
+  "records": 10,
+  "semantic_verification": false
+}

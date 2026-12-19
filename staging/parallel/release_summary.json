@@ -1,0 +1,11 @@
+{
+  "validator_version": 3,
+  "schema_validated_records": 60,
+  "schema_validated_jobs": 6,
+  "editorial_pending_records": 60,
+  "training_eligible_records": 0,
+  "excluded_from_training_records": 60,
+  "release_status": "held_for_coordinator_editorial_review",
+  "semantic_truth_verified": false,
+  "full_dataset_rebuild": false
+}

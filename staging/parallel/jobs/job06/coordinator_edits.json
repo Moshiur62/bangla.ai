@@ -1,0 +1,19 @@
+{
+  "editor": "codex",
+  "reviewer_type": "automated",
+  "original_response": "response.agent_original.json",
+  "changes": [
+    {
+      "document_id": "WP-BN-1ca590d8d45a",
+      "reason": "Replaced the mixed Devanagari/Bengali question with a correctly scripted Bengali question asking the supported date and service of joining the East Pakistan Civil Service."
+    },
+    {
+      "document_id": "WP-BN-0347722d613c",
+      "reason": "Replaced mixed Devanagari/Arabic fragments in the question with ordinary Bengali; made the question plural and asked what the organisations stood for (পক্ষে), matching the source; remapped PASS from Labor law to the supported Trade unions subtopic."
+    },
+    {
+      "document_id": "WP-BN-06d37c2b52da",
+      "reason": "Restored the exact source wording (ঐ দুই বর্ণ) in evidence and answer; clarified the question to ask about the two abrogated letters and the stated reason."
+    }
+  ]
+}

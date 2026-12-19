@@ -1,0 +1,15 @@
+{
+  "total_candidates": 100,
+  "eval_overlap_count": 0,
+  "eval_overlap_ids": [],
+  "split_group_overlap_count": 0,
+  "split_group_overlap_ids": [],
+  "near_duplicate_clusters": 1,
+  "near_duplicate_records": 1,
+  "near_duplicate_ids": [
+    "QA-STAGE-0726bc35c91b"
+  ],
+  "exact_duplicates": [],
+  "eval_hashes_count": 174,
+  "eval_split_groups_count": 174
+}

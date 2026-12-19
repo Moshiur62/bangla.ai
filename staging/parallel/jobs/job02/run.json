@@ -1,0 +1,8 @@
+{
+  "job_id": "job02",
+  "agent": "cline",
+  "status": "validated",
+  "execution": "VS Code Cline UI; current configured Nvidia model",
+  "scope": "read input.json and PROMPT.md, write only job02/response.json",
+  "editorial_status": "pending_coordinator_review"
+}

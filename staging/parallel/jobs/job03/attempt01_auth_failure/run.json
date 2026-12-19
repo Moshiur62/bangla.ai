@@ -1,0 +1,11 @@
+{
+  "job_id": "job03",
+  "agent": "kilo",
+  "status": "needs_attention",
+  "started_at": "2026-12-17T17:35:04.342074+00:00",
+  "timeout_seconds": 180,
+  "pid": 25167,
+  "exit_code": 1,
+  "error": "Agent exited unsuccessfully; inspect local logs",
+  "finished_at": "2026-12-17T17:35:17.057288+00:00"
+}

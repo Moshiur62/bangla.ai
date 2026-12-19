@@ -1,0 +1,7 @@
+{
+  "job_id": "job04",
+  "agent": "codex",
+  "status": "validated",
+  "execution": "current Codex session; AI editorial review",
+  "editorial_status": "pending_coordinator_review"
+}

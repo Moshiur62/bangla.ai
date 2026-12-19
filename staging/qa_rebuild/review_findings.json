@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-17T17:21:34.111843+00:00",
+  "phase": 1,
+  "status": "complete_at_staged_review_checkpoint",
+  "original_candidates_reviewed": 100,
+  "original_review_results": {
+    "FAIL": 97,
+    "UNCERTAIN": 2,
+    "PASS": 1
+  },
+  "revised_candidates": 20,
+  "revised_topics": 17,
+  "reviewer_type": "automated",
+  "license_status": "needs_review",
+  "human_fact_verification": false,
+  "checks": {
+    "total_candidates": 20,
+    "eval_overlap_ids": [],
+    "near_duplicate_pairs": [],
+    "overlap_method": "source URL + split_group + original source hash + normalized answer against evaluation text; within-sample answer similarity >= 0.85",
+    "existing_source_split_memberships": {
+      "train": 15,
+      "test": 2,
+      "validation": 3
+    },
+    "preserved_release_files": 1167,
+    "changed_release_files": [],
+    "all_candidates_excluded_from_training": true
+  }
+}

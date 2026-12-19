@@ -1,0 +1,12 @@
+{
+  "job_id": "job06",
+  "attempt": "Cline VS Code UI attempt",
+  "ui_session_id": "1797529790599_snhwr",
+  "ui_session_started_at": "2026-12-17T17:49:51.235Z",
+  "ui_session_observed_at": "2026-12-17T19:49:00Z",
+  "ui_session_file_updated_at": "2026-12-17T17:49:53Z",
+  "messages_count": 0,
+  "observation": "Cline session record remained 'running' for ~2 hours with an empty messages file and no response.json. No OS process for the session was alive and the opencode/cline lock was not held.",
+  "action": "Treated the UI attempt as stalled (not an active worker). Rerun same job06 input through the configured Cline CLI, provider nvidia, same model nvidia/nemotron-3-ultra-550b-a55b, using a workspace-local copy of Cline data.",
+  "recorded_at": "2026-12-17T19:50:36.721015+00:00"
+}

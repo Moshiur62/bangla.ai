@@ -1,0 +1,120 @@
+{
+  "job_id": "job03",
+  "reviewer_agent": "kilo",
+  "records": [
+    {
+      "document_id": "WP-BN-0ad481b1df7e",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T11",
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document discusses digital banking concepts including mobile financial services and internet banking, directly relevant to T11 Digital Payments taxonomy",
+      "evidence_text": "ডিজিটাল ব্যাংকিং",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0e7c0c031bc0",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document content is about Bangladesh river systems and water resource counts, not related to Digital Payments (T11). Mapped to original_topic_id T11 but content irrelevant to digital payments.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1a20eb261a9c",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T12",
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document discusses Tax Investigation Unit (IIIIU) under National Board of Revenue, directly addressing tax administration, tax evasion investigation, and revenue collection - core T12 Tax & Customs topics",
+      "evidence_text": "আয়কর গোয়েন্দা",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-2fb9b309d330",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document content is about Andhra Pradesh, India geography and demographics, completely unrelated to Tax & Customs (T12) or Bangladesh context.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-02edfae1cf69",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document content is about Bangladesh Maritime University establishment and maritime education, not related to Entrepreneurship (T13) subtopics like business registration, startup ecosystem, or funding.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-074440f89958",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document content is about historical Eden College in Dhaka, focusing on educational history, not related to Entrepreneurship (T13).",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-04624a8afc2e",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T14",
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document discusses Freelancer.com as an online marketplace connecting freelancers with global companies, directly relevant to T14 E-commerce subtopic 'Online marketplaces'.",
+      "evidence_text": "ফ্রিল্যান্সার.কম",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-10658cc88f6d",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document content is about World Consumer Rights Day observed on March 15, discussing consumer rights generally, not specifically e-commerce. No direct connection to T14 E-commerce topics.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-16405692e6f5",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T15",
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document describes Bangladesh Agricultural Research Institute conducting research on 200+ crop varieties, directly relevant to T15 Agriculture subtopics including crop cultivation, irrigation, and agricultural credit.",
+      "evidence_text": "বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-1e2e36446f1f",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T15",
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document discusses National Agriculture Award in Bangladesh, recognizing contributions to agriculture, directly relevant to T15 Agriculture.",
+      "evidence_text": "জাতীয় কৃষি পুরস্কার",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    }
+  ],
+  "missing_topics": [
+    "T13"
+  ],
+  "summary": "Reviewed 10 documents across topics T11-T15: 5 PASS with valid mappings (T11:1, T12:1, T14:1, T15:2), 5 FAIL with content mismatches (river geography, Indian state profile, maritime university, college history, consumer rights day). T13 has no valid document mappings."
+}

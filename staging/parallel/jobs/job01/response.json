@@ -1,0 +1,126 @@
+{
+  "job_id": "job01",
+  "reviewer_agent": "opencode",
+  "records": [
+    {
+      "document_id": "WP-BN-04e129328356",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T01",
+      "proposed_subtopic": "Mughal & colonial Bengal",
+      "mapping_rationale": "The provided excerpt explicitly describes the 1757 Battle of Plassey and colonial Bengal history. Present-day location in India does not remove historical Bengal relevance.",
+      "evidence_text": "১৭৫৭ সালে এই গ্রামেই বিখ্যাত পলাশীর যুদ্ধ হয়েছিল।",
+      "issues": [
+        "coordinator_corrected_geographic_overrestriction",
+        "historical_facts_not_expert_verified"
+      ],
+      "optional_question": "পলাশীর যুদ্ধ কত সালে হয়েছিল?",
+      "optional_answer": "১৭৫৭ সালে এই গ্রামেই বিখ্যাত পলাশীর যুদ্ধ হয়েছিল।"
+    },
+    {
+      "document_id": "WP-BN-0def1e84ee3e",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Mahagujarat Movement concerns formation of Gujarat state within India; not Bangladesh-related.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-01883b2179b6",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T02",
+      "proposed_subtopic": "1952 Language Movement",
+      "mapping_rationale": "Language Movement Day in Bangladesh commemorating the 1952 movement for Bengali as a state language; matches T02 subtopic.",
+      "evidence_text": "ভাষা আন্দোলন দিবস (যা মাতৃভাষা দিবস বা জাতীয় শহীদ দিবস নামেও পরিচিত) বাংলাদেশে পালিত একটি জাতীয় দিবস। ১৯৫২ সালে তদানীন্তন পাকিস্তান অধিরাজ্যের পূর্ববঙ্গে সংঘটিত ভাষা আন্দোলনের মাধ্যমে মাতৃভাষা বাংলাকে রাষ্ট্রভাষার মর্যাদা দেওয়ার লক্ষ্যে যারা শহীদ হয় তাদের প্রতি যথাযথ সম্মান প্রদর্শনের জন্য প্রতি বছর ২১শে ফেব্রুয়ারি এই জাতীয় দিবসটি পালন করা হয়।",
+      "issues": [],
+      "optional_question": "ভাষা আন্দোলন দিবস প্রতি বছর কোন তারিখে পালিত হয়?",
+      "optional_answer": "প্রতি বছর ২১শে ফেব্রুয়ারি"
+    },
+    {
+      "document_id": "WP-BN-0ca445705e99",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T02",
+      "proposed_subtopic": "1952 Language Movement",
+      "mapping_rationale": "Abdul Jabbar, second martyr of the 1952 Bengali Language Movement in then East Pakistan; matches T02 subtopic.",
+      "evidence_text": "আবদুল জব্বার (১১ অক্টোবর ১৯১৯ - ২১ ফেব্রুয়ারি ১৯৫২) ছিলেন পূর্ববঙ্গের একজন বাংলা ভাষা আন্দোলনকারী বাঙালি যিনি পাকিস্তানের রাষ্ট্রভাষা হিসেবে বাংলাকে স্বীকৃতির দাবিতে তৎকালীন পূর্ব পাকিস্তানে সৃষ্ট বাংলা ভাষা আন্দোলনে ১৯৫২ সালে নিহত হন। বাংলাদেশে রাষ্ট্রীয়ভাবে তাকে শহিদ হিসেবে ভূষিত করা হয়। তিনি ভাষা আন্দোলনের ২য় শহিদ।",
+      "issues": [
+        "mixed_script_question_removed",
+        "martyr_ordinal_requires_stronger_review"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-026bbfe2471d",
+      "relevance_status": "UNCERTAIN",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Bangladesh Standard Time is Bangladesh-specific but Geography taxonomy has no time-zone subtopic; mapping ambiguous, null mapping used.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0c3375304258",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T18",
+      "proposed_subtopic": "Traditional Bengali food",
+      "mapping_rationale": "Bangladeshi cuisine article; rice and fish as staples; remapped from T03 to T18 Food & Nutrition using full taxonomy.",
+      "evidence_text": "বাংলাদেশের প্রধান খাদ্য ভাত ও মাছ।",
+      "issues": [],
+      "optional_question": "বাংলাদেশের প্রধান খাদ্য কী?",
+      "optional_answer": "ভাত ও মাছ"
+    },
+    {
+      "document_id": "WP-BN-02cd60f5f8d7",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "U.S. Child Labor Amendment to the U.S. Constitution; about the United States, not Bangladesh.",
+      "evidence_text": "",
+      "issues": [],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-0429b6d4a1df",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T05",
+      "proposed_subtopic": "Ministries & divisions",
+      "mapping_rationale": "The evidence describes Bangladesh executive cabinet policy implementation under the Prime Minister. Remapped to government administration; the source commentary on Article 70 is not a verified constitutional-basis claim.",
+      "evidence_text": "বাংলাদেশের মন্ত্রিসভা গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের নির্বাহী বিভাগের প্রধান প্রতিষ্ঠান। আইনসভায় প্রণীত আইনের আলোকে মন্ত্রিসভা প্রধানমন্ত্রীর নেতৃত্বে সরকারের নীতি ও সিদ্ধান্ত বাস্তবায়ন করে এবং সম্পাদিত কার্যাবলীর জন্য সম্মিলিতভাবে জাতীয় সংসদের নিকট দায়বদ্ধ থাকে।",
+      "issues": [
+        "political_and_constitutional_claims_need_external_review"
+      ],
+      "optional_question": "বাংলাদেশের মন্ত্রিসভা কার নেতৃত্বে সরকারের নীতি ও সিদ্ধান্ত বাস্তবায়ন করে?",
+      "optional_answer": "প্রধানমন্ত্রীর নেতৃত্বে"
+    },
+    {
+      "document_id": "WP-BN-85559bc57906",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T05",
+      "proposed_subtopic": "Union Parishad & local bodies",
+      "mapping_rationale": "Barobazar Union Parishad in Jhinaidah district, Bangladesh; matches T05 subtopic.",
+      "evidence_text": "বারবাজার ইউনিয়ন বাংলাদেশের খুলনা বিভাগের ঝিনাইদহ জেলায় অবস্থিত কালীগঞ্জ উপজেলার অন্তর্গত একটি ইউনিয়ন পরিষদ।",
+      "issues": [],
+      "optional_question": "বারবাজার ইউনিয়ন কোন জেলায় অবস্থিত?",
+      "optional_answer": "ঝিনাইদহ"
+    },
+    {
+      "document_id": "WP-BN-980169180b93",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T05",
+      "proposed_subtopic": "Union Parishad & local bodies",
+      "mapping_rationale": "Faridpur Union Parishad in Kishoreganj district, Bangladesh; matches T05 subtopic.",
+      "evidence_text": "ফরিদপুর ইউনিয়ন পরিষদ বাংলদেশের কিশোরগঞ্জ জেলার কুলিয়ারচর উপজেলার একটি ইউনিয়ন।",
+      "issues": [],
+      "optional_question": "ফরিদপুর ইউনিয়ন পরিষদ কোন উপজেলার অন্তর্গত?",
+      "optional_answer": "কুলিয়ারচর"
+    }
+  ],
+  "missing_topics": [],
+  "summary": "10 documents reviewed by OpenCode, then three coordinator corrections: 7 PASS, 2 FAIL, 1 UNCERTAIN. Five QA suggestions; all staging-only and unverified. See coordinator_edits.json and preserved response.agent_original.json."
+}

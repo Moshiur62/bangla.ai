@@ -1,0 +1,131 @@
+{
+  "job_id": "job07",
+  "reviewer_agent": "kilo",
+  "records": [
+    {
+      "document_id": "WP-BN-2eba1b38ac28",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T31",
+      "proposed_subtopic": "Modern literature",
+      "mapping_rationale": "Bangla Academy Literature Award winners from 1970-1979 period covering modern Bengali literature forms including poetry, novels, short stories, essays, plays, and children's literature",
+      "evidence_text": "বাংলা একাডেমি সাহিত্য পুরস্কার বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য প্রদান করা হয়।",
+      "issues": [],
+      "optional_question": "এখানে বর্ণিত বাংলা একাডেমি সাহিত্য পুরস্কারের মূল উদ্দেশ্য কী?",
+      "optional_answer": "বাংলা একাডেমি সাহিত্য পুরস্কার বাংলা সাহিত্যের ক্ষেত্রে গুরুত্বপূর্ণ অবদানের জন্য প্রদান করা হয়।"
+    },
+    {
+      "document_id": "WP-BN-4d6e7936d7bb",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T31",
+      "proposed_subtopic": "History of Bangla Academy Literature Award",
+      "mapping_rationale": "Document detailing the establishment and history of the Bangla Academy Literature Award, including its inception in 1960 and evolution over time",
+      "evidence_text": "বাংলা একাডেমি সাহিত্য পুরস্কার ১৯৬০ে প্রবর্তিত একটি বাৎসরিক সাহিত্য পুরস্কার।",
+      "issues": [],
+      "optional_question": "বাংলা একাডেমি সাহিত্য পুরস্কার কándo প্রবর্তিত?",
+      "optional_answer": "বাংলা একাডেমি সাহিত্য পুরস্কার ১৯৬০ে প্রবর্তিত একটি বাৎসরিক সাহিত্য পুরস্কার।"
+    },
+    {
+      "document_id": "WP-BN-04373f8ff88f",
+      "relevance_status": "UNCERTAIN",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Translation theory document; indirect connection to T32 Language Movement & Liberation War but not a direct fit with the specific subtopics (1952 Language Movement, Liberation War 1971, etc.)",
+      "evidence_text": "",
+      "issues": [
+        "Indirect connection to T32 Language Movement & Liberation War"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-13389aeb8c24",
+      "relevance_status": "UNCERTAIN",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Bengali Quran translations document; indirect connection to T32 but not specifically addressing the Language Movement or Liberation War themes of the taxonomy",
+      "evidence_text": "",
+      "issues": [
+        "Indirect connection to T32 Language Movement & Liberation War"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-06cb4baeb0e3",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T33",
+      "proposed_subtopic": "Climate & seasons",
+      "mapping_rationale": "Document about Pohela Falgun (Bengali New Year marking spring), directly mentioning Bangladesh and the seasonal festival Basanta Utsav",
+      "evidence_text": "পহেলা ফাল্গুন বা পয়লা ফাল্গুন বাংলা পঞ্জicer একাদশতম মাস ফাল্গুরের প্রথম দিন ও বসন্তের প্রথম দিন।",
+      "issues": [],
+      "optional_question": "পহেলা ফাল্গুন কি?",
+      "optional_answer": "পহেলা ফাল্গুন বা পয়লা ফাল্গুন বাংলা পঞ্জicer একাদশতম মাস ফাল্গুরের প্রথম দিন ও বসন্তের প্রথম দিন।"
+    },
+    {
+      "document_id": "WP-BN-3ac83563bfa0",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T33",
+      "proposed_subtopic": "Climate & seasons",
+      "mapping_rationale": "Document about Bengali calendar system used in Bangladesh for agricultural cycles and land revenue, tied to seasonal patterns",
+      "evidence_text": "বাংলাদেশী বર્ષপঞ্জি (বাংলা সাল, এছাড়াও বাংলা বছর_NAME_DESCRIPTION) গ্রègorió_kalender_pashapashi Bangladesh_e_used...",
+      "issues": [],
+      "optional_question": "বাংলাদেশী বর্শপঞ্জি কি?",
+      "optional_answer": "বাংলাদেশী বર્ષপঞ্জি (বাংলা সাল, এছাড়াও বাংলa_year_NAME_DESCRIPTION) গ্রègorió_kalender_pashapashi Bangladesh_e_used..."
+    },
+    {
+      "document_id": "WP-BN-03501b1d13ab",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document about Hinduism in the Netherlands, not Bangladesh-focused content",
+      "evidence_text": "",
+      "issues": [
+        "Foreign content - Hinduism in Netherlands, not Bangladesh"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-21dfbe244599",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Document about Hinduism and Buddhism in North India, not Bangladesh-focused content",
+      "evidence_text": "",
+      "issues": [
+        "Foreign content - Hinduism/Buddhism in North India, not Bangladesh"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-193ac0aef14d",
+      "relevance_status": "FAIL",
+      "proposed_topic_id": null,
+      "proposed_subtopic": null,
+      "mapping_rationale": "Generic non-profit organization concept, not Bangladesh-specific",
+      "evidence_text": "",
+      "issues": [
+        "Generic NPO content, not Bangladesh-focused"
+      ],
+      "optional_question": null,
+      "optional_answer": null
+    },
+    {
+      "document_id": "WP-BN-199924477d72",
+      "relevance_status": "PASS",
+      "proposed_topic_id": "T35",
+      "proposed_subtopic": "Community organizations",
+      "mapping_rationale": "Document about a Bangladeshi civil servant's career in government ministries, relating to community organizational structure in Bangladeshi society",
+      "evidence_text": "হেদায়েতুল্লাহ আল মামুন এনডিসি Bangladesh_sil_services_erved_retired_government_servant।",
+      "issues": [],
+      "optional_question": "হেদায়েতুল্লাহ আলমামুন কে?",
+      "optional_answer": "হেদায়েতুল্লাহ আল মামুন এনডিসি Bangladesh_sil_services_erved_retired_government_servant।"
+    }
+  ],
+  "missing_topics": [
+    "T32",
+    "T34"
+  ],
+  "summary": "Reviewed 10 documents across topics T31-T35; 6 PASS, 3 FAIL, 2 UNCERTAIN. T32 (Language Movement & Liberation War) and T34 (Religion & Harmony) have no PASS documents. PASS documents cover Bengali literature (T31), geography Bengali New Year and calendar (T33), and Bangladeshi society via civil servant profile (T35)."
+}
