@@ -9,6 +9,8 @@ venv/
 *.pem
 *.key
 node_modules/
+/backend/dist/
+/ui-client/dist/
 staging/parallel/.cline_env/
 staging/parallel/.opencode_env/
 staging/parallel/.opencode_try/

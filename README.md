@@ -8,6 +8,29 @@ Hardware: MacBook M1, minimal budget. No external publishing, no model training,
 - Phase 2 in progress: source registry and ingestion pipeline.
 - No training data generated yet. The existing 25-QA pilot was a schema demo only, not a production dataset.
 
+## Running the Chat UI
+
+The React chat client is in `ui-client/`; the Express API is in `backend/`.
+For local development, create `backend/.env` from `.env.example` and set
+`GPT_API_KEY`. Then run the backend and frontend in separate terminals:
+
+```sh
+cd backend
+npm install
+npm run dev
+```
+
+```sh
+cd ui-client
+npm install
+npm run dev
+```
+
+Open the Vite URL shown in the frontend terminal. The Vite development server
+proxies `/api` requests to `http://localhost:5001`. Chat, Bengali browser speech
+recognition (where supported), and text file attachments up to 50 KB are
+available. The backend currently supports GPT only; it does not train a model.
+
 ## Directory Structure
 ```
 bangla.ai/
