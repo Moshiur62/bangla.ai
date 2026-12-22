@@ -1313,3 +1313,15 @@ Edition tags (taken only from NCTB's Drive filenames; omitted when not stated):
 - 1 NCTB catalogue link(s) point to Google Drive files that now return HTTP 404; see `unavailable_sources.json`.
 - Source rights/licensing remain `needs_review`; no PDF content was modified or redistributed.
 - The PDF binaries (6.38 GB, including 3 files over GitHub's 100 MiB limit) are excluded from git; this repository stores the sequencing catalog, manifests, and Drive-ID links needed to restore or verify every file.
+
+## Git sync (two collaborators)
+The local checkout is based on `main` (`fe7de5c`) from `mdrafiullah1830/bangla.ai` and carries the sequencing work on branch `national-curriculum-sequencing`. Remotes:
+- `origin` — `https://github.com/mdrafiullah1830/bangla.ai.git` (main research repository)
+- `mine` — `https://github.com/Moshiur62/bangla.ai.git` (Moshiur's fork)
+- `both` — pushes to `mine` and `origin` in one command
+
+```sh
+git push both national-curriculum-sequencing   # updates both accounts
+git push mine national-curriculum-sequencing   # only your fork (if origin write access is pending)
+```
+Commit only files you own; other collaborators' pending local edits are left out of the sequencing commit.
