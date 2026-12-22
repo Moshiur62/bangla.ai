@@ -1,0 +1,3379 @@
+{
+ "source": "https://www.nctb.cloud/textbooks/2025/",
+ "counts": {
+  "general/1": 19,
+  "general/2": 20,
+  "general/3": 29,
+  "general/4": 24,
+  "general/5": 24,
+  "general/6": 37,
+  "general/7": 37,
+  "general/8": 35,
+  "general/9-10": 57,
+  "general/11-12": 5,
+  "dakhil/6": 15,
+  "dakhil/7": 16,
+  "dakhil/8": 16,
+  "dakhil/9-10": 22,
+  "vocational/6": 1,
+  "vocational/7": 1,
+  "vocational/8": 1,
+  "vocational/9": 59
+ },
+ "total": 418,
+ "moved": [
+  [
+   "Class_1/01_Bangla/01_আমার_বাংলা_বই__Bangla_Version__1XFeh1kD.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_1/01_Bangla/02_আমার_বাংলা_বই__Ibtadaie__1MTbykaB.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_1/01_Bangla/03_আমার_বাংলা_বই__Kokborok__1XJRpLyd.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Kokborok"
+  ],
+  [
+   "Class_1/01_Bangla/04_আমার_বাংলা_বই__Chakma__185Vy0jQ.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Chakma"
+  ],
+  [
+   "Class_1/01_Bangla/05_আমার_বাংলা_বই__Sadri__1ZAt9-62.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Sadri"
+  ],
+  [
+   "Class_1/01_Bangla/06_আমার_বাংলা_বই__Garo__1VEceNX6.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Garo"
+  ],
+  [
+   "Class_1/01_Bangla/07_আমার_বাংলা_বই__Marma__1GFtZxmq.pdf",
+   "আমার বাংলা বই",
+   "1",
+   "01_Bangla",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_1/02_English/01_English_for_Today__Bangla_Version__1fEi4o-c.pdf",
+   "English for Today",
+   "1",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_1/02_English/02_English_for_Today__Ibtadaie__1vLgwbT2.pdf",
+   "English for Today",
+   "1",
+   "02_English",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_1/03_Mathematics/01_গণিত__Ibtadaie__1UZ0x1s4.pdf",
+   "গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_1/03_Mathematics/02_গণিত__Garo__1CAfiQNH.pdf",
+   "গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Garo"
+  ],
+  [
+   "Class_1/03_Mathematics/03_গণিত__Sadri__11e9dpQi.pdf",
+   "গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Sadri"
+  ],
+  [
+   "Class_1/03_Mathematics/04_গণিত__Chakma__18NByE-e.pdf",
+   "গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Chakma"
+  ],
+  [
+   "Class_1/03_Mathematics/05_গণিত__Marma__104lOGol.pdf",
+   "গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_1/03_Mathematics/01_প্রাথমিক_গণিত__Bangla_Version__1sQ9gxdN.pdf",
+   "প্রাথমিক গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_1/03_Mathematics/02_প্রাথমিক_গণিত__English_Version__1N6kaGOY.pdf",
+   "প্রাথমিক গণিত",
+   "1",
+   "03_Mathematics",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_1/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__Ibtadaie__1swNHksM.pdf",
+   "আকাইদ ও ফিকহ",
+   "1",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_1/06_Religion_and_Moral_Education/01_আদদুরুসুল_আরাবিয়্যাহ__Ibtadaie__1Vll8p6R.pdf",
+   "আদদুরুসুল আরাবিয়্যাহ",
+   "1",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_1/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__Ibtadaie__1zf5MICl.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "1",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/01_Bangla/01_আমার_বাংলা_বই__Ibtadaie__1YSnqAML.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/01_Bangla/02_আমার_বাংলা_বই__Kokborok__1asmwXbs.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Kokborok"
+  ],
+  [
+   "Class_2/01_Bangla/03_আমার_বাংলা_বই__Chakma__1f8_AdwP.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Chakma"
+  ],
+  [
+   "Class_2/01_Bangla/04_আমার_বাংলা_বই__Sadri__1XQAU7sF.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Sadri"
+  ],
+  [
+   "Class_2/01_Bangla/05_আমার_বাংলা_বই__Garo__1j7ydzrS.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Garo"
+  ],
+  [
+   "Class_2/01_Bangla/06_আমার_বাংলা_বই__Marma__1SePC2G8.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_2/01_Bangla/07_আমার_বাংলা_বই__1VTG5E09.pdf",
+   "আমার বাংলা বই",
+   "2",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_2/02_English/01_English_for_Today__Bangla_Version__1ztZFaOw.pdf",
+   "English for Today",
+   "2",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_2/02_English/02_English_for_Today__Ibtadaie__16WlKOJS.pdf",
+   "English for Today",
+   "2",
+   "02_English",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/03_Mathematics/01_গণিত__Ibtadaie__1KuwwD1d.pdf",
+   "গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/03_Mathematics/01_প্রাথমিক_গণিত__Kokborok__168Vbj2z.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Kokborok"
+  ],
+  [
+   "Class_2/03_Mathematics/02_প্রাথমিক_গণিত__Garo__1mwvUyyc.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Garo"
+  ],
+  [
+   "Class_2/03_Mathematics/03_প্রাথমিক_গণিত__Chakma__1UInbeU1.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Chakma"
+  ],
+  [
+   "Class_2/03_Mathematics/04_প্রাথমিক_গণিত__Marma__1AtD9uJW.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_2/03_Mathematics/05_প্রাথমিক_গণিত__Sadri__1nbk6Lru.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Sadri"
+  ],
+  [
+   "Class_2/03_Mathematics/06_প্রাথমিক_গণিত__1c1ehD66.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_2/03_Mathematics/07_প্রাথমিক_গণিত__1-9weJt3.pdf",
+   "প্রাথমিক গণিত",
+   "2",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_2/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__Ibtadaie__1841PbUN.pdf",
+   "আকাইদ ও ফিকহ",
+   "2",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/06_Religion_and_Moral_Education/01_আদদুরুসুল_আরাবিয়্যাহ__Ibtadaie__1hNZ7Hj8.pdf",
+   "আদদুরুসুল আরাবিয়্যাহ",
+   "2",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_2/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__Ibtadaie__1s_OOln2.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "2",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/01_Bangla/01_আমার_বাংলা_বই__Ibtadaie__1kI4QSyz.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/01_Bangla/02_আমার_বাংলা_বই__Marma__1oDk2l0n.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_3/01_Bangla/03_আমার_বাংলা_বই__Kokborok__1z0L4R6D.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Kokborok"
+  ],
+  [
+   "Class_3/01_Bangla/04_আমার_বাংলা_বই__Chakma__176wpneX.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Chakma"
+  ],
+  [
+   "Class_3/01_Bangla/05_আমার_বাংলা_বই__Sadri__1VBCGUal.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Sadri"
+  ],
+  [
+   "Class_3/01_Bangla/06_আমার_বাংলা_বই__Garo__14t8J9MI.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Garo"
+  ],
+  [
+   "Class_3/01_Bangla/07_আমার_বাংলা_বই__Marma__1ATxg4QZ.pdf",
+   "আমার বাংলা বই",
+   "3",
+   "01_Bangla",
+   "general",
+   "Marma"
+  ],
+  [
+   "Class_3/02_English/01_English_for_Today__Bangla_Version__1xlwFzem.pdf",
+   "English for Today",
+   "3",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/02_English/02_English_for_Today__Ibtadaie__1Ip7KuNr.pdf",
+   "English for Today",
+   "3",
+   "02_English",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/03_Mathematics/01_গণিত__Ibtadaie__1yM1yEnL.pdf",
+   "গণিত",
+   "3",
+   "03_Mathematics",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/03_Mathematics/01_প্রাথমিক_গণিত__Bangla_Version__1LDc6xGN.pdf",
+   "প্রাথমিক গণিত",
+   "3",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/03_Mathematics/02_প্রাথমিক_গণিত__English_Version__1sDPIXMv.pdf",
+   "প্রাথমিক গণিত",
+   "3",
+   "03_Mathematics",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/04_Science/01_প্রাথমিক_বিজ্ঞান__Bangla_Version__17qdGxwZ.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "3",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/04_Science/02_প্রাথমিক_বিজ্ঞান__English_Version__1kJZvUTh.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "3",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/04_Science/01_বিজ্ঞান__Ibtadaie__1VK2ka5Z.pdf",
+   "বিজ্ঞান",
+   "3",
+   "04_Science",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__Bangla_Version__1jPioH7F.pdf",
+   "Bangladesh and Global Studies",
+   "3",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__English_Version__19zQhbl4.pdf",
+   "Bangladesh and Global Studies",
+   "3",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/05_Bangladesh_and_Global_Studies/03_Bangladesh_and_Global_Studies__Ibtadaie__1MOfwfa6.pdf",
+   "Bangladesh and Global Studies",
+   "3",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__Ibtadaie__1KwizdUo.pdf",
+   "আকাইদ ও ফিকহ",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_আদদুরুসুল_আরাবিয়্যাহ__Ibtadaie__1Btw96oW.pdf",
+   "আদদুরুসুল আরাবিয়্যাহ",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_ইসলাম_শিক্ষা__Bangla_Version__1GmzcsEU.pdf",
+   "ইসলাম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/02_ইসলাম_শিক্ষা__English_Version__1hI0KTt1.pdf",
+   "ইসলাম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__Ibtadaie__1usjJxjy.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_খ্রিষ্টধর্ম_শিক্ষা__Bangla_Version__13NbX6JI.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/02_খ্রিষ্টধর্ম_শিক্ষা__English_Version__1t-CPAds.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_বৌদ্ধধর্ম_শিক্ষা__Bangla_Version__12uwo7ct.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/02_বৌদ্ধধর্ম_শিক্ষা__English_Version__15d0OpU0.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/01_হিন্দুধর্ম_শিক্ষা__Bangla_Version__1xyMi4As.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_3/06_Religion_and_Moral_Education/02_হিন্দুধর্ম_শিক্ষা__English_Version__10jgCi5p.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "3",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/01_Bangla/01_আমার_বাংলা_বই__Bangla_Version__1n3TZcBd.pdf",
+   "আমার বাংলা বই",
+   "4",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/01_Bangla/02_আমার_বাংলা_বই__Ibtadaie__1iO_9skw.pdf",
+   "আমার বাংলা বই",
+   "4",
+   "01_Bangla",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/02_English/01_English_for_Today__Bangla_Version__1O6Uot8t.pdf",
+   "English for Today",
+   "4",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/02_English/02_English_for_Today__Ibtadaie__1duu1zZQ.pdf",
+   "English for Today",
+   "4",
+   "02_English",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/03_Mathematics/01_গণিত__Ibtadaie__16HC4Zwz.pdf",
+   "গণিত",
+   "4",
+   "03_Mathematics",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/03_Mathematics/01_প্রাথমিক_গণিত__Bangla_Version__1BIpqtGy.pdf",
+   "প্রাথমিক গণিত",
+   "4",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/03_Mathematics/02_প্রাথমিক_গণিত__English_Version__1VBgIB_t.pdf",
+   "প্রাথমিক গণিত",
+   "4",
+   "03_Mathematics",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/04_Science/01_প্রাথমিক_বিজ্ঞান__Bangla_Version__1I4tHlMP.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "4",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/04_Science/02_প্রাথমিক_বিজ্ঞান__English_Version__1Nkd27g3.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "4",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/04_Science/01_বিজ্ঞান__Ibtadaie__1u1pfK9F.pdf",
+   "বিজ্ঞান",
+   "4",
+   "04_Science",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__Bangla_Version__1u-YcHCs.pdf",
+   "Bangladesh and Global Studies",
+   "4",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__English_Version__1NodBxpg.pdf",
+   "Bangladesh and Global Studies",
+   "4",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/05_Bangladesh_and_Global_Studies/03_Bangladesh_and_Global_Studies__Ibtadaie__1LF-RvA2.pdf",
+   "Bangladesh and Global Studies",
+   "4",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__Ibtadaie__1GMGSL0O.pdf",
+   "আকাইদ ও ফিকহ",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_আদদুরুসুল_আরাবিয়্যাহ__Ibtadaie__1CH-UqnP.pdf",
+   "আদদুরুসুল আরাবিয়্যাহ",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_ইসলাম_শিক্ষা__Bangla_Version__1shmJzRT.pdf",
+   "ইসলাম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/02_ইসলাম_শিক্ষা__English_Version__1HtK-6UQ.pdf",
+   "ইসলাম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__Ibtadaie__1uJR7Woq.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_খ্রিষ্টধর্ম_শিক্ষা__Bangla_Version__1fxX5PcC.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/02_খ্রিষ্টধর্ম_শিক্ষা__English_Version__14KuLhm3.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_বৌদ্ধধর্ম_শিক্ষা__Bangla_Version__1MvBd2bf.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/02_বৌদ্ধধর্ম_শিক্ষা__English_Version__1ZbmzK6J.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/01_হিন্দুধর্ম_শিক্ষা__Bangla_Version__1So1EDbx.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_4/06_Religion_and_Moral_Education/02_হিন্দুধর্ম_শিক্ষা__English_Version__1a_992uF.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "4",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/01_Bangla/01_আমার_বাংলা_বই__Bangla_Version__1_l_RudE.pdf",
+   "আমার বাংলা বই",
+   "5",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/01_Bangla/02_আমার_বাংলা_বই__Ibtadaie__1z8EUXLK.pdf",
+   "আমার বাংলা বই",
+   "5",
+   "01_Bangla",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/02_English/01_English_for_Today__Bangla_Version__1mYMaa4i.pdf",
+   "English for Today",
+   "5",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/02_English/02_English_for_Today__Ibtadaie__1ujdDG9N.pdf",
+   "English for Today",
+   "5",
+   "02_English",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/03_Mathematics/01_গণিত__Ibtadaie__1udjxe7W.pdf",
+   "গণিত",
+   "5",
+   "03_Mathematics",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/03_Mathematics/01_প্রাথমিক_গণিত__Bangla_Version__18C-iB1t.pdf",
+   "প্রাথমিক গণিত",
+   "5",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/03_Mathematics/02_প্রাথমিক_গণিত__English_Version__14az_s5H.pdf",
+   "প্রাথমিক গণিত",
+   "5",
+   "03_Mathematics",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/04_Science/01_প্রাথমিক_বিজ্ঞান__Bangla_Version__1ru6RSNp.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "5",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/04_Science/02_প্রাথমিক_বিজ্ঞান__English_Version__1Fm6OaoL.pdf",
+   "প্রাথমিক বিজ্ঞান",
+   "5",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/04_Science/01_বিজ্ঞান__Ibtadaie__1jezGaK1.pdf",
+   "বিজ্ঞান",
+   "5",
+   "04_Science",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__Bangla_Version__1yLV_zwZ.pdf",
+   "Bangladesh and Global Studies",
+   "5",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__English_Version__1az66eV4.pdf",
+   "Bangladesh and Global Studies",
+   "5",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/05_Bangladesh_and_Global_Studies/03_Bangladesh_and_Global_Studies__Ibtadaie__11aRiepL.pdf",
+   "Bangladesh and Global Studies",
+   "5",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__Ibtadaie__1pCH5hwR.pdf",
+   "আকাইদ ও ফিকহ",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_আদদুরুসুল_আরাবিয়্যাহ_ওয়াল_কাওয়াইদ__Ibtadaie__1mYj2X_p.pdf",
+   "আদদুরুসুল আরাবিয়্যাহ ওয়াল কাওয়াইদ",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_ইসলাম_শিক্ষা__Bangla_Version__15_Vyasy.pdf",
+   "ইসলাম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/02_ইসলাম_শিক্ষা__English_Version__1uLZd_sO.pdf",
+   "ইসলাম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__Ibtadaie__1RSC_CPs.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Ibtadaie"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_খ্রিষ্টধর্ম_শিক্ষা__Bangla_Version__17uQhkiG.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/02_খ্রিষ্টধর্ম_শিক্ষা__English_Version__11lRNmqP.pdf",
+   "খ্রিষ্টধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_বৌদ্ধধর্ম_শিক্ষা__Bangla_Version__1IvQ5cxY.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/02_বৌদ্ধধর্ম_শিক্ষা__English_Version__1Qezvigs.pdf",
+   "বৌদ্ধধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/01_হিন্দুধর্ম_শিক্ষা__Bangla_Version__122mZvsi.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_5/06_Religion_and_Moral_Education/02_হিন্দুধর্ম_শিক্ষা__English_Version__1OmJKPmQ.pdf",
+   "হিন্দুধর্ম শিক্ষা",
+   "5",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_6/01_Bangla/01_আনন্দপাঠ__16L1WW3Q.pdf",
+   "আনন্দপাঠ",
+   "6",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/01_Bangla/01_চারুপাঠ__1HMLLnPv.pdf",
+   "চারুপাঠ",
+   "6",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__1AQo5mML.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "6",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/02_English/01_English_Grammar_and_Composition__1Tgrw_QZ.pdf",
+   "English Grammar and Composition",
+   "6",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/02_English/01_English_for_Today__1aX0Py2P.pdf",
+   "English for Today",
+   "6",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/03_Mathematics/01_Mathematics__13iUtxnh.pdf",
+   "Mathematics",
+   "6",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/03_Mathematics/02_Mathematics__1FGMGsUF.pdf",
+   "Mathematics",
+   "6",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/04_Science/01_বিজ্ঞান__1B2R3cuq.pdf",
+   "বিজ্ঞান",
+   "6",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/04_Science/02_বিজ্ঞান__1EPRUddj.pdf",
+   "বিজ্ঞান",
+   "6",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__1gab-_Sn.pdf",
+   "Bangladesh and Global Studies",
+   "6",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__1F2v5Pf6.pdf",
+   "Bangladesh and Global Studies",
+   "6",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/01_Buddhist_Religion_Studies__1e0I5Aq-.pdf",
+   "Buddhist Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/02_Buddhist_Religion_Studies__1YDYu7f7.pdf",
+   "Buddhist Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/01_Christian_Religion_Studies__1FKnBuvL.pdf",
+   "Christian Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/02_Christian_Religion_Studies__16pUxm6P.pdf",
+   "Christian Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/01_Hindu_Religion_Studies__1tzM4rRx.pdf",
+   "Hindu Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/02_Hindu_Religion_Studies__1LbuPWtN.pdf",
+   "Hindu Religion Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/01_Islamic_Studies__1uW6-dw-.pdf",
+   "Islamic Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/02_Islamic_Studies__1pmfclOd.pdf",
+   "Islamic Studies",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/06_Religion_and_Moral_Education/01_সচিত্র_আরবি_পাঠ__1tksx8Bw.pdf",
+   "সচিত্র আরবি পাঠ",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/07_ICT/01_Information_And_Communication_Technology__1livS4uN.pdf",
+   "Information And Communication Technology",
+   "6",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/07_ICT/02_Information_And_Communication_Technology__1u2zRiyN.pdf",
+   "Information And Communication Technology",
+   "6",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/08_Agriculture_and_Home_Science/01_Agriculture_Studies__1hgI2oM5.pdf",
+   "Agriculture Studies",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/08_Agriculture_and_Home_Science/02_Agriculture_Studies__1H9OqVnq.pdf",
+   "Agriculture Studies",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/08_Agriculture_and_Home_Science/01_গার্হস্থ্যবিজ্ঞান__1FOF9ie0.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/08_Agriculture_and_Home_Science/02_গার্হস্থ্যবিজ্ঞান__1HwcfcZI.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/09_Arts_and_Crafts/01_Arts_and_Crafts__English_Version__10pPl7wf.pdf",
+   "Arts and Crafts",
+   "6",
+   "09_Arts_and_Crafts",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_6/09_Arts_and_Crafts/02_Arts_and_Crafts__1WHg5KDe.pdf",
+   "Arts and Crafts",
+   "6",
+   "09_Arts_and_Crafts",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/12_Physical_Education_and_Sports/01_Physical_Education_and_Health__1Og-1g4I.pdf",
+   "Physical Education and Health",
+   "6",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/12_Physical_Education_and_Sports/02_Physical_Education_and_Health__1ySOW8vo.pdf",
+   "Physical Education and Health",
+   "6",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/13_Music/01_সংগীত__1JGiO5Z0.pdf",
+   "সংগীত",
+   "6",
+   "13_Music",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/14_Languages/01_Language_and_Culture_of_Minority_Ethnic_Groups__1KbN2MO5.pdf",
+   "Language and Culture of Minority Ethnic Groups",
+   "6",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/14_Languages/02_Language_and_Culture_of_Minority_Ethnic_Groups__1eSbD4d8.pdf",
+   "Language and Culture of Minority Ethnic Groups",
+   "6",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/14_Languages/01_পালি__1qdERVW4.pdf",
+   "পালি",
+   "6",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/14_Languages/01_সংস্কৃত__18Jx95IZ.pdf",
+   "সংস্কৃত",
+   "6",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/15_Work_and_Life_Oriented_Education/01_Work_and_Life_Oriented_Education__1Gy9byi4.pdf",
+   "Work and Life Oriented Education",
+   "6",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_6/15_Work_and_Life_Oriented_Education/02_Work_and_Life_Oriented_Education__1H-lAgzr.pdf",
+   "Work and Life Oriented Education",
+   "6",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/01_Bangla/01_আনন্দপাঠ__1CwvHeLD.pdf",
+   "আনন্দপাঠ",
+   "7",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__1gWHxsoJ.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "7",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/01_Bangla/01_সপ্তবর্ণা__15IDsWA0.pdf",
+   "সপ্তবর্ণা",
+   "7",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/02_English/01_English_Grammar_and_Composition__15Odrctw.pdf",
+   "English Grammar and Composition",
+   "7",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/02_English/01_English_for_Today__1XTG6vE0.pdf",
+   "English for Today",
+   "7",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/03_Mathematics/01_Mathematics__1iKHx1wx.pdf",
+   "Mathematics",
+   "7",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/03_Mathematics/02_Mathematics__17nGqi6X.pdf",
+   "Mathematics",
+   "7",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/04_Science/01_বিজ্ঞান__1Pl_mZHW.pdf",
+   "বিজ্ঞান",
+   "7",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/04_Science/02_বিজ্ঞান__1lb7bQEz.pdf",
+   "বিজ্ঞান",
+   "7",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__1V8VQPcr.pdf",
+   "Bangladesh and Global Studies",
+   "7",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__1Rjkz4Hj.pdf",
+   "Bangladesh and Global Studies",
+   "7",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/01_Buddhist_Religion_Studies__1lg43XY8.pdf",
+   "Buddhist Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/02_Buddhist_Religion_Studies__1W1a0JhX.pdf",
+   "Buddhist Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/01_Christian_Religion_Studies__1sahu5iV.pdf",
+   "Christian Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/02_Christian_Religion_Studies__1lUwwWPh.pdf",
+   "Christian Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/01_Hindu_Religion_Studies__1tMZLEWq.pdf",
+   "Hindu Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/02_Hindu_Religion_Studies__1hqm1YHf.pdf",
+   "Hindu Religion Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/01_Islamic_Studies__1sLsI5_o.pdf",
+   "Islamic Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/02_Islamic_Studies__1BWNwxvv.pdf",
+   "Islamic Studies",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/06_Religion_and_Moral_Education/01_সহজ_আরবি_পাঠ__1-fmIPt8.pdf",
+   "সহজ আরবি পাঠ",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/07_ICT/01_Information_And_Communication_Technology__1EZM-Arp.pdf",
+   "Information And Communication Technology",
+   "7",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/07_ICT/02_Information_And_Communication_Technology__1LCG5mQF.pdf",
+   "Information And Communication Technology",
+   "7",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/08_Agriculture_and_Home_Science/01_Agriculture_Studies__1bOTeJWg.pdf",
+   "Agriculture Studies",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/08_Agriculture_and_Home_Science/02_Agriculture_Studies__1HYtDOWn.pdf",
+   "Agriculture Studies",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/08_Agriculture_and_Home_Science/01_গার্হস্থ্যবিজ্ঞান__1N5fgmRd.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/08_Agriculture_and_Home_Science/02_গার্হস্থ্যবিজ্ঞান__1xpKioY5.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/09_Arts_and_Crafts/01_Arts_and_Crafts__1tb9qoqY.pdf",
+   "Arts and Crafts",
+   "7",
+   "09_Arts_and_Crafts",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/09_Arts_and_Crafts/02_Arts_and_Crafts__1qCVTy-R.pdf",
+   "Arts and Crafts",
+   "7",
+   "09_Arts_and_Crafts",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/12_Physical_Education_and_Sports/01_Physical_Education_and_Health__1VYzECNF.pdf",
+   "Physical Education and Health",
+   "7",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/12_Physical_Education_and_Sports/02_Physical_Education_and_Health__1Ro0f8_3.pdf",
+   "Physical Education and Health",
+   "7",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/13_Music/01_সংগীত__1a53-DgX.pdf",
+   "সংগীত",
+   "7",
+   "13_Music",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/14_Languages/01_Language_and_Culture_of_Minority_Ethnic_Groups__1GHagpMQ.pdf",
+   "Language and Culture of Minority Ethnic Groups",
+   "7",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/14_Languages/02_Language_and_Culture_of_Minority_Ethnic_Groups__1-C2uvXz.pdf",
+   "Language and Culture of Minority Ethnic Groups",
+   "7",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/14_Languages/01_পালি__1M4ogfdQ.pdf",
+   "পালি",
+   "7",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/14_Languages/01_সংস্কৃত__1uhBjiqw.pdf",
+   "সংস্কৃত",
+   "7",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/15_Work_and_Life_Oriented_Education/01_Work_and_Life_Oriented_Education__1Sf9IiA3.pdf",
+   "Work and Life Oriented Education",
+   "7",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_7/15_Work_and_Life_Oriented_Education/02_Work_and_Life_Oriented_Education__16BrTYDe.pdf",
+   "Work and Life Oriented Education",
+   "7",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/01_Bangla/01_আনন্দপাঠ__1fm9ocm4.pdf",
+   "আনন্দপাঠ",
+   "8",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__117pXoJy.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "8",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/01_Bangla/01_সাহিত্য-কণিকা__14Hg8HRd.pdf",
+   "সাহিত্য-কণিকা",
+   "8",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/02_English/01_English_Grammar_and_Composition__1MG0Kr84.pdf",
+   "English Grammar and Composition",
+   "8",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/02_English/01_English_for_Today__1N7E-_Dg.pdf",
+   "English for Today",
+   "8",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/03_Mathematics/01_Mathematics__1UTGLGuQ.pdf",
+   "Mathematics",
+   "8",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/03_Mathematics/02_Mathematics__19-BM0RF.pdf",
+   "Mathematics",
+   "8",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/04_Science/01_বিজ্ঞান__1a5-WIfG.pdf",
+   "বিজ্ঞান",
+   "8",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/04_Science/02_বিজ্ঞান__1x4Pb9yt.pdf",
+   "বিজ্ঞান",
+   "8",
+   "04_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__1HIxFLkg.pdf",
+   "Bangladesh and Global Studies",
+   "8",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__1vokuV3o.pdf",
+   "Bangladesh and Global Studies",
+   "8",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/01_Buddhist_Religion_Studies__1korLpjZ.pdf",
+   "Buddhist Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/02_Buddhist_Religion_Studies__1Mv7viQS.pdf",
+   "Buddhist Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/01_Christian_Religion_Studies__1Zi57J9P.pdf",
+   "Christian Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/02_Christian_Religion_Studies__1BSo9zr-.pdf",
+   "Christian Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/01_Hindu_Religion_Studies__1t47vMMl.pdf",
+   "Hindu Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/02_Hindu_Religion_Studies__1_riBeep.pdf",
+   "Hindu Religion Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/01_Islamic_Studies__1108SRYa.pdf",
+   "Islamic Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/02_Islamic_Studies__1zaEau5h.pdf",
+   "Islamic Studies",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/06_Religion_and_Moral_Education/01_সহজ_আরবি_পাঠ__1I4966t-.pdf",
+   "সহজ আরবি পাঠ",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/07_ICT/01_Information_And_Communication_Technology__152cFSzv.pdf",
+   "Information And Communication Technology",
+   "8",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/07_ICT/02_Information_And_Communication_Technology__1Z3f9fIU.pdf",
+   "Information And Communication Technology",
+   "8",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/08_Agriculture_and_Home_Science/01_Agriculture_Studies__1OryZ5xR.pdf",
+   "Agriculture Studies",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/08_Agriculture_and_Home_Science/02_Agriculture_Studies__1hpNzkGv.pdf",
+   "Agriculture Studies",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/08_Agriculture_and_Home_Science/01_গার্হস্থ্যবিজ্ঞান__1vODdjg4.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/08_Agriculture_and_Home_Science/02_গার্হস্থ্যবিজ্ঞান__1_YZytnP.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/09_Arts_and_Crafts/01_Arts_and_Crafts__English_Version__14g0JrkD.pdf",
+   "Arts and Crafts",
+   "8",
+   "09_Arts_and_Crafts",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_8/09_Arts_and_Crafts/02_Arts_and_Crafts__1DR-3Sb7.pdf",
+   "Arts and Crafts",
+   "8",
+   "09_Arts_and_Crafts",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/12_Physical_Education_and_Sports/01_Physical_Education_and_Health__1uHVBwpr.pdf",
+   "Physical Education and Health",
+   "8",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/12_Physical_Education_and_Sports/02_Physical_Education_and_Health__11SZZ6ml.pdf",
+   "Physical Education and Health",
+   "8",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/13_Music/01_সংগীত__1dNmNrKz.pdf",
+   "সংগীত",
+   "8",
+   "13_Music",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/14_Languages/01_পালি__1DeUhz6u.pdf",
+   "পালি",
+   "8",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/14_Languages/01_সংস্কৃত__1G9lQJ5p.pdf",
+   "সংস্কৃত",
+   "8",
+   "14_Languages",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/15_Work_and_Life_Oriented_Education/01_Work_and_Life_Oriented_Education__1QULadFx.pdf",
+   "Work and Life Oriented Education",
+   "8",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_8/15_Work_and_Life_Oriented_Education/02_Work_and_Life_Oriented_Education__1wfkrsdi.pdf",
+   "Work and Life Oriented Education",
+   "8",
+   "15_Work_and_Life_Oriented_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/01_Bangla/01_বাংলা_ভাষার_ব্যাকরণ_ও_নির্মিতি__Bangla_Version__14pcG6SD.pdf",
+   "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+   "9-10",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/01_Bangla/01_বাংলা_সহপাঠ__Bangla_Version__1uNspy7q.pdf",
+   "বাংলা সহপাঠ",
+   "9-10",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/01_Bangla/01_বাংলা_সাহিত্য__Bangla_Version__1EL_DZGQ.pdf",
+   "বাংলা সাহিত্য",
+   "9-10",
+   "01_Bangla",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/02_English/01_English_Grammar_and_Composition__Bangla_Version__1iVqQ5X3.pdf",
+   "English Grammar and Composition",
+   "9-10",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/02_English/01_English_for_Today__Bangla_Version__1Y7ygihk.pdf",
+   "English for Today",
+   "9-10",
+   "02_English",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/03_Mathematics/01_Higher_Mathematics__Bangla_Version__1U_q1wBT.pdf",
+   "Higher Mathematics",
+   "9-10",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/03_Mathematics/02_Higher_Mathematics__11fvFRZ-.pdf",
+   "Higher Mathematics",
+   "9-10",
+   "03_Mathematics",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/03_Mathematics/01_Mathematics__Bangla_Version__1IuuYwHX.pdf",
+   "Mathematics",
+   "9-10",
+   "03_Mathematics",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/03_Mathematics/02_Mathematics__English_Version__1qMHB4hC.pdf",
+   "Mathematics",
+   "9-10",
+   "03_Mathematics",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/04_Science/01_Chemistry__Bangla_Version__1m2QJVWB.pdf",
+   "Chemistry",
+   "9-10",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/04_Science/02_Chemistry__English_Version__1jPQhyTe.pdf",
+   "Chemistry",
+   "9-10",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/04_Science/01_জীববিজ্ঞান__Bangla_Version__1cbxXBB1.pdf",
+   "জীববিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/04_Science/02_জীববিজ্ঞান__English_Version__1XtQupmV.pdf",
+   "জীববিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/04_Science/01_পদার্থবিজ্ঞান__Bangla_Version__121GCSD2.pdf",
+   "পদার্থবিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/04_Science/02_পদার্থবিজ্ঞান__English_Version__1kL28DEm.pdf",
+   "পদার্থবিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/04_Science/01_বিজ্ঞান__Bangla_Version__12dYZXPK.pdf",
+   "বিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/04_Science/02_বিজ্ঞান__English_Version__1qp8zs7A.pdf",
+   "বিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__Bangla_Version__1C7K6iGB.pdf",
+   "Bangladesh and Global Studies",
+   "9-10",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/05_Bangladesh_and_Global_Studies/02_Bangladesh_and_Global_Studies__1HtBkio-.pdf",
+   "Bangladesh and Global Studies",
+   "9-10",
+   "05_Bangladesh_and_Global_Studies",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/01_Buddhist_Religion_Studies__Bangla_Version__1DfSaCPJ.pdf",
+   "Buddhist Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/02_Buddhist_Religion_Studies__1FjRhLY2.pdf",
+   "Buddhist Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/01_Christian_Religion_Studies__Bangla_Version__11ailuI9.pdf",
+   "Christian Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/02_Christian_Religion_Studies__16YP-Wo-.pdf",
+   "Christian Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/01_Hindu_Religion_Studies__Bangla_Version__1m0a0ak7.pdf",
+   "Hindu Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/02_Hindu_Religion_Studies__1ydK3Y84.pdf",
+   "Hindu Religion Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/01_Islamic_Studies__Bangla_Version__18UfJre9.pdf",
+   "Islamic Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/06_Religion_and_Moral_Education/02_Islamic_Studies__10k50ImE.pdf",
+   "Islamic Studies",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/07_ICT/01_Information_And_Communication_Technology__1AmD4GLe.pdf",
+   "Information And Communication Technology",
+   "9-10",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/07_ICT/02_Information_And_Communication_Technology__10DYq8yu.pdf",
+   "Information And Communication Technology",
+   "9-10",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/08_Agriculture_and_Home_Science/01_Agriculture_Studies__Bangla_Version__1kLJsU1f.pdf",
+   "Agriculture Studies",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/08_Agriculture_and_Home_Science/02_Agriculture_Studies__1DH0MtYn.pdf",
+   "Agriculture Studies",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/08_Agriculture_and_Home_Science/01_গার্হস্থ্যবিজ্ঞান__Bangla_Version__1S_tT3gB.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/08_Agriculture_and_Home_Science/02_গার্হস্থ্যবিজ্ঞান__14naWCQu.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/09_Arts_and_Crafts/01_Arts_and_Crafts__Bangla_Version__1-eX8__u.pdf",
+   "Arts and Crafts",
+   "9-10",
+   "09_Arts_and_Crafts",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/09_Arts_and_Crafts/02_Arts_and_Crafts__1Qf1DOdP.pdf",
+   "Arts and Crafts",
+   "9-10",
+   "09_Arts_and_Crafts",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/10_Social_Science/01_Civics_and_Citizenship__Bangla_Version__12pHjW5l.pdf",
+   "Civics and Citizenship",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/10_Social_Science/02_Civics_and_Citizenship__English_Version__1oK-YxEk.pdf",
+   "Civics and Citizenship",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Class_9-10/10_Social_Science/01_Economics__Bangla_Version__1aJVfyY6.pdf",
+   "Economics",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/10_Social_Science/02_Economics__1H9MOgYf.pdf",
+   "Economics",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/10_Social_Science/01_Geography_and_Environment__Bangla_Version__1Z0mkg4d.pdf",
+   "Geography and Environment",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/10_Social_Science/02_Geography_and_Environment__1Uiwpl_K.pdf",
+   "Geography and Environment",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/10_Social_Science/01_History_of_Bangladesh_and_World_Civilization__Bangla_Version__14zEZ5cH.pdf",
+   "History of Bangladesh and World Civilization",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/10_Social_Science/02_History_of_Bangladesh_and_World_Civilization__19imJIV5.pdf",
+   "History of Bangladesh and World Civilization",
+   "9-10",
+   "10_Social_Science",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/01_Business_Entrepreneurship__Bangla_Version__1gBFoWrP.pdf",
+   "Business Entrepreneurship",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/02_Business_Entrepreneurship__1DbSAWrM.pdf",
+   "Business Entrepreneurship",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/01_ক্যারিয়ার_শিক্ষা__Bangla_Version__1TEbe89E.pdf",
+   "ক্যারিয়ার শিক্ষা",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/02_ক্যারিয়ার_শিক্ষা__1fhHIJ2p.pdf",
+   "ক্যারিয়ার শিক্ষা",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/01_ফিন্যান্স_ও_ব্যাংকিং__Bangla_Version__1hUOZbxt.pdf",
+   "ফিন্যান্স ও ব্যাংকিং",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/02_ফিন্যান্স_ও_ব্যাংকিং__17UEPHe1.pdf",
+   "ফিন্যান্স ও ব্যাংকিং",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/01_হিসাববিজ্ঞান__Bangla_Version__1cY77zp-.pdf",
+   "হিসাববিজ্ঞান",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/11_Business_and_Career/02_হিসাববিজ্ঞান__1USYxWHz.pdf",
+   "হিসাববিজ্ঞান",
+   "9-10",
+   "11_Business_and_Career",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/12_Physical_Education_and_Sports/01_Physical_Education,_Health_Science_and_Sports__Bangla_Version__1Wc9V9py.pdf",
+   "Physical Education, Health Science and Sports",
+   "9-10",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/12_Physical_Education_and_Sports/02_Physical_Education,_Health_Science_and_Sports__1hzrpvh9.pdf",
+   "Physical Education, Health Science and Sports",
+   "9-10",
+   "12_Physical_Education_and_Sports",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_9-10/13_Music/01_সংগীত__Bangla_Version__1u7Cg0yC.pdf",
+   "সংগীত",
+   "9-10",
+   "13_Music",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/14_Languages/01_আরবি__Bangla_Version__1S_HjYdu.pdf",
+   "আরবি",
+   "9-10",
+   "14_Languages",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/14_Languages/01_পালি__Bangla_Version__1zsokXhV.pdf",
+   "পালি",
+   "9-10",
+   "14_Languages",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_9-10/14_Languages/01_সংস্কৃত__Bangla_Version__1IsfgrET.pdf",
+   "সংস্কৃত",
+   "9-10",
+   "14_Languages",
+   "general",
+   "Bangla_Version"
+  ],
+  [
+   "Class_11-12/01_Bangla/01_সহপাঠ__1xwZ1GmH.pdf",
+   "সহপাঠ",
+   "11-12",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_11-12/01_Bangla/01_সাহিত্যপাঠ__11tNq5F0.pdf",
+   "সাহিত্যপাঠ",
+   "11-12",
+   "01_Bangla",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_11-12/02_English/01_English_for_Today__1MJuzkvo.pdf",
+   "English for Today",
+   "11-12",
+   "02_English",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_11-12/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি__16AVZQzh.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "11-12",
+   "07_ICT",
+   "general",
+   "Standard"
+  ],
+  [
+   "Class_11-12/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি_(ইংলিশ_ভার্সন)__English_Version__1eCW2zRZ.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি (ইংলিশ ভার্সন)",
+   "11-12",
+   "07_ICT",
+   "general",
+   "English_Version"
+  ],
+  [
+   "Dakhil/Class_6/01_Bangla/01_চারুপাঠ__Dakhil__1kVd3rfR.pdf",
+   "চারুপাঠ",
+   "6",
+   "01_Bangla",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_6/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__1CrItEnP.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "6",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/02_English/01_English_Grammar_and_Composition__1p4u3Brb.pdf",
+   "English Grammar and Composition",
+   "6",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/02_English/01_English_for_Today__1zJDXITQ.pdf",
+   "English for Today",
+   "6",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/03_Mathematics/01_গণিত__1zymH2vQ.pdf",
+   "গণিত",
+   "6",
+   "03_Mathematics",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/04_Science/01_বিজ্ঞান__1DZpkVNE.pdf",
+   "বিজ্ঞান",
+   "6",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__Dakhil__1zq2sGCB.pdf",
+   "Bangladesh and Global Studies",
+   "6",
+   "05_Bangladesh_and_Global_Studies",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_6/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__1pbw0yPW.pdf",
+   "আকাইদ ও ফিকহ",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/06_Religion_and_Moral_Education/01_আললুগাতুল_আরাবিয়্যাতুল_ইত্তিসালিয়্যাহ__1DKEnKGP.pdf",
+   "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/06_Religion_and_Moral_Education/01_কাওয়াইদুল_লুগাতিল_আরাবিয়্যাহ__1DkKNXJH.pdf",
+   "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__1jRnDP3u.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "6",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি__1y7H8fnU.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "6",
+   "07_ICT",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/08_Agriculture_and_Home_Science/01_কৃষিশিক্ষা__1H59Qmm4.pdf",
+   "কৃষিশিক্ষা",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/08_Agriculture_and_Home_Science/01_গার্হস্থ্য_বিজ্ঞান__1i94EbR2.pdf",
+   "গার্হস্থ্য বিজ্ঞান",
+   "6",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_6/12_Physical_Education_and_Sports/01_শারীরিক_শিক্ষা_ও_স্বাস্থ্য__1G_N1x54.pdf",
+   "শারীরিক শিক্ষা ও স্বাস্থ্য",
+   "6",
+   "12_Physical_Education_and_Sports",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__1h5AXybz.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "7",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/01_Bangla/01_সপ্তবর্ণা__1fhfio1J.pdf",
+   "সপ্তবর্ণা",
+   "7",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/02_English/01_English_Grammar_and_Composition__1c4nytde.pdf",
+   "English Grammar and Composition",
+   "7",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/02_English/01_English_for_Today__1e6HNMnZ.pdf",
+   "English for Today",
+   "7",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/03_Mathematics/01_গণিত__1AI1vlqb.pdf",
+   "গণিত",
+   "7",
+   "03_Mathematics",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/04_Science/01_বিজ্ঞান__1iwlk1bU.pdf",
+   "বিজ্ঞান",
+   "7",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__1bucQhSG.pdf",
+   "Bangladesh and Global Studies",
+   "7",
+   "05_Bangladesh_and_Global_Studies",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__1jjQ_JdO.pdf",
+   "আকাইদ ও ফিকহ",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/06_Religion_and_Moral_Education/01_আললুগাতুল_আরাবিয়্যাতুল_ইত্তিসালিয়্যাহ__1p-HZuwU.pdf",
+   "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/06_Religion_and_Moral_Education/01_কাওয়াইদুল_লুগাতিল_আরাবিয়্যাহ__15xspYHx.pdf",
+   "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__1rnQCcfw.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "7",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি__11pnFIdh.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "7",
+   "07_ICT",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/08_Agriculture_and_Home_Science/01_কৃষিশিক্ষা__160O1dq0.pdf",
+   "কৃষিশিক্ষা",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/08_Agriculture_and_Home_Science/01_গার্হস্থ্য_বিজ্ঞান__1ypUtq6b.pdf",
+   "গার্হস্থ্য বিজ্ঞান",
+   "7",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_7/12_Physical_Education_and_Sports/01_শারীরিক_শিক্ষা_ও_স্বাস্থ্য__Dakhil__1gVKk1cU.pdf",
+   "শারীরিক শিক্ষা ও স্বাস্থ্য",
+   "7",
+   "12_Physical_Education_and_Sports",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_7/15_Work_and_Life_Oriented_Education/01_কর্ম_ও_জীবনমুখী_শিক্ষা__1koCFAku.pdf",
+   "কর্ম ও জীবনমুখী শিক্ষা",
+   "7",
+   "15_Work_and_Life_Oriented_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/01_Bangla/01_বাংলা_ব্যাকরণ_ও_নির্মিতি__1LLvY5gL.pdf",
+   "বাংলা ব্যাকরণ ও নির্মিতি",
+   "8",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/01_Bangla/01_সাহিত্য-কণিকা__14uLH8Nd.pdf",
+   "সাহিত্য-কণিকা",
+   "8",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/02_English/01_English_Grammar_and_Composition__1HucygtM.pdf",
+   "English Grammar and Composition",
+   "8",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/02_English/01_English_for_Today__1J1W5Z5s.pdf",
+   "English for Today",
+   "8",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/03_Mathematics/01_গণিত__1EzV9bVR.pdf",
+   "গণিত",
+   "8",
+   "03_Mathematics",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/04_Science/01_বিজ্ঞান__1l2eOJOJ.pdf",
+   "বিজ্ঞান",
+   "8",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__1DfF5q7Y.pdf",
+   "আকাইদ ও ফিকহ",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/06_Religion_and_Moral_Education/01_আললুগাতুল_আরাবিয়্যাতুল_ইত্তিসালিয়্যাহ__1k_btFPK.pdf",
+   "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/06_Religion_and_Moral_Education/01_কাওয়াইদুল_লুগাতিল_আরাবিয়্যাহ__1PhWu56_.pdf",
+   "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__1V0UTZ3r.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "8",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি__1IGj9nea.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "8",
+   "07_ICT",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/08_Agriculture_and_Home_Science/01_কৃষিশিক্ষা__1bSUrQ17.pdf",
+   "কৃষিশিক্ষা",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/08_Agriculture_and_Home_Science/01_গার্হস্থ্য_বিজ্ঞান__1MDvBtw7.pdf",
+   "গার্হস্থ্য বিজ্ঞান",
+   "8",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/12_Physical_Education_and_Sports/01_শারীরিক_শিক্ষা_ও_স্বাস্থ্য__1E86gfTO.pdf",
+   "শারীরিক শিক্ষা ও স্বাস্থ্য",
+   "8",
+   "12_Physical_Education_and_Sports",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/15_Work_and_Life_Oriented_Education/01_কর্ম_ও_জীবনমুখী_শিক্ষা__1hanucq5.pdf",
+   "কর্ম ও জীবনমুখী শিক্ষা",
+   "8",
+   "15_Work_and_Life_Oriented_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_8/15_Work_and_Life_Oriented_Education/01_বাংলাদেশ_ও_বিশ্ব_পরিচয়__Dakhil__1rQlxAQS.pdf",
+   "বাংলাদেশ ও বিশ্ব পরিচয়",
+   "8",
+   "15_Work_and_Life_Oriented_Education",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_9-10/01_Bangla/01_বাংলা_ভাষার_ব্যাকরণ_ও_নির্মিতি__Dakhil__1WT2JT7V.pdf",
+   "বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+   "9-10",
+   "01_Bangla",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_9-10/01_Bangla/01_বাংলা_সাহিত্য__1ZQzUR8j.pdf",
+   "বাংলা সাহিত্য",
+   "9-10",
+   "01_Bangla",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/02_English/01_English_Grammar_and_Composition__1d3sXGQY.pdf",
+   "English Grammar and Composition",
+   "9-10",
+   "02_English",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/02_English/01_English_for_Today__Dakhil__1pIuyetT.pdf",
+   "English for Today",
+   "9-10",
+   "02_English",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_9-10/03_Mathematics/01_উচ্চতর_গণিত__16ibFdgh.pdf",
+   "উচ্চতর গণিত",
+   "9-10",
+   "03_Mathematics",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/03_Mathematics/01_গণিত__1x6hbKYD.pdf",
+   "গণিত",
+   "9-10",
+   "03_Mathematics",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/04_Science/01_জীববিজ্ঞান__1poT9QTs.pdf",
+   "জীববিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/04_Science/01_পদার্থবিজ্ঞান__1FwvgM6U.pdf",
+   "পদার্থবিজ্ঞান",
+   "9-10",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/04_Science/01_রসায়ন__1GXnyk_e.pdf",
+   "রসায়ন",
+   "9-10",
+   "04_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/05_Bangladesh_and_Global_Studies/01_Bangladesh_and_Global_Studies__1k8lgAYg.pdf",
+   "Bangladesh and Global Studies",
+   "9-10",
+   "05_Bangladesh_and_Global_Studies",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_আকাইদ_ও_ফিকহ__1xvkqi_n.pdf",
+   "আকাইদ ও ফিকহ",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_আললুগাতুল_আরাবিয়্যাতুল_ইত্তিসালিয়্যাহ__135eT1CT.pdf",
+   "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_ইসলামের_ইতিহাস__1TjE8myR.pdf",
+   "ইসলামের ইতিহাস",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_কাওয়াইদুল_লুগাতিল_আরাবিয়্যাহ__168e_UU1.pdf",
+   "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_কুরআন_মাজিদ_ও_তাজভিদ__1FabmMA0.pdf",
+   "কুরআন মাজিদ ও তাজভিদ",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/06_Religion_and_Moral_Education/01_হাদিস_শরিফ__1JceRet1.pdf",
+   "হাদিস শরিফ",
+   "9-10",
+   "06_Religion_and_Moral_Education",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/07_ICT/01_তথ্য_ও_যোগাযোগ_প্রযুক্তি__1fbz09a5.pdf",
+   "তথ্য ও যোগাযোগ প্রযুক্তি",
+   "9-10",
+   "07_ICT",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/08_Agriculture_and_Home_Science/01_কৃষিশিক্ষা__12Ln2PZX.pdf",
+   "কৃষিশিক্ষা",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/08_Agriculture_and_Home_Science/01_গার্হস্থ্যবিজ্ঞান__1N33i4Rb.pdf",
+   "গার্হস্থ্যবিজ্ঞান",
+   "9-10",
+   "08_Agriculture_and_Home_Science",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/10_Social_Science/01_পৌরনীতি_ও_নাগরিকতা__Dakhil__1m8ezY4-.pdf",
+   "পৌরনীতি ও নাগরিকতা",
+   "9-10",
+   "10_Social_Science",
+   "dakhil",
+   "Dakhil"
+  ],
+  [
+   "Dakhil/Class_9-10/11_Business_and_Career/01_ক্যারিয়ার_শিক্ষা__1KywA4Ym.pdf",
+   "ক্যারিয়ার শিক্ষা",
+   "9-10",
+   "11_Business_and_Career",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Dakhil/Class_9-10/12_Physical_Education_and_Sports/01_শারীরিক_শিক্ষা,_স্বাস্থ্যবিজ্ঞান_ও_খেলাধুলা__1afC1cbD.pdf",
+   "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+   "9-10",
+   "12_Physical_Education_and_Sports",
+   "dakhil",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_6/15_Work_and_Life_Oriented_Education/01_কর্মমুখী_প্রকৌশল_শিক্ষা-১__1eRJu6gN.pdf",
+   "কর্মমুখী প্রকৌশল শিক্ষা-১",
+   "6",
+   "15_Work_and_Life_Oriented_Education",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_7/15_Work_and_Life_Oriented_Education/01_কর্মমুখী_প্রকৌশল_শিক্ষা-২__1fDztk4s.pdf",
+   "কর্মমুখী প্রকৌশল শিক্ষা-২",
+   "7",
+   "15_Work_and_Life_Oriented_Education",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_8/15_Work_and_Life_Oriented_Education/01_কর্মমুখী_প্রকৌশল_শিক্ষা-৩__1eCaxt79.pdf",
+   "কর্মমুখী প্রকৌশল শিক্ষা-৩",
+   "8",
+   "15_Work_and_Life_Oriented_Education",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অটোমোবাইল_অ্যান্ড_ইলেকট্রিক_বেসিকস-১__1dWHacei.pdf",
+   "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অটোমোবাইল_অ্যান্ড_ইলেকট্রিক_বেসিকস-২__14xwXHoI.pdf",
+   "অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অ্যাগ্রোবেসড_ফুড-_১__1-s3GeLj.pdf",
+   "অ্যাগ্রোবেসড ফুড- ১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অ্যাগ্রোবেসড_ফুড-_২__1l4pQ1Zp.pdf",
+   "অ্যাগ্রোবেসড ফুড- ২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অ্যাপারেল_ম্যানুফেকচারিং_বেসিকস-১__1ngOz0c-.pdf",
+   "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_অ্যাপারেল_ম্যানুফেকচারিং_বেসিকস-২__1Rm2ISwi.pdf",
+   "অ্যাপারেল ম্যানুফেকচারিং বেসিকস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_আইটি_সাপোর্ট_অ্যান্ড_আইওটি_বেসিকস-১__15GMc3uC.pdf",
+   "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_আইটি_সাপোর্ট_অ্যান্ড_আইওটি_বেসিকস-২__1zOULgyi.pdf",
+   "আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_আর্কিটেকচারাল_ড্রাফটিং_উইথ_ক্যাড-১__1bqF4KBu.pdf",
+   "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_আর্কিটেকচারাল_ড্রাফটিং_উইথ_ক্যাড-২__10lwpI7x.pdf",
+   "আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ইঞ্জিনিয়ারিং_ড্রয়িং__1RbiGMMP.pdf",
+   "ইঞ্জিনিয়ারিং ড্রয়িং",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ইলেকট্রিক্যাল_মেইনটেন্যান্স_ওয়ার্কস-১__1vttdP8D.pdf",
+   "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ইলেকট্রিক্যাল_মেইনটেন্যান্স_ওয়ার্কস-২__1saY4Og6.pdf",
+   "ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_উইভিং-১__1JGkYYsA.pdf",
+   "উইভিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_উইভিং-২__1t-Ld-rn.pdf",
+   "উইভিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_উড_ওয়ার্কিং_-১__1US_reMc.pdf",
+   "উড ওয়ার্কিং -১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_উড_ওয়ার্কিং_-২__1MnlnIgh.pdf",
+   "উড ওয়ার্কিং -২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ওয়েন্ডিং_অ্যান্ড_ফেব্রিকেশন-১__1fWHWIyl.pdf",
+   "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ওয়েন্ডিং_অ্যান্ড_ফেব্রিকেশন-২__1JpU7f7Y.pdf",
+   "ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেল_ইলেকট্রনিক্স-_১__1tNMvfIR.pdf",
+   "জেনারেল ইলেকট্রনিক্স- ১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেল_ইলেকট্রনিক্স-_২__16cgokqw.pdf",
+   "জেনারেল ইলেকট্রনিক্স- ২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেল_মেকানিক্স-১__1YU6Uegi.pdf",
+   "জেনারেল মেকানিক্স-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেল_মেকানিক্স-২__1d-OeNxf.pdf",
+   "জেনারেল মেকানিক্স-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেলে_ইলেকট্রিক্যাল_ওয়ার্কস-১__1h25GwwV.pdf",
+   "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_জেনারেলে_ইলেকট্রিক্যাল_ওয়ার্কস-২__1lTTtLOq.pdf",
+   "জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ডাইং,_প্রিন্টিং_অ্যান্ড_ফিনিশিং-১__1Ig-Dm9a.pdf",
+   "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ডাইং,_প্রিন্টিং_অ্যান্ড_ফিনিশিং-২__18QRI2QO.pdf",
+   "ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_নিটিং-১__1EGiYH92.pdf",
+   "নিটিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_নিটিং-২__1fCSz2mk.pdf",
+   "নিটিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_পেশেন্ট_কেয়ার_টেকনিক-১__1axTrA5I.pdf",
+   "পেশেন্ট কেয়ার টেকনিক-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_পেশেন্ট_কেয়ার_টেকনিক-২__1VyQeodA.pdf",
+   "পেশেন্ট কেয়ার টেকনিক-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_পোল্ট্রি_রিয়ারিং_অ্যান্ড_ফার্মিং-১__1v3Sp2wF.pdf",
+   "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_পোল্ট্রি_রিয়ারিং_অ্যান্ড_ফার্মিং-২__1PB6st51.pdf",
+   "পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_প্লাম্বিং_অ্যান্ড_পাইপ_ফিটিংস-১__1XJnqHtP.pdf",
+   "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_প্লাম্বিং_অ্যান্ড_পাইপ_ফিটিংস-২__1L23wWki.pdf",
+   "প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফার্ম_মেশিনারি-১__1qR7DLgj.pdf",
+   "ফার্ম মেশিনারি-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফার্ম_মেশিনারি-২__1WbwdpXo.pdf",
+   "ফার্ম মেশিনারি-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফিস_কালচার_অ্যান্ড_ব্রিডিং-১__1YmLnxqk.pdf",
+   "ফিস কালচার অ্যান্ড ব্রিডিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফিস_কালচার_অ্যান্ড_ব্রিডিং-২__1Ov9lAE0.pdf",
+   "ফিস কালচার অ্যান্ড ব্রিডিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফুড_প্রসেসিং_অ্যান্ড_প্রিজারভেশন-১__1y9gOQTH.pdf",
+   "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফুড_প্রসেসিং_অ্যান্ড_প্রিজারভেশন-২__14KaQbFY.pdf",
+   "ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফ্রুট_অ্যান্ড_ভেজিটেবল_কাল্টিভেশন-১__1fPZmb1L.pdf",
+   "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_ফ্রুট_অ্যান্ড_ভেজিটেবল_কাল্টিভেশন-২__13v6hKX-.pdf",
+   "ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_বিল্ডিং_মেইনটেন্যান্স-১__1hoIgyb4.pdf",
+   "বিল্ডিং মেইনটেন্যান্স-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_বিল্ডিং_মেইনটেন্যান্স-২__1biv9D5P.pdf",
+   "বিল্ডিং মেইনটেন্যান্স-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_মেকানিক্যাল_ড্রাফটিং_উইথ_ক্যাড-১__1Lg0MVGe.pdf",
+   "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_মেকানিক্যাল_ড্রাফটিং_উইথ_ক্যাড-২__1L7bMkn6.pdf",
+   "মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_মেশিন_অপারেশন_বেসিকস-১__1r-TLpXs.pdf",
+   "মেশিন অপারেশন বেসিকস-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_মেশিন_অপারেশন_বেসিকস-২__19oMh7do.pdf",
+   "মেশিন অপারেশন বেসিকস-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_রেফ্রিজারেশন_অ্যান্ড_এয়ার_কন্ডিশনিং-১__1Yn0fUqe.pdf",
+   "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_রেফ্রিজারেশন_অ্যান্ড_এয়ার_কন্ডিশনিং-২__1gDhQg8p.pdf",
+   "রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_লাইভস্টক_রিয়ারিং_অ্যান্ড_ফার্মিং-১__1YRV918A.pdf",
+   "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_লাইভস্টক_রিয়ারিং_অ্যান্ড_ফার্মিং-২__1wsqnA6e.pdf",
+   "লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_শ্রিম্প_কালচার_অ্যান্ড_ব্রিডিং-১__10rgxsQn.pdf",
+   "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_শ্রিম্প_কালচার_অ্যান্ড_ব্রিডিং-২__12_4ozH4.pdf",
+   "শ্রিম্প কালচার অ্যান্ড ব্রিডিং-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_সিভিল_কনস্ট্রাকশন_অ্যান্ড_সেফটি-১__1mC5q0NR.pdf",
+   "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_সিভিল_কনস্ট্রাকশন_অ্যান্ড_সেফটি-২__12b-aOY1.pdf",
+   "সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_সিভিল_ড্রাফটিং_উইথ_ক্যাড-১__1Vs0LgHg.pdf",
+   "সিভিল ড্রাফটিং উইথ ক্যাড-১",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ],
+  [
+   "Vocational/Class_9/16_Vocational_Training/01_সিভিল_ড্রাফটিং_উইথ_ক্যাড-২__1mNwFHcL.pdf",
+   "সিভিল ড্রাফটিং উইথ ক্যাড-২",
+   "9",
+   "16_Vocational_Training",
+   "vocational",
+   "Standard"
+  ]
+ ],
+ "review": [
+  {
+   "drive_id": "1B7JTf9c-3xwzc_RGeAy4t6SVFUvaaS1A",
+   "nctb_title": "কর্ম ও জীবনমুখী শিক্ষা",
+   "nctb_source_url": "https://www.nctb.cloud/textbooks/2025/dakhil/class-6/",
+   "drive_view_url": "https://drive.google.com/file/d/1B7JTf9c-3xwzc_RGeAy4t6SVFUvaaS1A/view",
+   "reason": "NCTB-linked Google Drive file returned HTTP 404"
+  }
+ ]
+}

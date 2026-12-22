@@ -1,0 +1,5 @@
+# NCTB PDF binaries are too large for GitHub (6.38 GB; 3 files >100 MiB).
+# Sequencing metadata, manifests and README are tracked; PDFs can be restored
+# via the Drive IDs in catalog.json / manifest.jsonl.
+*.pdf
+*.tmp
