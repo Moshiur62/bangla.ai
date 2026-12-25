@@ -13,5 +13,5 @@ Schema/provenance validation is not semantic verification.
 | job06 | cline | T26, T27, T28, T29, T30 | 10 | 2 | schema_validated | Schema/provenance checks passed; semantics not independently verified |
 | job07 | kilo | T31, T32, T33, T34, T35 | 10 | 2 | schema_validated | Schema/provenance checks passed; semantics not independently verified |
 | job08 | codex | T36, T37, T38, T39, T40 | 10 | 2 | schema_validated | Schema/provenance checks passed; semantics not independently verified |
-| job09 | opencode | T41, T42, T43, T44, T45 | 10 | 2 | running | Worker reports running; inspect run.json before retrying |
-| job10 | cline | T46, T47, T48, T49, T50 | 6 | 2 | waiting | Not launched |
+| job09 | opencode | T41, T42, T43, T44, T45 | 10 | 2 | needs_attention | Agent exited unsuccessfully; inspect local logs |
+| job10 | cline | T46, T47, T48, T49, T50 | 6 | 2 | schema_validated | Schema/provenance checks passed; semantics not independently verified |

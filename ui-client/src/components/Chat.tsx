@@ -13,12 +13,50 @@ interface ChatResponse {
   error?: string;
 }
 
+interface ChatModelOption {
+  id: string;
+  label: string;
+  provider: 'gpt' | 'huggingface';
+}
+
 const Chat = () => {
   const [messages, setMessages] = useState<Message[]>([]);
+  const [models, setModels] = useState<ChatModelOption[]>([]);
+  const [selectedModelId, setSelectedModelId] = useState('');
   const [draft, setDraft] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    const loadModels = async () => {
+      try {
+        const response = await fetch('/api/chat/models', { signal: controller.signal });
+        const data = await response.json() as { models?: ChatModelOption[]; error?: string };
+        if (!response.ok) {
+          throw new Error(data.error || `Request failed (${response.status})`);
+        }
+        if (!Array.isArray(data.models) || data.models.length === 0) {
+          throw new Error(
+            'কোনো মডেল কনফিগার নেই। backend/.env-এ GPT_API_KEY অথবা HUGGINGFACE_API_KEY/HF_TOKEN ও HUGGINGFACE_MODELS সেট করুন।',
+          );
+        }
+
+        setModels(data.models);
+        setSelectedModelId(data.models[0].id);
+        setError('');
+      } catch (loadError) {
+        if (!controller.signal.aborted) {
+          setError(loadError instanceof Error ? loadError.message : 'মডেল তালিকা পাওয়া যায়নি।');
+        }
+      }
+    };
+
+    void loadModels();
+    return () => controller.abort();
+  }, []);
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -27,6 +65,10 @@ const Chat = () => {
   const sendMessage = async (content: string, file?: File) => {
     const userContent = content.trim();
     if ((!userContent && !file) || loading) return;
+    if (!selectedModelId) {
+      setError('বার্তা পাঠানোর আগে একটি কনফিগার করা মডেল নির্বাচন করুন।');
+      return;
+    }
 
     let fileContent: string | undefined;
     if (file) {
@@ -60,7 +102,7 @@ const Chat = () => {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          model: 'gpt',
+          model: selectedModelId,
           messages: nextMessages.map(({ role, content: messageContent }) => ({
             role,
             content: messageContent,
@@ -107,19 +149,35 @@ const Chat = () => {
           <h2>কথোপকথন</h2>
           <p>আপনার প্রশ্ন লিখুন অথবা ভয়েস ব্যবহার করুন</p>
         </div>
-        {messages.length > 0 && (
-          <button
-            className="clear-button"
-            type="button"
-            onClick={() => {
-              setMessages([]);
-              setError('');
-            }}
-            disabled={loading}
-          >
-            নতুন চ্যাট
-          </button>
-        )}
+        <div className="chat-heading-actions">
+          <label className="model-picker">
+            <span>মডেল</span>
+            <select
+              value={selectedModelId}
+              onChange={event => setSelectedModelId(event.target.value)}
+              disabled={loading || models.length === 0}
+              aria-label="মডেল নির্বাচন"
+            >
+              {models.length === 0 && <option value="">কোনো মডেল নেই</option>}
+              {models.map(model => (
+                <option key={model.id} value={model.id}>{model.label}</option>
+              ))}
+            </select>
+          </label>
+          {messages.length > 0 && (
+            <button
+              className="clear-button"
+              type="button"
+              onClick={() => {
+                setMessages([]);
+                setError('');
+              }}
+              disabled={loading}
+            >
+              নতুন চ্যাট
+            </button>
+          )}
+        </div>
       </div>
 
       <div className="chat-messages" aria-live="polite">
@@ -162,10 +220,13 @@ const Chat = () => {
       {error && <p className="error-banner" role="alert">{error}</p>}
 
       <div className="composer-tools">
-        <FileUpload onFileSelected={file => sendMessage(draft, file)} disabled={loading} />
+        <FileUpload
+          onFileSelected={file => sendMessage(draft, file)}
+          disabled={loading || !selectedModelId}
+        />
         <MicrophoneInput
           onVoiceTranscribed={transcript => sendMessage(transcript)}
-          disabled={loading}
+          disabled={loading || !selectedModelId}
         />
       </div>
       <form className="composer" onSubmit={handleSubmit}>
@@ -176,12 +237,12 @@ const Chat = () => {
           placeholder="আপনার বার্তা লিখুন…"
           aria-label="আপনার বার্তা"
           rows={1}
-          disabled={loading}
+          disabled={loading || !selectedModelId}
         />
         <button
           className="send-button"
           type="submit"
-          disabled={loading || !draft.trim()}
+          disabled={loading || !selectedModelId || !draft.trim()}
           aria-label="বার্তা পাঠান"
         >
           পাঠান <span aria-hidden="true">➤</span>

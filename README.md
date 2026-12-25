@@ -11,8 +11,10 @@ Hardware: MacBook M1, minimal budget. No external publishing, no model training,
 ## Running the Chat UI
 
 The React chat client is in `ui-client/`; the Express API is in `backend/`.
-For local development, create `backend/.env` from `.env.example` and set
-`GPT_API_KEY`. Then run the backend and frontend in separate terminals:
+For local development, create `backend/.env` from `.env.example` and configure
+at least one provider: `GPT_API_KEY` for GPT, or `HUGGINGFACE_API_KEY` (or
+`HF_TOKEN`) plus one or more `HUGGINGFACE_MODELS` for Hugging Face. Then run
+the backend and frontend in separate terminals:
 
 ```sh
 cd backend
@@ -29,7 +31,12 @@ npm run dev
 Open the Vite URL shown in the frontend terminal. The Vite development server
 proxies `/api` requests to `http://localhost:5001`. Chat, Bengali browser speech
 recognition (where supported), and text file attachments up to 50 KB are
-available. The backend currently supports GPT only; it does not train a model.
+available. The backend supports GPT and Hugging Face Inference Providers. To
+enable Hugging Face, set `HUGGINGFACE_API_KEY` (or `HF_TOKEN`) to a token with
+Inference Providers permission and `HUGGINGFACE_MODELS` to one or more
+comma-separated chat model IDs available to your account. The UI lists only
+configured models. Provider availability, rate limits, and usage costs depend on
+your Hugging Face account. This app does not train models.
 
 ## Directory Structure
 ```

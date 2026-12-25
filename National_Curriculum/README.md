@@ -2,7 +2,7 @@
 
 ## Source
 All PDFs come from the official NCTB portal: https://www.nctb.cloud/textbooks (2025 academic year), including the general class shelves, the Dakhil (Madrasa) shelves and the Vocational shelves.
-Each filename keeps the first 8 characters of its original NCTB Google Drive file ID; `catalog.json` and `manifest.jsonl` store the full ID, original Drive filename, NCTB catalogue title, source page URL, and SHA-256.
+Each filename keeps the first 8 characters of its original NCTB Google Drive file ID. `catalog.json` preserves the exact NCTB catalogue title; `manifest.jsonl` records the current file path, normalized title, exact catalogue title, full Drive ID, original Drive filename, source page URL, file size, and SHA-256.
 
 ## How the books were sequenced
 Every book was classified using its exact Google Drive file ID from the NCTB 2025 catalogue and the class/edition written in NCTB's Drive filename (e.g. `Class-4, EV-Science-2025`, `Math Class-9-10 BV`, `Ibtadaie Math Class 5 CP`, `1. Garo Math, Class-One-25`).
@@ -29,7 +29,7 @@ Edition tags (taken only from NCTB's Drive filenames; omitted when not stated):
 
 | Folder | PDFs | Subjects |
 |---|---:|---:|
-| **General (Mainstream)** | 82 | 15 |
+| **General (Mainstream)** | 287 | 15 |
 | `Class_1` | 19 | 4 |
 | `Class_2` | 20 | 4 |
 | `Class_3` | 29 | 6 |
@@ -40,12 +40,12 @@ Edition tags (taken only from NCTB's Drive filenames; omitted when not stated):
 | `Class_8` | 35 | 13 |
 | `Class_9-10` | 57 | 14 |
 | `Class_11-12` | 5 | 3 |
-| **Dakhil (Madrasa)** | 39 | 12 |
+| **Dakhil (Madrasa)** | 69 | 12 |
 | `Dakhil/Class_6` | 15 | 9 |
 | `Dakhil/Class_7` | 16 | 10 |
 | `Dakhil/Class_8` | 16 | 9 |
 | `Dakhil/Class_9-10` | 22 | 11 |
-| **Vocational** | 4 | 2 |
+| **Vocational** | 62 | 2 |
 | `Vocational/Class_6` | 1 | 1 |
 | `Vocational/Class_7` | 1 | 1 |
 | `Vocational/Class_8` | 1 | 1 |
@@ -1307,9 +1307,9 @@ Edition tags (taken only from NCTB's Drive filenames; omitted when not stated):
 
 ## Notes
 - Original PDF contents are untouched; only filenames and folder locations changed.
-- Class folders use the `Class_1` … `Class_11-12` format; subject folders stay numbered in NCTB subject order and PDFs are numbered within each folder.
+- Class folders use the `Class_1` … `Class_11-12` format; subject folders use unnumbered names (such as `Bangla` and `Mathematics`), and PDFs are numbered within each folder.
 - Class 9–10 textbooks are shared by both grades and are therefore grouped once in `Class_9-10` (and `Dakhil/Class_9-10`).
-- Rectifies the earlier `final_manifest.json` / `organization_manifest.json` class assignments, which were wrong for many books; both manifests were regenerated from the verified catalog.
+- Rectifies the earlier `final_manifest.json` / `organization_manifest.json` class assignments, which were wrong for many books; their `moved` arrays retain the pre-organization paths as history. Use `catalog.json` and `manifest.jsonl` for current paths.
 - 1 NCTB catalogue link(s) point to Google Drive files that now return HTTP 404; see `unavailable_sources.json`.
 - Source rights/licensing remain `needs_review`; no PDF content was modified or redistributed.
 - The PDF binaries (6.38 GB, including 3 files over GitHub's 100 MiB limit) are excluded from git; this repository stores the sequencing catalog, manifests, and Drive-ID links needed to restore or verify every file.

@@ -15,7 +15,7 @@ export interface GptRequest {
   stream?: boolean;
 }
 
-export interface GptResponse {
+export interface ChatResponse {
   text: string;
 }
 

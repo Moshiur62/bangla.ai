@@ -9,7 +9,7 @@ function App() {
           <h1>BanglaBot</h1>
           <p>বাংলায় জিজ্ঞেস করুন, সহজ উত্তর পান</p>
         </div>
-        <span className="model-badge">GPT</span>
+        <span className="model-badge">AI</span>
       </header>
       <main className="app-main">
         <Chat />

@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { callGpt } from './gptService';
+import { callChatModel, ChatProviderError, listAvailableModels } from './chatService';
 import { ChatMessage } from './types';
 
 const MAX_MESSAGES = 50;
@@ -39,8 +39,9 @@ function isUploadedTextFile(value: unknown): value is UploadedTextFile {
 
 export const handleChat = async (req: Request, res: Response) => {
   const body = req.body as ChatRequestBody;
-  if (!body || body.model !== 'gpt') {
-    return res.status(400).json({ error: 'শুধু GPT মডেলটি বর্তমানে সমর্থিত।' });
+  if (!body || typeof body.model !== 'string'
+    || !listAvailableModels().some(model => model.id === body.model)) {
+    return res.status(400).json({ error: 'নির্বাচিত মডেলটি কনফিগার করা নেই।' });
   }
 
   if (!Array.isArray(body.messages)
@@ -78,15 +79,39 @@ export const handleChat = async (req: Request, res: Response) => {
       `\n\nসংযুক্ত টেক্সট ফাইল (${body.file.name}):\n${body.file.content}`;
   }
 
-  if (!process.env.GPT_API_KEY) {
-    return res.status(503).json({ error: 'সার্ভারে GPT_API_KEY কনফিগার করা নেই।' });
-  }
-
   try {
-    const gptResponse = await callGpt(promptMessages);
-    return res.json({ text: gptResponse.text });
+    const chatResponse = await callChatModel(body.model, promptMessages);
+    return res.json({ text: chatResponse.text });
   } catch (error) {
-    console.error('Chat service error:', error);
-    return res.status(502).json({ error: 'GPT সার্ভিস থেকে উত্তর পাওয়া যায়নি। পরে আবার চেষ্টা করুন।' });
+    if (error instanceof ChatProviderError) {
+      const provider = error.provider === 'huggingface' ? 'Hugging Face' : 'GPT';
+      console.error(`${provider} request failed (${error.statusCode ?? 'network'}): ${error.message}`);
+
+      if (error.statusCode === 401 || error.statusCode === 403) {
+        return res.status(502).json({
+          error: error.provider === 'huggingface'
+            ? 'Hugging Face token ভুল অথবা এতে Inference Providers permission নেই।'
+            : 'GPT_API_KEY ভুল অথবা API access নেই।',
+        });
+      }
+      if (error.statusCode === 404) {
+        return res.status(502).json({
+          error: `${provider} endpoint বা model ID পাওয়া যায়নি।`,
+        });
+      }
+      if (error.statusCode === 429) {
+        return res.status(502).json({
+          error: `${provider} rate limit বা quota শেষ হয়েছে। পরে আবার চেষ্টা করুন।`,
+        });
+      }
+
+      const detail = error.message.slice(0, 240);
+      return res.status(502).json({
+        error: `${provider} থেকে উত্তর পাওয়া যায়নি${detail ? `: ${detail}` : '।'}`,
+      });
+    }
+
+    console.error('Unexpected chat service error:', error instanceof Error ? error.message : 'Unknown error');
+    return res.status(502).json({ error: 'মডেল সার্ভিস থেকে উত্তর পাওয়া যায়নি। পরে আবার চেষ্টা করুন।' });
   }
 };
